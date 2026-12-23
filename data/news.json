@@ -1,12 +1,382 @@
 [
   {
+    "id": "nineteen-srge-students-present-15-posters-at-fall-symposium",
+    "title": "Nineteen SRGE students present 15 posters at fall symposium",
+    "date": "2026-11-18",
+    "date_label": "November 18, 2026",
+    "category": "Event",
+    "summary": "The posters covered robot footholds, soil strength, hand gesture recognition, satellite servicing, space weather and travel near the Moon."
+  },
+  {
+    "id": "five-srge-papers-accepted-for-aiaa-scitech-2027",
+    "title": "Five SRGE papers accepted for AIAA SciTech 2027",
+    "date": "2026-10-31",
+    "date_label": "Fall 2026",
+    "category": "Publication",
+    "summary": "The papers cover lunar soil models, soil probe experiments, lunar route planning, Mars rover computing and orbit control near the Moon."
+  },
+  {
+    "id": "satellite-servicing-research-presented-at-ucf",
+    "title": "Satellite servicing research presented at UCF",
+    "date": "2026-10-27",
+    "date_label": "October 27, 2026",
+    "category": "Event",
+    "summary": "Samantha Rogers presented work with Chloe Arnold on identifying spacecraft parts that a robot could grasp, at the third SpaceU Symposium.",
+    "links": [
+      {
+        "label": "Symposium",
+        "url": "https://www.ucf.edu/spaceweek/symposium/"
+      }
+    ]
+  },
+  {
+    "id": "akash-joseph-presents-at-the-von-braun-symposium",
+    "title": "Akash Joseph presents at the von Braun Symposium",
+    "date": "2026-10-26",
+    "date_label": "October 2026",
+    "category": "Event",
+    "summary": "His research looks at how natural orbital motion can help spacecraft travel between Earth and the Moon."
+  },
+  {
+    "id": "srge-robots-meet-visitors-at-embry-riddle-open-house",
+    "title": "SRGE robots meet visitors at Embry-Riddle Open House",
+    "date": "2026-10-24",
+    "date_label": "October 24, 2026",
+    "category": "Outreach",
+    "summary": "Students demonstrated four-legged robots, a two-legged robot and a wheeled rover around the Daytona Beach campus.",
+    "image": "assets/news/open-house-team.jpg",
+    "image_alt": "Three demonstrators stand with SRGE robots on the Embry-Riddle seal",
+    "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University"
+  },
+  {
+    "id": "new-paper-helps-legged-robots-track-their-own-motion",
+    "title": "New paper helps legged robots track their own motion",
+    "date": "2026-10-10",
+    "date_label": "October 2026",
+    "category": "Publication",
+    "summary": "Emre Girgin and Cagri Kilic show how a robot can learn when a foot is firmly planted, without foot force sensors. The paper was written for the Conference on Robot Learning.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2606.05501"
+      }
+    ]
+  },
+  {
+    "id": "srge-and-xdlab-host-the-astra-space-workshop",
+    "title": "SRGE and XDLab host the ASTRA Space Workshop",
+    "date": "2026-10-08",
+    "date_label": "October 8–9, 2026",
+    "category": "Event",
+    "summary": "Researchers, industry speakers, policymakers and students met in Daytona Beach for two days on AI, robotics and space operations.",
+    "links": [
+      {
+        "label": "Workshop site",
+        "url": "https://sites.google.com/view/astra-workshop-2026/home"
+      }
+    ]
+  },
+  {
+    "id": "james-kirk-publishes-review-of-small-orbital-debris-models",
+    "title": "James Kirk publishes review of small orbital debris models",
+    "date": "2026-10-05",
+    "date_label": "October 5, 2026",
+    "category": "Publication",
+    "summary": "James H. Kirk and Cagri Kilic examined why estimates of debris smaller than 10 centimeters differ, in Frontiers in Space Technologies.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.3389/frspt.2026.1893179"
+      }
+    ]
+  },
+  {
+    "id": "lunar-landing-studies-at-the-international-astronautical-con",
+    "title": "Lunar landing studies at the International Astronautical Congress",
+    "date": "2026-10-05",
+    "date_label": "October 2026",
+    "category": "Publication",
+    "summary": "Rithika Nagarajan led two studies with SRGE and the STAR Group on how a lunar lander touches down and what can cause it to tip."
+  },
+  {
+    "id": "lunar-soil-and-landing-research-at-magic",
+    "title": "Lunar soil and landing research at MaGIC",
+    "date": "2026-09-23",
+    "date_label": "September 23, 2026",
+    "category": "Event",
+    "summary": "Julia Cortese and Nicolas Bonasoro presented posters on lander footing and soil probe simulations at the University of Wisconsin–Madison."
+  },
+  {
+    "id": "kylie-nager-wins-first-place-at-smallsat",
+    "title": "Kylie Nager wins first place at SmallSat",
+    "date": "2026-08-24",
+    "date_label": "August 2026",
+    "category": "Award",
+    "summary": "Her poster on HELIO won the student poster competition. The project uses solar forecasts to give satellite operators time to respond to space weather.",
+    "links": [
+      {
+        "label": "Poster",
+        "url": "https://digitalcommons.usu.edu/smallsat/2026/all2026/97/"
+      }
+    ],
+    "image": "assets/news/smallsat-award.jpg",
+    "image_alt": "Kylie Nager holds her award at the Small Satellite Conference"
+  },
+  {
+    "id": "three-srge-projects-at-the-erau-summer-symposium",
+    "title": "Three SRGE projects at the ERAU summer symposium",
+    "date": "2026-07-29",
+    "date_label": "July 29, 2026",
+    "category": "Event",
+    "summary": "Students shared work on lunar landing simulation, rover route mapping and identifying satellite parts for servicing."
+  },
+  {
+    "id": "srge-research-at-the-astrodynamics-specialist-conference",
+    "title": "SRGE research at the Astrodynamics Specialist Conference",
+    "date": "2026-07-26",
+    "date_label": "July 2026",
+    "category": "Publication",
+    "summary": "In Whistler, Canada, Akash Joseph presented on motion in the Earth–Moon system. Tyler Barr presented joint work on making spacecraft AI decisions easier to explain."
+  },
+  {
+    "id": "ocelot-shares-code-and-data-for-tracking-legged-robots",
+    "title": "OCELOT shares code and data for tracking legged robots",
+    "date": "2026-05-21",
+    "date_label": "May 21, 2026",
+    "category": "Publication",
+    "summary": "Emre Girgin and Cagri Kilic released a preprint, open-source software and a dataset covering 29 runs and 2.4 kilometers.",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2605.21863"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/srge-erau/leg_odometry_uncertainty"
+      }
+    ]
+  },
+  {
+    "id": "about-200-local-students-try-srge-robots",
+    "title": "About 200 local students try SRGE robots",
+    "date": "2026-05-02",
+    "date_label": "May 2, 2026",
+    "category": "Outreach",
+    "summary": "Second and third graders from Volusia County changed robot wheels and worked with two-legged and four-legged robots at a LEGO League event.",
+    "image": "assets/news/lego-league-team.jpg",
+    "image_alt": "Three members of the activity team stand beside a wheeled robot"
+  },
+  {
+    "id": "debris-tracking-and-cubesat-research-at-aiaa-ascend",
+    "title": "Debris tracking and CubeSat research at AIAA ASCEND",
+    "date": "2026-05-01",
+    "date_label": "May 2026",
+    "category": "Publication",
+    "summary": "James H. Kirk presented on tracking small orbital debris. Akash Joseph studied how releasing a CubeSat near the Moon affects where it travels.",
+    "links": [
+      {
+        "label": "Debris paper",
+        "url": "https://doi.org/10.2514/6.2026-3095"
+      },
+      {
+        "label": "CubeSat paper",
+        "url": "https://doi.org/10.2514/6.2026-3050"
+      }
+    ]
+  },
+  {
+    "id": "cagri-kilic-named-mentoring-impact-scholar",
+    "title": "Cagri Kilic named Mentoring Impact Scholar",
+    "date": "2026-05-01",
+    "date_label": "May 2026",
+    "category": "Award",
+    "summary": "Embry-Riddle selected the SRGE director for its 2026–28 Mentoring Impact Scholars Program."
+  },
+  {
+    "id": "cagri-kilic-named-research-faculty-mentor-of-the-year",
+    "title": "Cagri Kilic named Research Faculty Mentor of the Year",
+    "date": "2026-04-16",
+    "date_label": "April 16, 2026",
+    "category": "Award",
+    "summary": "Embry-Riddle’s Daytona Beach campus recognized Kilic at Discovery Day for mentoring student researchers.",
+    "links": [
+      {
+        "label": "ERAU News",
+        "url": "https://erau.edu/about/news-and-stories/news/record-number-embry-riddle-students-present-research-campus-forums-national-conference"
+      }
+    ]
+  },
+  {
+    "id": "kylie-nager-named-undergraduate-researcher-of-the-year",
+    "title": "Kylie Nager named Undergraduate Researcher of the Year",
+    "date": "2026-04-16",
+    "date_label": "April 16, 2026",
+    "category": "Award",
+    "summary": "The College of Engineering recognized Nager, who leads the HELIO space weather project."
+  },
+  {
+    "id": "srge-students-present-14-posters-at-discovery-day",
+    "title": "SRGE students present 14 posters at Discovery Day",
+    "date": "2026-04-16",
+    "date_label": "April 16, 2026",
+    "category": "Event",
+    "summary": "Projects included ground-probing rovers, foot contact sensing, solar storms, spacecraft control and satellite repair.",
+    "links": [
+      {
+        "label": "Posters",
+        "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/"
+      }
+    ]
+  },
+  {
+    "id": "jasmine-nakladov-earns-nsf-graduate-research-fellowship",
+    "title": "Jasmine Nakladov earns NSF Graduate Research Fellowship",
+    "date": "2026-04-02",
+    "date_label": "April 2026",
+    "category": "Award",
+    "summary": "Her SRGE research includes spacecraft control and robotic systems for servicing satellites."
+  },
+  {
+    "id": "srge-fleet-grows-to-13-four-legged-robots",
+    "title": "SRGE fleet grows to 13 four-legged robots",
+    "date": "2026-04-01",
+    "date_label": "April 2026",
+    "category": "Lab News",
+    "summary": "The lab added 12 quadrupeds in 2026, including models that combine legs and wheels.",
+    "image": "assets/news/open-house-crosswalk.jpg",
+    "image_alt": "A wheeled four-legged robot crosses a campus road",
+    "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University"
+  },
+  {
+    "id": "aeronews-features-srge-s-lunar-research",
+    "title": "AeroNews features SRGE’s lunar research",
+    "date": "2026-02-01",
+    "date_label": "February 2026",
+    "category": "Outreach",
+    "summary": "The Aerospace Engineering newsletter highlighted the lab’s work on AI for space robotics and lunar operations.",
+    "links": [
+      {
+        "label": "Read the issue (PDF)",
+        "url": "https://erau.edu/-/media/files/academics/dept-of-aerospace-engineering/0226-db-coe-aeronews-publication-digital-final.pdf"
+      }
+    ]
+  },
+  {
+    "id": "erau-team-wins-capture-the-satellite-at-scitech",
+    "title": "ERAU team wins Capture the Satellite at SciTech",
+    "date": "2026-01-15",
+    "date_label": "January 15, 2026",
+    "category": "Award",
+    "summary": "Embry-Riddle’s XDLab team took first place in Orlando. Cagri Kilic co-advised the team with Di Wu and Hao Peng.",
+    "links": [
+      {
+        "label": "ERAU News",
+        "url": "https://erau.edu/about/news-and-stories/news/embry-riddle-student-team-earns-first-place-in-capture-the-satellite-competition"
+      }
+    ]
+  },
+  {
+    "id": "srge-presents-six-papers-at-aiaa-scitech",
+    "title": "SRGE presents six papers at AIAA SciTech",
+    "date": "2026-01-12",
+    "date_label": "January 2026",
+    "category": "Publication",
+    "summary": "Fourteen lab members attended the forum in Orlando. The papers covered how robots walk, push, assemble structures and explore in groups.",
+    "links": [
+      {
+        "label": "Publications",
+        "url": "./publications.html"
+      }
+    ],
+    "image": "assets/news/scitech-group.jpg",
+    "image_alt": "SRGE researchers by the AIAA sign at SciTech in Orlando"
+  },
+  {
+    "id": "srge-robotics-on-display-at-career-expo-prep",
+    "title": "SRGE robotics on display at Career Expo Prep",
+    "date": "2025-09-18",
+    "date_label": "September 18, 2025",
+    "category": "Outreach",
+    "summary": "Students showed a two-legged wheeled robot and introduced the lab’s research to fellow engineering students.",
+    "image": "assets/news/career-expo-prep.jpg",
+    "image_alt": "Students staff the SRGE robotics display at Career Expo Prep"
+  },
+  {
+    "id": "srge-research-shared-at-erau-kennedy-workshop",
+    "title": "SRGE research shared at ERAU–Kennedy workshop",
+    "date": "2025-08-25",
+    "date_label": "August 25, 2025",
+    "category": "Event",
+    "summary": "Cagri Kilic described ways to assess lunar soil, move obstacles and navigate when satellite signals are unreliable."
+  },
+  {
+    "id": "florida-space-research-program-funds-lunar-mobility-study",
+    "title": "Florida Space Research Program funds lunar mobility study",
+    "date": "2025-08-05",
+    "date_label": "August 2025",
+    "category": "Grant",
+    "summary": "Cagri Kilic and Ghada Ellithy are studying how a rover can use orbital images and a soil probe to choose where to drive on the Moon."
+  },
+  {
+    "id": "rock-pushing-research-presented-at-icra",
+    "title": "Rock-pushing research presented at ICRA",
+    "date": "2025-05-19",
+    "date_label": "May 19, 2025",
+    "category": "Publication",
+    "summary": "Tuba Girgin, Emre Girgin and Cagri Kilic studied how a robot can decide whether it can push a rock out of its path.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2505.09833"
+      }
+    ],
+    "image": "assets/news/icra-poster.jpg",
+    "image_alt": "Researchers discuss rock pushing at the ICRA workshop poster session"
+  },
+  {
+    "id": "srge-students-bring-12-posters-to-discovery-day",
+    "title": "SRGE students bring 12 posters to Discovery Day",
+    "date": "2025-04-16",
+    "date_label": "April 16, 2025",
+    "category": "Event",
+    "summary": "Projects covered robot swarms, terrain mapping, robotic arms, navigation and a robot designed to walk and fly.",
+    "image": "assets/news/discovery-day-group.jpg",
+    "image_alt": "SRGE members in the poster hall at Discovery Day 2025"
+  },
+  {
+    "id": "haitish-gandhi-presents-hybrid-robot-research-at-aiaa-confer",
+    "title": "Haitish Gandhi presents hybrid robot research at AIAA conference",
+    "date": "2025-04-04",
+    "date_label": "April 4, 2025",
+    "category": "Publication",
+    "summary": "Gandhi showed how combining forms of movement can help robots cross difficult terrain.",
+    "image": "assets/news/aiaa-regional-talk.jpg",
+    "image_alt": "Haitish Gandhi presents research on hybrid robot movement"
+  },
+  {
+    "id": "student-grants-support-two-new-robot-designs",
+    "title": "Student grants support two new robot designs",
+    "date": "2025-04-01",
+    "date_label": "Spring 2025",
+    "category": "Grant",
+    "summary": "Haitish Gandhi and Dheer Chhabria developed HyDroQuad, which walks and flies, with Ignite support. Benjamin Heckel earned a Student Internal Grant for a hoof-inspired robot foot.",
+    "image": "assets/news/hydroquad-prototype.jpg",
+    "image_alt": "The HyDroQuad prototype combines four legs with propellers"
+  },
+  {
+    "id": "seed-grant-launches-sentinel-navigation-project",
+    "title": "Seed grant launches SENTINEL navigation project",
+    "date": "2025-02-05",
+    "date_label": "February 2025",
+    "category": "Grant",
+    "summary": "With support from ERAU CARS, SENTINEL explores how to tell when satellite navigation signals cannot be trusted."
+  },
+  {
     "id": "website-launch-2025",
     "title": "Space Robotics and Generative Estimation Lab launches new website",
     "date": "2025-01-18",
-    "summary": "SRGElab unveils its new interactive website featuring comprehensive information about our cutting-edge research, team members, and ongoing projects in space robotics and autonomous navigation.",
-    "content": "We are excited to announce the launch of our new website! The updated site provides visitors with an enhanced experience to explore our research areas, meet our talented team members, and stay updated on our latest developments in space robotics and generative estimation.\n\nThe new website features:\n• Interactive research area showcases\n• Comprehensive team member profiles\n• Publication database with PDF embeddings\n• Responsive design for all devices\n• Dark/light mode theming\n\nOur lab continues to push the boundaries of autonomous robotics for space exploration, planetary navigation, and extreme environments through cutting-edge perception and estimation technologies.",
-    "image": "assets/lab/lab-photo-1.jpg",
-    "featured": true,
-    "category": "Lab News"
+    "summary": "The new site brings together the lab’s research, team, publications and news.",
+    "category": "Lab News",
+    "date_label": "January 18, 2025"
   }
 ]

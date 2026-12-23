@@ -1187,7 +1187,7 @@
                 container.innerHTML = `<div class="news-rows">${items.map(item => `
                     <a class="news-row" href="./news.html">
                         <div class="news-row-meta">
-                            <span class="news-row-date">${formatDate(item.date)}</span>
+                            <span class="news-row-date">${item.date_label || formatDate(item.date)}</span>
                             <span>${item.category}</span>
                         </div>
                         <div>

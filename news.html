@@ -192,161 +192,103 @@
             font-size: 1.1rem;
         }
 
-        /* News grid */
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
-            gap: var(--spacing-lg);
-            padding: var(--spacing-md) 0;
+        /* News list */
+        .news-list {
+            max-width: 960px;
+            margin: 0 auto;
         }
 
-        @media (min-width: 1200px) {
-            .news-grid {
-                grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
-            }
-        }
-
-        @media (min-width: 1600px) {
-            .news-grid {
-                grid-template-columns: repeat(2, 1fr);
-                max-width: 1200px;
-                margin: 0 auto;
-            }
-        }
-        
-        .news-card {
-            background: var(--card-bg);
-            border-radius: var(--border-radius);
-            overflow: hidden;
-            box-shadow: var(--box-shadow);
-            transition: var(--transition);
-            display: flex;
-            align-items: flex-start;
-        }
-
-        .news-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
-        }
-        
-        .news-card-img {
-            flex: 0 0 140px;
-            height: 140px;
-            margin: var(--spacing-lg) 0 0 var(--spacing-lg);
-            border-radius: var(--border-radius);
-            overflow: hidden;
-        }
-
-        .news-card-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: var(--transition);
-        }
-        
-        .news-card:hover .news-card-img img {
-            transform: scale(1.05);
-        }
-        
-        .news-card-content {
-            padding: var(--spacing-lg);
-            flex: 1;
-            min-width: 0;
-            display: flex;
-            flex-direction: column;
-        }
-        
-        .news-card-content h3 {
-            margin-top: 0;
+        .news-year {
+            margin: var(--spacing-lg) 0 0;
+            padding-bottom: 0.5rem;
+            font-size: 1.5rem;
             color: var(--primary-color);
-            font-size: 1.4rem;
-            margin-bottom: var(--spacing-md);
-            line-height: 1.3;
-            font-weight: 700;
-        }
-
-        .news-card-meta {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: var(--spacing-md);
-            font-size: 0.9rem;
-            color: var(--accent-color);
-            padding-bottom: var(--spacing-sm);
             border-bottom: 2px solid var(--secondary-color);
         }
 
-        .news-card-date {
-            font-weight: 500;
+        .news-item {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: var(--spacing-md);
+            padding: 1.25rem 0;
+            border-bottom: 1px solid rgba(128, 128, 128, 0.3);
         }
 
-        .news-card-category {
-            background: var(--secondary-color);
-            color: var(--text-light);
-            padding: 0.2rem 0.5rem;
-            border-radius: 12px;
-            font-size: 0.8rem;
+        .news-item.has-photo {
+            grid-template-columns: 150px 1fr 240px;
+        }
+
+        .news-item-meta {
+            display: flex;
+            flex-direction: column;
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        .news-item-date {
             font-weight: 600;
         }
 
-        body.dark .news-card-category {
-            background: var(--accent-color);
-            color: var(--secondary-color);
+        .news-item h3 {
+            margin: 0 0 0.3rem;
+            font-size: 1.15rem;
+            line-height: 1.4;
+            color: var(--primary-color);
         }
 
-        .news-card-summary {
-            margin-bottom: var(--spacing-lg);
-            flex-grow: 1;
-            font-size: 1rem;
-            line-height: 1.6;
-            color: var(--text-color);
+        .news-item p {
+            margin: 0;
+            font-size: 0.97rem;
+            line-height: 1.55;
         }
 
-        .news-card-full-content {
-            white-space: pre-line;
-            margin-top: var(--spacing-md);
-            font-size: 0.95rem;
-            line-height: 1.6;
-            display: none;
+        .news-item-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem 1.25rem;
+            margin-top: 0.4rem;
+            font-size: 0.9rem;
         }
 
-        .news-card.expanded .news-card-summary {
-            display: none;
+        .news-item-links a {
+            color: var(--accent-color);
+            font-weight: 600;
         }
 
-        .news-card.expanded .news-card-full-content {
+        .news-item figure {
+            margin: 0;
+        }
+
+        .news-item figure img {
             display: block;
-        }
-
-        .read-more-btn {
-            align-self: flex-start;
-            background: var(--secondary-color);
-            color: var(--text-light);
-            border: none;
-            padding: 0.75rem 1.5rem;
+            width: 100%;
+            aspect-ratio: 3 / 2;
+            object-fit: cover;
             border-radius: var(--border-radius);
-            cursor: pointer;
-            font-weight: 600;
-            transition: var(--transition);
-            font-size: 0.95rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
 
-        .read-more-btn:hover {
-            background: var(--accent-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        .news-item figcaption {
+            margin-top: 0.3rem;
+            font-size: 0.7rem;
+            line-height: 1.4;
+            opacity: 0.75;
         }
 
-        body.dark .read-more-btn {
-            background: var(--accent-color);
-            color: var(--secondary-color);
-        }
+        @media screen and (max-width: 768px) {
+            .news-item,
+            .news-item.has-photo {
+                grid-template-columns: 1fr;
+                gap: 0.4rem;
+            }
 
-        body.dark .read-more-btn:hover {
-            background: var(--accent-hover);
+            .news-item-meta {
+                flex-direction: row;
+                gap: 0.75rem;
+            }
+
+            .news-item figure {
+                margin-top: 0.4rem;
+            }
         }
 
         /* Footer */
@@ -402,21 +344,6 @@
                 transform: rotate(-45deg) translate(5px, -6px);
             }
 
-            .news-grid {
-                grid-template-columns: 1fr;
-                gap: var(--spacing-md);
-            }
-
-            .news-card-content {
-                padding: var(--spacing-md);
-            }
-
-            .news-card-img {
-                flex-basis: 80px;
-                height: 80px;
-                margin: var(--spacing-md) 0 0 var(--spacing-md);
-            }
-
             body.dark .nav-links {
                 background-color: var(--header-bg);
             }
@@ -467,7 +394,7 @@
             <div class="section-subtitle">
                 Stay updated with the latest developments, achievements, and announcements from the SRGElab team.
             </div>
-            <div id="newsList" class="news-grid"></div>
+            <div id="newsList" class="news-list"></div>
         </div>
     </section>
 
@@ -520,51 +447,31 @@
                 // Sort news by date (newest first)
                 news.sort((a, b) => new Date(b.date) - new Date(a.date));
                 
-                list.innerHTML = news.map((item, i) => `
-                    <div class="news-card" id="news-${i}">
-                        ${item.image ? `
-                            <div class="news-card-img">
-                                <img src="${item.image}" alt="${item.title}" onerror="this.src='assets/placeholder/robot.svg'"/>
-                            </div>
-                        ` : ''}
-                        <div class="news-card-content">
-                            <div class="news-card-meta">
-                                <span class="news-card-date">${formatDate(item.date)}</span>
-                                <span class="news-card-category">${item.category}</span>
-                            </div>
-                            <h3>${item.title}</h3>
-                            <div class="news-card-summary">${item.summary}</div>
-                            <div class="news-card-full-content">${item.content}</div>
-                            <button class="read-more-btn" data-news-id="news-${i}">Read Full Article</button>
+                const years = [...new Set(news.map(item => item.date.slice(0, 4)))];
+                const renderItem = item => `
+                    <article class="news-item${item.image ? ' has-photo' : ''}" id="${item.id}">
+                        <div class="news-item-meta">
+                            <span class="news-item-date">${item.date_label || formatDate(item.date)}</span>
+                            <span>${item.category}</span>
                         </div>
-                    </div>
-                `).join('');
-
-                // Add read more functionality
-                list.querySelectorAll('.read-more-btn').forEach(btn => {
-                    btn.addEventListener('click', () => {
-                        const newsId = btn.getAttribute('data-news-id');
-                        const newsCard = document.getElementById(newsId);
-                        const isExpanded = newsCard.classList.contains('expanded');
-                        
-                        if (isExpanded) {
-                            newsCard.classList.remove('expanded');
-                            btn.textContent = 'Read Full Article';
-                        } else {
-                            newsCard.classList.add('expanded');
-                            btn.textContent = 'Show Less';
-                        }
-                    });
-                });
+                        <div>
+                            <h3>${item.title}</h3>
+                            <p>${item.summary}</p>
+                            ${item.links ? `<div class="news-item-links">${item.links.map(l => `<a href="${l.url}"${l.url.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${l.label}</a>`).join('')}</div>` : ''}
+                        </div>
+                        ${item.image ? `
+                            <figure>
+                                <a href="${item.image}" target="_blank" rel="noopener"><img src="${item.image}" alt="${item.image_alt || item.title}" loading="lazy"></a>
+                                ${item.image_credit ? `<figcaption>Photo: ${item.image_credit}</figcaption>` : ''}
+                            </figure>` : ''}
+                    </article>`;
+                list.innerHTML = years.map(year => `
+                    <h2 class="news-year">${year}</h2>
+                    ${news.filter(item => item.date.startsWith(year)).map(renderItem).join('')}`).join('');
             }).catch(() => {
                 // If data loading fails, show a message
                 document.getElementById('newsList').innerHTML = `
-                    <div class="news-card">
-                        <div class="news-card-content">
-                            <h3>News Coming Soon</h3>
-                            <div class="news-card-summary">Stay tuned for updates from the SRGElab team!</div>
-                        </div>
-                    </div>
+                    <p style="text-align: center;">News coming soon.</p>
                 `;
             });
         });
