@@ -16,20 +16,20 @@
     "summary": "Jasmine Nakladov, James H. Kirk and Akash Joseph lead the papers, on steadying captured spacecraft, tracking errors, Earth–Moon travel and motion near the Moon."
   },
   {
-    "id": "two-legged-robot-research-accepted-for-ieee-ion-plans-2027",
-    "title": "Two-legged robot research accepted for IEEE/ION PLANS 2027",
+    "id": "abstract-on-two-legged-walking-accepted-for-ieee-ion-plans-2",
+    "title": "Abstract on two-legged walking accepted for IEEE/ION PLANS 2027",
     "date": "2026-12-02",
     "date_label": "December 2026",
     "category": "Publication",
-    "summary": "Vladimir Garmanov and Julia Cortese are studying how a robot can adjust its steps on soft soil. The conference accepted their abstract."
+    "summary": "Vladimir Garmanov and Julia Cortese are studying how a robot can adjust its steps as its feet sink into soft soil."
   },
   {
-    "id": "orbital-mechanics-teaching-research-accepted-for-asee-2027",
-    "title": "Orbital mechanics teaching research accepted for ASEE 2027",
+    "id": "abstract-on-interactive-space-lessons-accepted-for-asee-2027",
+    "title": "Abstract on interactive space lessons accepted for ASEE 2027",
     "date": "2026-12-01",
     "date_label": "December 2026",
     "category": "Publication",
-    "summary": "Kyah Adams, Ibrahim H. Yeter and Cagri Kilic are studying how students experience an interactive lesson. ASEE accepted their abstract."
+    "summary": "Kyah Adams, Ibrahim H. Yeter and Cagri Kilic are studying how students experience an interactive orbital mechanics lesson."
   },
   {
     "id": "nineteen-srge-students-present-15-posters-at-fall-symposium",
@@ -53,7 +53,7 @@
     "date": "2026-10-30",
     "date_label": "Fall 2026",
     "category": "Grant",
-    "summary": "The Embry-Riddle program is supporting student development of the new rover."
+    "summary": "SRGE students are developing the rover with support from Embry-Riddle."
   },
   {
     "id": "three-students-earn-fall-aura-research-scholarships",
@@ -102,7 +102,7 @@
     "date": "2026-10-10",
     "date_label": "October 2026",
     "category": "Publication",
-    "summary": "Emre Girgin and Cagri Kilic show how a legged robot can learn when a foot is firmly planted, without foot force sensors, to better track its own motion. The paper was published at the Conference on Robot Learning.",
+    "summary": "Emre Girgin and Cagri Kilic show how a legged robot can learn when a foot is firmly planted, without foot force sensors, to better track its own motion.",
     "links": [
       {
         "label": "Paper",
@@ -361,7 +361,7 @@
     "date": "2026-04-13",
     "date_label": "April 2026",
     "category": "Event",
-    "summary": "He presented at the National Conference on Undergraduate Research for the second year in a row."
+    "summary": "Gupta shared his work at the National Conference on Undergraduate Research for the second year in a row."
   },
   {
     "id": "jasmine-nakladov-earns-nsf-graduate-research-fellowship",
@@ -546,7 +546,7 @@
     "date": "2025-04-07",
     "date_label": "April 2025",
     "category": "Event",
-    "summary": "He presented at the National Conference on Undergraduate Research in Pittsburgh."
+    "summary": "Gupta shared his work at the National Conference on Undergraduate Research in Pittsburgh."
   },
   {
     "id": "haitish-gandhi-presents-hybrid-robot-research-at-aiaa-confer",
