@@ -94,7 +94,9 @@
     "summary": "Students demonstrated four-legged robots, a two-legged robot and a wheeled rover around the Daytona Beach campus.",
     "image": "assets/news/open-house-team.jpg",
     "image_alt": "Three demonstrators stand with SRGE robots on the Embry-Riddle seal",
-    "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University"
+    "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University",
+    "image_width": 1000,
+    "image_height": 750
   },
   {
     "id": "leg-odometry-paper-published-at-corl-2026",
@@ -163,7 +165,9 @@
     "summary": "New members include Alex Berry, Campbell Chludzinski, Vraj Damarla, Vladimir Garmanov, Sean Pearson and Alden Rowlyk.",
     "image": "assets/news/team-august.jpg",
     "image_alt": "SRGE members in the lab in August 2026",
-    "image_caption": "The SRGE team, August 2026"
+    "image_caption": "The SRGE team, August 2026",
+    "image_width": 1000,
+    "image_height": 673
   },
   {
     "id": "kylie-nager-wins-first-place-at-smallsat",
@@ -179,7 +183,9 @@
       }
     ],
     "image": "assets/news/smallsat-award.jpg",
-    "image_alt": "Kylie Nager holds her award at the Small Satellite Conference"
+    "image_alt": "Kylie Nager holds her award at the Small Satellite Conference",
+    "image_width": 1000,
+    "image_height": 670
   },
   {
     "id": "payton-miller-receives-women-in-aerospace-foundation-scholar",
@@ -275,7 +281,9 @@
     "category": "Outreach",
     "summary": "Second and third graders from Volusia County changed robot wheels and worked with two-legged and four-legged robots at a LEGO League event.",
     "image": "assets/news/lego-league-team.jpg",
-    "image_alt": "Three members of the activity team stand beside a wheeled robot"
+    "image_alt": "Three members of the activity team stand beside a wheeled robot",
+    "image_width": 1000,
+    "image_height": 753
   },
   {
     "id": "debris-tracking-and-cubesat-research-at-aiaa-ascend",
@@ -380,7 +388,9 @@
     "summary": "The lab added 12 quadrupeds in 2026, including models that combine legs and wheels.",
     "image": "assets/news/open-house-crosswalk.jpg",
     "image_alt": "A wheeled four-legged robot crosses a campus road",
-    "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University"
+    "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University",
+    "image_width": 1000,
+    "image_height": 667
   },
   {
     "id": "srge-at-the-florida-space-research-consortium-launch",
@@ -456,7 +466,9 @@
       }
     ],
     "image": "assets/news/scitech-group.jpg",
-    "image_alt": "SRGE researchers by the AIAA sign at SciTech in Orlando"
+    "image_alt": "SRGE researchers by the AIAA sign at SciTech in Orlando",
+    "image_width": 1000,
+    "image_height": 750
   },
   {
     "id": "akash-joseph-begins-graduate-research-on-earth-moon-dynamics",
@@ -474,7 +486,9 @@
     "category": "Outreach",
     "summary": "Students showed a two-legged wheeled robot and introduced the lab’s research to fellow engineering students.",
     "image": "assets/news/career-expo-prep.jpg",
-    "image_alt": "Students staff the SRGE robotics display at Career Expo Prep"
+    "image_alt": "Students staff the SRGE robotics display at Career Expo Prep",
+    "image_width": 1000,
+    "image_height": 563
   },
   {
     "id": "cagri-kilic-co-chairs-session-at-ion-gnss-2025",
@@ -514,7 +528,9 @@
       }
     ],
     "image": "assets/news/icra-poster.jpg",
-    "image_alt": "Researchers discuss rock pushing at the ICRA workshop poster session"
+    "image_alt": "Researchers discuss rock pushing at the ICRA workshop poster session",
+    "image_width": 1000,
+    "image_height": 563
   },
   {
     "id": "srge-students-bring-12-posters-to-discovery-day",
@@ -524,7 +540,9 @@
     "category": "Event",
     "summary": "Projects covered robot swarms, terrain mapping, robotic arms, navigation and a robot designed to walk and fly.",
     "image": "assets/news/discovery-day-group.jpg",
-    "image_alt": "SRGE members in the poster hall at Discovery Day 2025"
+    "image_alt": "SRGE members in the poster hall at Discovery Day 2025",
+    "image_width": 1000,
+    "image_height": 563
   },
   {
     "id": "study-looks-at-locating-vehicles-using-only-distance-measure",
@@ -556,7 +574,9 @@
     "category": "Publication",
     "summary": "Gandhi showed how combining forms of movement can help robots cross difficult terrain.",
     "image": "assets/news/aiaa-regional-talk.jpg",
-    "image_alt": "Haitish Gandhi presents research on hybrid robot movement"
+    "image_alt": "Haitish Gandhi presents research on hybrid robot movement",
+    "image_width": 1000,
+    "image_height": 750
   },
   {
     "id": "student-grants-support-two-new-robot-designs",
@@ -566,7 +586,9 @@
     "category": "Grant",
     "summary": "Haitish Gandhi and Dheer Chhabria developed HyDroQuad, which walks and flies, with Ignite support. Benjamin Heckel earned a Student Internal Grant for a hoof-inspired robot foot.",
     "image": "assets/news/hydroquad-prototype.jpg",
-    "image_alt": "The HyDroQuad prototype combines four legs with propellers"
+    "image_alt": "The HyDroQuad prototype combines four legs with propellers",
+    "image_width": 675,
+    "image_height": 532
   },
   {
     "id": "seed-grant-launches-sentinel-navigation-project",

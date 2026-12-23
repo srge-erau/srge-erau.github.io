@@ -1,0 +1,78 @@
+[
+  {
+    "file": "assets/gallery/campus-sign.jpg",
+    "title": "Robots at the Embry-Riddle sign"
+  },
+  {
+    "file": "assets/gallery/eagle-seal.jpg",
+    "title": "Demonstrating robots on the university seal"
+  },
+  {
+    "file": "assets/gallery/outdoor-demo.jpg",
+    "title": "Outdoor robot demonstration"
+  },
+  {
+    "file": "assets/gallery/palm-walk.jpg",
+    "title": "Rover and quadruped on campus"
+  },
+  {
+    "file": "assets/gallery/robot-fleet.jpg",
+    "title": "The lab robot fleet"
+  },
+  {
+    "file": "assets/gallery/quadruped-arm-rock.jpg",
+    "title": "Quadruped with arm reaching for a rock"
+  },
+  {
+    "file": "assets/gallery/quadruped-field-test.jpg",
+    "title": "Quadruped manipulation test on sand"
+  },
+  {
+    "file": "assets/gallery/rover-penetrometer.jpg",
+    "title": "Rover with penetrometer"
+  },
+  {
+    "file": "assets/gallery/rover-teleop.jpg",
+    "title": "Driving the rover by remote control"
+  },
+  {
+    "file": "assets/gallery/rover-review.jpg",
+    "title": "Reviewing a penetrometer test"
+  },
+  {
+    "file": "assets/gallery/wheeled-biped.jpg",
+    "title": "Holding the wheeled biped robot"
+  },
+  {
+    "file": "assets/gallery/career-expo.jpg",
+    "title": "Lab booth at the career expo prep event"
+  },
+  {
+    "file": "assets/gallery/lab-workstations.jpg",
+    "title": "Working in the lab"
+  },
+  {
+    "file": "assets/gallery/lunar-orbit-sim.jpg",
+    "title": "Lunar orbit simulation"
+  },
+  {
+    "file": "assets/gallery/constellation-sim.jpg",
+    "title": "Satellite ground track analysis"
+  },
+  {
+    "file": "assets/gallery/orbit-analysis.jpg",
+    "title": "Orbit analysis at the workstation"
+  },
+  {
+    "file": "assets/gallery/rover-software.jpg",
+    "title": "Developing software beside the rover base"
+  },
+  {
+    "file": "assets/gallery/penetrometer-assembly.jpg",
+    "title": "Working on the rover penetrometer"
+  },
+  {
+    "file": "assets/gallery/rover-wiring.jpg",
+    "title": "Adjusting the rover instrument mount"
+  }
+]

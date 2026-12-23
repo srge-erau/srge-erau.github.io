@@ -1,0 +1,36 @@
+# Changing the team and robot pictures
+
+Everything can be done on github.com. The site updates a minute or two after you commit.
+
+## Replace a picture
+1. Open `assets/team/` (people) or `assets/robots/` (robots).
+2. **Add file -> Upload files**, and upload the new picture with the **same file name** as the old one.
+
+## Add a person or robot, or use a new file name
+1. Upload the picture to `assets/team/` or `assets/robots/`.
+2. Open `data/team.json` or `data/robots.json`, press the pencil, and copy an existing entry.
+3. Set `"photo"` to the path, for example `"assets/team/jane_doe.jpg"`. File names are case-sensitive.
+4. Leave `"photo": ""` to show initials instead.
+
+Alumni are listed in `data/alumni.json`.
+
+Square pictures of about 800 x 800 work best for people; 1200 px wide is plenty for robots.
+Avoid spaces in file names.
+
+## News, awards and grants
+
+Edit `data/news.json` and copy an entry. `"category"` set to `Award` or `Grant` also lists it on that page.
+Keep the newest item first. Pictures go in `assets/news/`.
+
+## Lab photos (gallery)
+
+1. Upload the picture to `assets/gallery/` (JPG, about 1400 px on the long side).
+2. Add `{ "file": "assets/gallery/your-photo.jpg", "title": "Short description" }` to `data/gallery.json`.
+
+The first three entries are also shown on the home page. To remove a photo, delete its entry.
+Photos straight from a phone can carry the location where they were taken; remove it before uploading.
+
+## Research emblems and publications
+
+- Emblems shown on the research pages: `assets/emblems/` (a `-dark` and a `-light` file for each area). Replace a file, keeping its name.
+- Publications: edit `data/papers.json`. The site reads it on every visit.

@@ -17,7 +17,7 @@
     "name": "Akash Joseph",
     "role": "Graduate Research Assistant - PhD Student",
     "email": "josepha8@my.erau.edu",
-    "photo": "",
+    "photo": "assets/team/akash.jpg",
     "linkedin": "https://www.linkedin.com/in/akash-joseph-60113095/",
     "bio": "Researches geometric mechanics and cislunar astrodynamics. Studies orbit families (NRHO, DRO, axial orbits) using symplectic methods, manifold geometry, and Poincaré sections for low-energy trajectory design and CubeSat deployment strategies."
   },
@@ -34,7 +34,7 @@
     "name": "Leia Spaniak",
     "role": "Graduate Research Assistant - Master's Student",
     "email": "spaniakl@my.erau.edu",
-    "photo": "assets/team/leia_spaniak.jpg",
+    "photo": "assets/team/leia.jpg",
     "linkedin": "https://www.linkedin.com/in/leiaspaniak",
     "bio": "Researches autonomous space systems with emphasis on perception for lunar applications. Develops uncertainty-aware terrain classification and trafficability assessment for lunar South Pole using semantic segmentation and probabilistic mapping."
   },
@@ -44,7 +44,7 @@
     "role": "Graduate Research Assistant - Master's Student",
     "additionalInfo": "Aerospace Engineering",
     "email": "kirkj15@my.erau.edu",
-    "photo": "",
+    "photo": "assets/team/kirk.jpg",
     "linkedin": "https://www.linkedin.com/in/james-kirk",
     "bio": "Orbital debris researcher focusing on optical detection and tracking of sub-10cm debris. Experienced in sensor design, orbital mechanics, and space situational awareness."
   },
@@ -54,7 +54,7 @@
     "role": "Undergraduate Research Assistant",
     "additionalInfo": "Aerospace Engineering Honors, with minors in CAD/Manufacturing and Applied Mathematics",
     "email": "gandhih@my.erau.edu",
-    "photo": "",
+    "photo": "assets/team/haitish.jpg",
     "linkedin": "https://www.linkedin.com/in/haitish-gandhi",
     "bio": "Researching different locomotive methods in space robotics and working on integrating a quadruped and quadcopter into one hybrid locomotion used for planetary exploration. Project name: HyDroQuad."
   },
@@ -64,7 +64,7 @@
     "role": "Undergraduate Research Assistant",
     "additionalInfo": "Aerospace Engineering with an Associate Degree in Applied Science – Business Administration",
     "email": "bonasorn@my.erau.edu",
-    "photo": "",
+    "photo": "assets/team/nicolas.jpg",
     "linkedin": "https://www.linkedin.com/in/nicolas-bonasoro",
     "bio": "Undergraduate Aerospace Engineering student researching lunar terrain operations and autonomous navigation. Work includes lunar habitat design, terramechanics, rover path planning and excavation, and improving safety in space operations."
   },
@@ -74,7 +74,7 @@
     "role": "Graduate Research Assistant - Master's Student",
     "additionalInfo": "Aerospace Engineering with a Minor in Computer Science",
     "email": "chhabrid@my.erau.edu",
-    "photo": "",
+    "photo": "assets/team/dheer.jpg",
     "linkedin": "https://www.linkedin.com/in/dheer-chhabria",
     "bio": "Space Robotics researcher focusing on quadruped robotics and developing their electronics, as well as the development and implementation of various sensor systems."
   },
@@ -84,7 +84,7 @@
     "role": "Undergraduate Research Assistant",
     "additionalInfo": "Aerospace Engineering",
     "email": "nagerk1@my.erau.edu",
-    "photo": "",
+    "photo": "assets/team/kylie.jpg",
     "linkedin": "https://www.linkedin.com/in/kylie-nager",
     "bio": "Systems-oriented CubeSat resilience researcher focused on advancing the reliability and robustness of CubeSat design to ensure mission success through architecture, estimator-aware fault management, and V&V, applicable across subsystems."
   },
