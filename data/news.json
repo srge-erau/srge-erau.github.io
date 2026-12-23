@@ -97,12 +97,12 @@
     "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University"
   },
   {
-    "id": "new-paper-helps-legged-robots-track-their-own-motion",
-    "title": "New paper helps legged robots track their own motion",
+    "id": "leg-odometry-paper-published-at-corl-2026",
+    "title": "Leg odometry paper published at CoRL 2026",
     "date": "2026-10-10",
     "date_label": "October 2026",
     "category": "Publication",
-    "summary": "Emre Girgin and Cagri Kilic show how a robot can learn when a foot is firmly planted, without foot force sensors. The paper was written for the Conference on Robot Learning.",
+    "summary": "Emre Girgin and Cagri Kilic show how a legged robot can learn when a foot is firmly planted, without foot force sensors, to better track its own motion. The paper was published at the Conference on Robot Learning.",
     "links": [
       {
         "label": "Paper",
