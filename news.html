@@ -462,6 +462,7 @@
                         ${item.image ? `
                             <figure>
                                 <a href="${item.image}" target="_blank" rel="noopener"><img src="${item.image}" alt="${item.image_alt || item.title}" loading="lazy"></a>
+                                ${item.image_caption ? `<figcaption>${item.image_caption}</figcaption>` : ''}
                                 ${item.image_credit ? `<figcaption>Photo: ${item.image_credit}</figcaption>` : ''}
                             </figure>` : ''}
                     </article>`;
