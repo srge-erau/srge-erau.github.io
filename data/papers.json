@@ -313,11 +313,10 @@
     "authors": "K. Nager, J. Kirk, C. Kilic",
     "venue": "Small Satellite Conference (SmallSat), SSC26-P2-26",
     "year": "2026",
-    "link": "https://doi.org/10.26077/yn8v-p151",
+    "link": "https://digitalcommons.usu.edu/smallsat/2026/all2026/97/",
     "id": "32",
     "type": "Conference",
-    "month": 8,
-    "conferenceRecord": "https://digitalcommons.usu.edu/smallsat/2026/all2026/97/"
+    "month": 8
   },
   {
     "title": "A Hamiltonian Perturbation Framework for Interpreting the Circular Restricted Three-Body Problem as a Deformation of the Two-Fixed Centers Problem",
