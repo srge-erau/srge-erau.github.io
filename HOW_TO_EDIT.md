@@ -55,3 +55,8 @@ Photos straight from a phone can carry the location where they were taken; remov
 These are built into the page, so editing a file on GitHub does not change them: research areas
 (`data/research_areas.json`), the home page sections, the projects
 list, and the design. Ask whoever maintains the site's source to rebuild it.
+
+## Research topic pages
+
+The text, picture, people, papers and projects of each topic are in `RESEARCH_INFO` in `index.html`.
+People are names from the Team page, papers are ids from `data/papers.json`, projects are repository names.
