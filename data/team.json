@@ -48,19 +48,6 @@
     "fullBio": "Jasmine develops control strategies for spacecraft and robotic manipulators. She uses model predictive control to study how a servicing spacecraft stabilizes a tumbling satellite after capture."
   },
   {
-    "id": "sefa-sahin",
-    "name": "Sefa Sahin",
-    "email": "",
-    "photo": "assets/team/sefa_sahin.jpg",
-    "role": "Graduate Research Assistant - PhD Student",
-    "bio": "Sefa’s research interests include vehicle dynamics and planetary mobility.",
-    "fullBio": "Sefa is interested in how mechanical design affects the mobility and stability of ground vehicles. He explores how a rover’s suspension distributes weight across its wheels.",
-    "focus": "Vehicle dynamics and planetary mobility",
-    "areas": [
-      "surface"
-    ]
-  },
-  {
     "id": "justin-turnau",
     "name": "Justin Turnau",
     "email": "",
