@@ -8,6 +8,12 @@
     "summary": "The talk, on estimating terrain properties from images and surface shape, is set for the 2027 APS Global Physics Summit.",
     "people": [
       "Vladimir Garmanov"
+    ],
+    "links": [
+      {
+        "label": "APS Global Physics Summit 2027",
+        "url": "https://www.aps.org/events/2027/summit"
+      }
     ]
   },
   {
@@ -21,6 +27,16 @@
       "Jasmine Nakladov",
       "James H. Kirk",
       "Akash Joseph"
+    ],
+    "links": [
+      {
+        "label": "AAS/AIAA Space Flight Mechanics Meeting 2027",
+        "url": "https://space-flight.org/docs/2027_winter/2027_winter.html"
+      },
+      {
+        "label": "AAS Guidance and Control Conference 2027 (PDF)",
+        "url": "https://aas-rocky-mountain-section.org/wp-content/uploads/2026/07/49th_AAS_GNC_Conference_Flyer_RevC.pdf"
+      }
     ]
   },
   {
@@ -33,6 +49,12 @@
     "people": [
       "Vladimir Garmanov",
       "Julia Cortese"
+    ],
+    "links": [
+      {
+        "label": "IEEE/ION PLANS conference",
+        "url": "https://www.ion.org/plans/"
+      }
     ]
   },
   {
@@ -41,7 +63,13 @@
     "date": "2026-12-01",
     "date_label": "December 2026",
     "category": "Publication",
-    "summary": "Kyah Adams, Ibrahim H. Yeter and Cagri Kilic are studying how students experience an interactive orbital mechanics lesson."
+    "summary": "Kyah Adams, Ibrahim H. Yeter and Cagri Kilic are studying how students experience an interactive orbital mechanics lesson.",
+    "links": [
+      {
+        "label": "ASEE Annual Conference 2027",
+        "url": "https://www.asee.org/events/Conferences-and-Meetings/2027-Annual-Conference-Exposition"
+      }
+    ]
   },
   {
     "id": "nineteen-srge-students-present-15-posters-at-fall-symposium",
@@ -53,7 +81,13 @@
     "image": "assets/news/fall-symposium.jpg",
     "image_alt": "SRGE members beside their posters at the Fall Research Symposium",
     "image_width": 1400,
-    "image_height": 797
+    "image_height": 797,
+    "links": [
+      {
+        "label": "Embry-Riddle Office of Undergraduate Research",
+        "url": "https://commons.erau.edu/db-office-undergraduate-research/"
+      }
+    ]
   },
   {
     "id": "five-srge-papers-accepted-for-aiaa-scitech-2027",
@@ -61,7 +95,13 @@
     "date": "2026-10-31",
     "date_label": "Fall 2026",
     "category": "Publication",
-    "summary": "The papers cover lunar soil models, soil probe experiments, lunar route planning, Mars rover computing and orbit control near the Moon."
+    "summary": "The papers cover lunar soil models, soil probe experiments, lunar route planning, Mars rover computing and orbit control near the Moon.",
+    "links": [
+      {
+        "label": "AIAA SciTech Forum",
+        "url": "https://scitech.aiaa.org"
+      }
+    ]
   },
   {
     "id": "epic-grant-supports-a-second-lunar-soil-testing-rover",
@@ -69,7 +109,13 @@
     "date": "2026-10-30",
     "date_label": "Fall 2026",
     "category": "Grant",
-    "summary": "SRGE students are developing the rover with support from Embry-Riddle."
+    "summary": "SRGE students are developing the rover with support from Embry-Riddle.",
+    "links": [
+      {
+        "label": "Embry-Riddle Office of Undergraduate Research",
+        "url": "https://commons.erau.edu/db-office-undergraduate-research/"
+      }
+    ]
   },
   {
     "id": "three-students-earn-fall-aura-research-scholarships",
@@ -82,6 +128,12 @@
       "Justin Campos",
       "Vladimir Garmanov",
       "Campbell Chludzinski"
+    ],
+    "links": [
+      {
+        "label": "Embry-Riddle Office of Undergraduate Research",
+        "url": "https://commons.erau.edu/db-office-undergraduate-research/"
+      }
     ]
   },
   {
@@ -93,7 +145,11 @@
     "summary": "Samantha Rogers presented work with Chloe Arnold on identifying spacecraft parts that a robot could grasp, at the third SpaceU Symposium.",
     "links": [
       {
-        "label": "Symposium",
+        "label": "Symposium program, page 28 (PDF)",
+        "url": "https://fsi.ucf.edu/wp-content/uploads/sites/4/2026/10/SpaceU_Symposium_Program_v13.pdf#page=28"
+      },
+      {
+        "label": "SpaceU Symposium",
         "url": "https://www.ucf.edu/spaceweek/symposium/"
       }
     ],
@@ -111,6 +167,12 @@
     "summary": "His research looks at how natural orbital motion can help spacecraft travel between Earth and the Moon.",
     "people": [
       "Akash Joseph"
+    ],
+    "links": [
+      {
+        "label": "NASA: 2026 von Braun Space Exploration Symposium",
+        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-2026-von-braun-space-exploration-symposium/"
+      }
     ]
   },
   {
@@ -124,7 +186,13 @@
     "image_alt": "Three demonstrators stand with SRGE robots on the Embry-Riddle seal",
     "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University",
     "image_width": 1000,
-    "image_height": 750
+    "image_height": 750,
+    "links": [
+      {
+        "label": "More photos in the gallery",
+        "url": "#/gallery"
+      }
+    ]
   },
   {
     "id": "leg-odometry-paper-published-at-corl-2026",
@@ -135,8 +203,12 @@
     "summary": "Emre Girgin and Cagri Kilic show how a legged robot can learn when a foot is firmly planted, without foot force sensors, to better track its own motion.",
     "links": [
       {
-        "label": "Paper",
+        "label": "Paper: Learning Contact Representation for Leg Odometry",
         "url": "https://arxiv.org/abs/2606.05501"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/egirgin/leg-odometry-contact-representation"
       }
     ],
     "image": "assets/news/fig-leg-odometry.webp",
@@ -156,6 +228,10 @@
     "summary": "The two-day event had six panels and 38 speakers and panelists from industry, government and universities. James H. Kirk moderated the panel on space robotics and autonomy.",
     "links": [
       {
+        "label": "Embry-Riddle News: ASTRA Workshop",
+        "url": "https://erau.edu/about/news-and-stories/news/astra-workshop-takes-eagles-through-the-many-worlds-of-the-space-industry"
+      },
+      {
         "label": "Program and recordings",
         "url": "https://astraworkshop.org/past-workshops/2026/"
       }
@@ -174,7 +250,7 @@
     "summary": "James H. Kirk and Cagri Kilic examined why estimates of debris smaller than 10 centimeters differ, in Frontiers in Space Technologies.",
     "links": [
       {
-        "label": "Paper",
+        "label": "Paper: A review of modeling assumptions, uncertainty, and validation limits in the evolution of sub-10 cm orbital debris populations",
         "url": "https://doi.org/10.3389/frspt.2026.1893179"
       }
     ],
@@ -189,7 +265,17 @@
     "date": "2026-10-05",
     "date_label": "October 2026",
     "category": "Publication",
-    "summary": "Rithika Nagarajan led two studies with SRGE and the STAR Group on how a lunar lander touches down and what can cause it to tip."
+    "summary": "Rithika Nagarajan led two studies with SRGE and the STAR Group on how a lunar lander touches down and what can cause it to tip.",
+    "links": [
+      {
+        "label": "Paper: Geometric Modeling of Multi-Contact Touchdown Dynamics and Stability of Lunar Landers",
+        "url": "https://iafastro.directory/iac/paper/id/113004/summary/"
+      },
+      {
+        "label": "Paper: AI-Enabled Physics-Based Framework for Tip-Over Risk Prediction in Lunar Lander Touchdown",
+        "url": "https://iafastro.directory/iac/paper/id/113008/summary/"
+      }
+    ]
   },
   {
     "id": "lunar-soil-and-landing-research-at-magic",
@@ -201,6 +287,12 @@
     "people": [
       "Julia Cortese",
       "Nicolas Bonasoro"
+    ],
+    "links": [
+      {
+        "label": "MaGIC 2026 program",
+        "url": "https://sbel.wisc.edu/outreach/magic/magic-2026/"
+      }
     ]
   },
   {
@@ -214,7 +306,13 @@
     "image_alt": "SRGE members in the lab in August 2026",
     "image_caption": "The SRGE team, August 2026",
     "image_width": 1000,
-    "image_height": 673
+    "image_height": 673,
+    "links": [
+      {
+        "label": "Meet the team",
+        "url": "#/team"
+      }
+    ]
   },
   {
     "id": "kylie-nager-wins-first-place-at-smallsat",
@@ -225,8 +323,12 @@
     "summary": "Her poster on HELIO won the student poster competition. The project uses solar forecasts to give satellite operators time to respond to space weather.",
     "links": [
       {
-        "label": "Poster",
-        "url": "https://digitalcommons.usu.edu/smallsat/2026/all2026/97/"
+        "label": "Paper: HELIO: AI Solar Weather Forecasting for Proactive Small Satellite Constellation Response",
+        "url": "https://doi.org/10.26077/yn8v-p151"
+      },
+      {
+        "label": "Poster: HELIO: Heliophysics Enhanced Learning for Intelligent Orbits",
+        "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/poster-session/107"
       }
     ],
     "image": "assets/news/smallsat-award.jpg",
@@ -251,7 +353,13 @@
     "date": "2026-07-29",
     "date_label": "July 29, 2026",
     "category": "Event",
-    "summary": "Students shared work on lunar landing simulation, rover route mapping and identifying satellite parts for servicing."
+    "summary": "Students shared work on lunar landing simulation, rover route mapping and identifying satellite parts for servicing.",
+    "links": [
+      {
+        "label": "Embry-Riddle Office of Undergraduate Research",
+        "url": "https://commons.erau.edu/db-office-undergraduate-research/"
+      }
+    ]
   },
   {
     "id": "srge-research-at-the-astrodynamics-specialist-conference",
@@ -262,6 +370,16 @@
     "summary": "In Whistler, Canada, Akash Joseph presented on motion in the Earth–Moon system. Tyler Barr presented joint work on making spacecraft AI decisions easier to explain.",
     "people": [
       "Akash Joseph"
+    ],
+    "links": [
+      {
+        "label": "Paper: A Hamiltonian Perturbation Framework for Interpreting the Circular Restricted Three-Body Problem as a Deformation of the Two-Fixed Centers Problem",
+        "url": "https://www.space-flight.org/docs/2026_summer/Program.pdf#page=21"
+      },
+      {
+        "label": "Paper: Design Principles for Explainable and Adaptive AI in Space Differential Games",
+        "url": "https://www.space-flight.org/docs/2026_summer/Program.pdf#page=19"
+      }
     ]
   },
   {
@@ -273,7 +391,7 @@
     "summary": "Luca Sportelli, Tyler Barr, Cagri Kilic and Di Wu studied how AI can help a spacecraft adapt as it approaches another vehicle.",
     "links": [
       {
-        "label": "Preprint",
+        "label": "Paper: AI-Augmented Model Predictive Control for Safe and Adaptive Rendezvous and Proximity Operations",
         "url": "https://arxiv.org/abs/2607.16630"
       }
     ],
@@ -301,7 +419,7 @@
     "summary": "A preprint led by Tuba Girgin, with Embry-Riddle and Carnegie Mellon researchers, shows how a robot can learn where to place its foot to push an object.",
     "links": [
       {
-        "label": "Preprint",
+        "label": "Paper: Affordance-Based Hierarchical Reinforcement Learning for Quadruped Pedipulation",
         "url": "https://arxiv.org/abs/2606.07506"
       }
     ],
@@ -321,7 +439,13 @@
     "image": "assets/news/students-as-partners.jpg",
     "image_alt": "Cagri Kilic and Grace Battaglia at the Students as Partners event",
     "image_width": 1200,
-    "image_height": 900
+    "image_height": 900,
+    "links": [
+      {
+        "label": "Embry-Riddle Center for Teaching and Learning Excellence",
+        "url": "https://erau.edu/leadership/ctle"
+      }
+    ]
   },
   {
     "id": "ocelot-shares-code-and-data-for-tracking-legged-robots",
@@ -332,7 +456,7 @@
     "summary": "Emre Girgin and Cagri Kilic released a preprint, open-source software and a dataset covering 29 runs and 2.4 kilometers.",
     "links": [
       {
-        "label": "Preprint",
+        "label": "Paper: OCELOT: Odometry and Contact Estimation for Legged Robots",
         "url": "https://arxiv.org/abs/2605.21863"
       },
       {
@@ -369,11 +493,11 @@
     "summary": "James H. Kirk presented on tracking small orbital debris. Akash Joseph studied how releasing a CubeSat near the Moon affects where it travels.",
     "links": [
       {
-        "label": "Debris paper",
+        "label": "Paper: Eliminating Range Constraints for Optical Tracking of Sub-10 cm Orbital Debris",
         "url": "https://doi.org/10.2514/6.2026-3095"
       },
       {
-        "label": "CubeSat paper",
+        "label": "Paper: Poincaré Section Analysis of CubeSat Deployment Dynamics from NRHO in the Earth-Moon CR3BP",
         "url": "https://doi.org/10.2514/6.2026-3050"
       }
     ],
@@ -404,6 +528,12 @@
       "James H. Kirk",
       "Garrett Seyler",
       "Jose Walker DeMedeiros"
+    ],
+    "links": [
+      {
+        "label": "Meet the team",
+        "url": "#/team"
+      }
     ]
   },
   {
@@ -424,7 +554,17 @@
     "image": "assets/news/ksc-visit.jpg",
     "image_alt": "Group standing in front of the rockets at Kennedy Space Center",
     "image_width": 1400,
-    "image_height": 1054
+    "image_height": 1054,
+    "links": [
+      {
+        "label": "Embry-Riddle News: Florida’s space ecosystem",
+        "url": "https://news.erau.edu/headlines/embry-riddle-universities-nasa-space-companies-florida-space-ecosystem"
+      },
+      {
+        "label": "University of Florida: consortium launch",
+        "url": "https://news.ufl.edu/2026/04/florida-space-research-consortium/"
+      }
+    ]
   },
   {
     "id": "cagri-kilic-named-research-faculty-mentor-of-the-year",
@@ -435,7 +575,7 @@
     "summary": "Embry-Riddle’s Daytona Beach campus recognized Kilic at Discovery Day for mentoring student researchers.",
     "links": [
       {
-        "label": "ERAU News",
+        "label": "Embry-Riddle News: record year for student research",
         "url": "https://erau.edu/about/news-and-stories/news/record-number-embry-riddle-students-present-research-campus-forums-national-conference"
       }
     ],
@@ -452,6 +592,16 @@
     "summary": "The College of Engineering recognized Nager, who leads the HELIO space weather project.",
     "people": [
       "Kylie Nager"
+    ],
+    "links": [
+      {
+        "label": "Poster: HELIO: Heliophysics Enhanced Learning for Intelligent Orbits",
+        "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/poster-session/107"
+      },
+      {
+        "label": "Paper: HELIO: AI Solar Weather Forecasting for Proactive Small Satellite Constellation Response",
+        "url": "https://doi.org/10.26077/yn8v-p151"
+      }
     ]
   },
   {
@@ -463,8 +613,20 @@
     "summary": "Projects included ground-probing rovers, foot contact sensing, solar storms, spacecraft control and satellite repair.",
     "links": [
       {
-        "label": "Posters",
+        "label": "Discovery Day 2026 posters",
         "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/"
+      },
+      {
+        "label": "Poster: HELIO: Heliophysics Enhanced Learning for Intelligent Orbits",
+        "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/poster-session/107"
+      },
+      {
+        "label": "Poster: Orbital Servicing Calibration and Repair (O.S.C.A.R.)",
+        "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/poster-session/146"
+      },
+      {
+        "label": "Poster: Feasibility of High-Throughput Onboard AI for Mars Rovers Under Solar Constraints",
+        "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/poster-session/100"
       }
     ]
   },
@@ -477,6 +639,16 @@
     "summary": "Gupta shared his work at the National Conference on Undergraduate Research for the second year in a row.",
     "people": [
       "Aashman Gupta"
+    ],
+    "links": [
+      {
+        "label": "Embry-Riddle News: record year for student research",
+        "url": "https://erau.edu/about/news-and-stories/news/record-number-embry-riddle-students-present-research-campus-forums-national-conference"
+      },
+      {
+        "label": "Poster: Feasibility of High-Throughput Onboard AI for Mars Rovers Under Solar Constraints",
+        "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/poster-session/100"
+      }
     ]
   },
   {
@@ -493,7 +665,13 @@
     "image_alt": "U.S. National Science Foundation logo",
     "image_width": 360,
     "image_height": 160,
-    "logo": true
+    "logo": true,
+    "links": [
+      {
+        "label": "NSF Graduate Research Fellowship Program",
+        "url": "https://www.nsf.gov/funding/initiatives/grfp"
+      }
+    ]
   },
   {
     "id": "srge-fleet-grows-to-13-four-legged-robots",
@@ -506,7 +684,13 @@
     "image_alt": "A wheeled four-legged robot crosses a campus road",
     "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University",
     "image_width": 1000,
-    "image_height": 667
+    "image_height": 667,
+    "links": [
+      {
+        "label": "See our robots",
+        "url": "#/team"
+      }
+    ]
   },
   {
     "id": "three-students-earn-spring-aura-research-scholarships",
@@ -519,6 +703,12 @@
       "James H. Kirk",
       "Kylie Nager",
       "Payton Miller"
+    ],
+    "links": [
+      {
+        "label": "Embry-Riddle Office of Undergraduate Research",
+        "url": "https://commons.erau.edu/db-office-undergraduate-research/"
+      }
     ]
   },
   {
@@ -532,6 +722,16 @@
       "Aashman Gupta",
       "Samantha Rogers",
       "Chloe Arnold"
+    ],
+    "links": [
+      {
+        "label": "Embry-Riddle News: record year for student research",
+        "url": "https://erau.edu/about/news-and-stories/news/record-number-embry-riddle-students-present-research-campus-forums-national-conference"
+      },
+      {
+        "label": "Embry-Riddle Office of Undergraduate Research",
+        "url": "https://commons.erau.edu/db-office-undergraduate-research/"
+      }
     ]
   },
   {
@@ -543,6 +743,16 @@
     "summary": "The program supports his study of how much computing a solar-powered Mars rover can sustain.",
     "people": [
       "Aashman Gupta"
+    ],
+    "links": [
+      {
+        "label": "Poster: Feasibility of High-Throughput Onboard AI for Mars Rovers Under Solar Constraints",
+        "url": "https://commons.erau.edu/discovery-day/db-discovery-day-2026/poster-session/100"
+      },
+      {
+        "label": "Embry-Riddle News: record year for student research",
+        "url": "https://erau.edu/about/news-and-stories/news/record-number-embry-riddle-students-present-research-campus-forums-national-conference"
+      }
     ]
   },
   {
@@ -582,8 +792,28 @@
     "summary": "Fourteen lab members attended the forum in Orlando. The papers covered how robots walk, push, assemble structures and explore in groups.",
     "links": [
       {
-        "label": "Publications",
-        "url": "./publications.html"
+        "label": "Paper: Torque-Level NMPC for Robust End-Effector Control Under Quadruped Base-Induced Disturbances",
+        "url": "https://doi.org/10.2514/6.2026-2751"
+      },
+      {
+        "label": "Paper: Autonomous Robotic Assembly for Planetary Missions: A Dual Arm LEGO Based Simulation Study",
+        "url": "https://doi.org/10.2514/6.2026-2585"
+      },
+      {
+        "label": "Paper: Hybrid Hierarchical Swarm Robots for Planetary Exploration",
+        "url": "https://doi.org/10.2514/6.2026-2423"
+      },
+      {
+        "label": "Paper: Design and Simulation of HyDroQuad: A Drone-Quadruped Hybrid for Lightweight Multi-Modal Locomotion",
+        "url": "https://doi.org/10.2514/6.2026-1119"
+      },
+      {
+        "label": "Paper: Advanced Manufacturing and Materials of a Bio-mimetic Hoof for Space Robotics Applications",
+        "url": "https://doi.org/10.2514/6.2026-2424"
+      },
+      {
+        "label": "Paper: Non-Prehensile Robotic Pushing Strategies for Sloped Terrain and Planetary Surface Conditions",
+        "url": "https://doi.org/10.2514/6.2026-2245"
       }
     ],
     "image": "assets/news/scitech-group.jpg",
@@ -600,6 +830,16 @@
     "summary": "Cagri Kilic and Francisco Crespo advise his work on how spacecraft move between Earth and the Moon.",
     "people": [
       "Akash Joseph"
+    ],
+    "links": [
+      {
+        "label": "Paper: Poincaré Section Analysis of CubeSat Deployment Dynamics from NRHO in the Earth-Moon CR3BP",
+        "url": "https://doi.org/10.2514/6.2026-3050"
+      },
+      {
+        "label": "Paper: A Hamiltonian Perturbation Framework for Interpreting the Circular Restricted Three-Body Problem as a Deformation of the Two-Fixed Centers Problem",
+        "url": "https://www.space-flight.org/docs/2026_summer/Program.pdf#page=21"
+      }
     ]
   },
   {
@@ -642,7 +882,13 @@
     "date": "2025-08-05",
     "date_label": "August 2025",
     "category": "Grant",
-    "summary": "Cagri Kilic and Ghada Ellithy are studying how a rover can use orbital images and a soil probe to choose where to drive on the Moon."
+    "summary": "Cagri Kilic and Ghada Ellithy are studying how a rover can use orbital images and a soil probe to choose where to drive on the Moon.",
+    "links": [
+      {
+        "label": "Florida Space Research Program",
+        "url": "https://floridaspacegrant.org/?p=6391"
+      }
+    ]
   },
   {
     "id": "rock-pushing-research-presented-at-icra",
@@ -653,8 +899,12 @@
     "summary": "Tuba Girgin, Emre Girgin and Cagri Kilic studied how a robot can decide whether it can push a rock out of its path.",
     "links": [
       {
-        "label": "Paper",
+        "label": "Paper: Learning Rock Pushability on Rough Planetary Terrain",
         "url": "https://arxiv.org/abs/2505.09833"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/srge-erau/rock-push-affordance"
       }
     ],
     "image": "assets/news/icra-poster.jpg",
@@ -672,7 +922,13 @@
     "image": "assets/news/discovery-day-group.jpg",
     "image_alt": "SRGE members in the poster hall at Discovery Day 2025",
     "image_width": 1000,
-    "image_height": 563
+    "image_height": 563,
+    "links": [
+      {
+        "label": "Embry-Riddle News: Discovery Day 2025",
+        "url": "https://news.erau.edu/headlines/a-record-year-for-student-research-projects-showcased-at-annual-embry-riddle-symposiums"
+      }
+    ]
   },
   {
     "id": "study-looks-at-locating-vehicles-using-only-distance-measure",
@@ -683,7 +939,11 @@
     "summary": "Uthman Olawoye, Cagri Kilic and Jason N. Gross prepared the paper for IEEE/ION PLANS 2025.",
     "links": [
       {
-        "label": "Paper",
+        "label": "Paper: Analysis of the Unscented Transform for Cooperative Localization with only Inter-Vehicle Ranging Information",
+        "url": "https://doi.org/10.1109/PLANS61210.2025.11028384"
+      },
+      {
+        "label": "Free version on arXiv",
         "url": "https://arxiv.org/abs/2504.07242"
       }
     ]
@@ -709,7 +969,13 @@
     "image": "assets/news/aiaa-regional-talk.jpg",
     "image_alt": "Haitish Gandhi presents research on hybrid robot movement",
     "image_width": 1000,
-    "image_height": 750
+    "image_height": 750,
+    "links": [
+      {
+        "label": "Paper: Planetary Locomotion Systems for Enhanced Mobility Through Hybrid and Adaptive Methods",
+        "url": "https://doi.org/10.2514/6.2025-98207"
+      }
+    ]
   },
   {
     "id": "student-grants-support-two-new-robot-designs",
@@ -721,7 +987,17 @@
     "image": "assets/news/hydroquad-prototype.jpg",
     "image_alt": "The HyDroQuad prototype combines four legs with propellers",
     "image_width": 675,
-    "image_height": 532
+    "image_height": 532,
+    "links": [
+      {
+        "label": "Paper: Design and Simulation of HyDroQuad: A Drone-Quadruped Hybrid for Lightweight Multi-Modal Locomotion",
+        "url": "https://doi.org/10.2514/6.2026-1119"
+      },
+      {
+        "label": "Paper: Advanced Manufacturing and Materials of a Bio-mimetic Hoof for Space Robotics Applications",
+        "url": "https://doi.org/10.2514/6.2026-2424"
+      }
+    ]
   },
   {
     "id": "seed-grant-launches-sentinel-navigation-project",
@@ -737,6 +1013,12 @@
     "date": "2025-01-18",
     "summary": "The new site brings together the lab’s research, team, publications and news.",
     "category": "Lab News",
-    "date_label": "January 18, 2025"
+    "date_label": "January 18, 2025",
+    "links": [
+      {
+        "label": "SRGE Lab at Embry-Riddle",
+        "url": "https://erau.edu/research-and-innovation/labs/space-robotics-and-generative-estimation-lab"
+      }
+    ]
   }
 ]
