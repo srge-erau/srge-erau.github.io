@@ -60,3 +60,11 @@ list, and the design. Ask whoever maintains the site's source to rebuild it.
 
 The text, picture, people, papers and projects of each topic are in `RESEARCH_INFO` in `index.html`.
 People are names from the Team page, papers are ids from `data/papers.json`, projects are repository names.
+
+## How the published pages are made
+Every page has its own address, for example `/team/akash-joseph/`. Each time `main` changes, GitHub runs `tools/build-pages.mjs`, which makes one file per page from `index.html` and `data/*.json`. Nothing in `_site` is edited by hand.
+
+- People, papers and news you add in `data/` get their own page and join the list for search engines automatically.
+- Page titles and descriptions for search results are in `PAGE_INFO` and `pageInfo()` in `index.html`.
+- If you rebuild `index.html` from other sources, start from the version on GitHub, or these changes are lost. The build stops, and the website stays as it was, if a page or link is broken.
+- To try it on your computer (needs Node and Google Chrome): `cd tools && npm ci && npm run build`, then `npx serve ../_site`.

@@ -6,3 +6,6 @@ node_modules/
 .claude/
 tmpclaude-*
 nul
+
+# Made by tools/build-pages.mjs
+_site/

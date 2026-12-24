@@ -1,0 +1,7 @@
+{
+  "name": "srge-site-tools",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build-pages.mjs" },
+  "dependencies": { "playwright-core": "1.55.1" }
+}
