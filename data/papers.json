@@ -68,7 +68,8 @@
     "link": "https://arxiv.org/abs/2505.09833",
     "id": "6",
     "type": "Conference",
-    "code": "https://github.com/srge-erau/rock-push-affordance"
+    "code": "https://github.com/srge-erau/rock-push-affordance",
+    "summary": "Robots usually drive around obstacles. This paper studies another option: a mobile robot with an arm pushes the obstacle off the path, so robots that follow have a clear route. The robot first judges the rock and the ground with its camera, then uses the force it feels while pushing to decide whether the rock can be moved."
   },
   {
     "title": "Analysis of the Unscented Transform for Cooperative Localization with only Inter-Vehicle Ranging Information",
@@ -122,7 +123,8 @@
     "year": "2023",
     "link": "https://doi.org/10.3389/frobt.2023.1149080",
     "id": "12",
-    "type": "Journal"
+    "type": "Journal",
+    "summary": "Describes a team of simulated rovers that search for, dig up and carry resources on the Moon, built for NASA’s Space Robotics Challenge Phase 2. It covers how the rovers detect slipping and getting stuck, recover, dock with each other and share tasks. The solution completed every task in the challenge and placed sixth."
   },
   {
     "title": "Pseudo-Measurements in a Decentralized Cooperative Localization",
@@ -141,7 +143,8 @@
     "link": "https://doi.org/10.55417/fr.2022054",
     "id": "14",
     "type": "Journal",
-    "openVersion": "https://arxiv.org/abs/2207.13629"
+    "openVersion": "https://arxiv.org/abs/2207.13629",
+    "summary": "Mars rovers usually detect wheel slip with cameras, which struggle on featureless ground and in the dark. This method detects slip using only a motion sensor and wheel encoders. In field tests it detected slip with more than 92% accuracy over drives of about 150 m."
   },
   {
     "title": "NASA Space Robotics Challenge 2 Qualification Round: An Approach to Autonomous Lunar Rover Operations",
@@ -151,7 +154,8 @@
     "link": "https://ieeexplore.ieee.org/document/9642033",
     "id": "15",
     "type": "Journal",
-    "openVersion": "https://arxiv.org/abs/2109.09620"
+    "openVersion": "https://arxiv.org/abs/2109.09620",
+    "summary": "Shares how Team Mountaineers designed autonomous rovers for the qualification round of NASA’s Space Robotics Challenge Phase 2, held in a simulated lunar environment. The rovers had to find resources, dig them up, carry them and locate a target. Of 114 registered teams, the team was one of six to win the top qualification prize."
   },
   {
     "title": "Slip-Based Autonomous ZUPT through Gaussian Process to Improve Planetary Rover Localization",
@@ -161,7 +165,8 @@
     "link": "https://ieeexplore.ieee.org/document/9387093",
     "id": "16",
     "type": "Journal",
-    "openVersion": "https://arxiv.org/abs/2103.07587"
+    "openVersion": "https://arxiv.org/abs/2103.07587",
+    "summary": "A rover can correct its position estimate each time it stops, but stopping too often wastes time. This method predicts wheel slip while the rover drives and chooses when it should stop. In field tests on rough terrain it kept 3D position accuracy above 97% over 650 m drives."
   },
   {
     "title": "ZUPT Aided GNSS Factor Graph with Inertial Navigation Integration for Wheeled Robots",
@@ -171,7 +176,8 @@
     "link": "https://doi.org/10.33012/2021.18064",
     "id": "17",
     "type": "Conference",
-    "openVersion": "https://arxiv.org/abs/2112.07176"
+    "openVersion": "https://arxiv.org/abs/2112.07176",
+    "summary": "Shows that knowing when a wheeled robot is standing still improves satellite-based positioning. The stops are added as position constraints to the calculation. The method was tested on three datasets and compared with a version that uses satellite signals alone."
   },
   {
     "title": "A Comparison of Robust Kalman Filters for Improving Wheel-Inertial Odometry in Planetary Rovers",
@@ -181,7 +187,8 @@
     "link": "https://doi.org/10.33012/2021.17938",
     "id": "18",
     "type": "Conference",
-    "openVersion": "https://arxiv.org/abs/2112.07872"
+    "openVersion": "https://arxiv.org/abs/2112.07872",
+    "summary": "Compares several adaptive and robust Kalman filters for estimating a rover’s position from its wheels and motion sensor on rough ground with few visual features. Variational filters were more accurate than classical adaptive filters, coped with bad wheel measurements and drifted less over long distances."
   },
   {
     "title": "Team Mountaineers Space Robotic Challenge Phase-2 Qualification Round Preparation Report",
@@ -190,7 +197,8 @@
     "year": "2020",
     "link": "https://arxiv.org/abs/2003.09968",
     "id": "19",
-    "type": "Preprint"
+    "type": "Preprint",
+    "summary": "A short technical report on the simulation environment, virtual rover and software that Team Mountaineers built to prepare for the qualification round of NASA’s Space Robotics Challenge Phase 2."
   },
   {
     "title": "Field-Testing of a UAV-UGV Team for GNSS-Denied Navigation in Subterranean Environments",
@@ -209,7 +217,8 @@
     "link": "https://ieeexplore.ieee.org/document/8967634",
     "id": "21",
     "type": "Conference",
-    "openVersion": "https://arxiv.org/abs/1906.08849"
+    "openVersion": "https://arxiv.org/abs/1906.08849",
+    "summary": "Wheel slip makes it hard for a rover to track its position without cameras. Here the rover stops from time to time and uses the fact that it is standing still to correct its estimate, so slow camera-based corrections are needed less often. Tests against GPS show the accuracy, and the code and example data are public."
   },
   {
     "title": "Design of an Autonomous Precision Pollination Robot",
@@ -219,7 +228,8 @@
     "link": "https://ieeexplore.ieee.org/document/8594444",
     "id": "22",
     "type": "Conference",
-    "openVersion": "https://arxiv.org/abs/1808.10010"
+    "openVersion": "https://arxiv.org/abs/1808.10010",
+    "summary": "Presents BrambleBee, a robot designed to pollinate bramble plants in a greenhouse. It combines mapping, vision, path planning and a robotic arm, and borrows ideas from the behavior of bees."
   },
   {
     "title": "Maximum-Likelihood Power-Distortion Monitoring for GNSS-Signal Authentication",
@@ -229,7 +239,8 @@
     "link": "https://ieeexplore.ieee.org/document/8387427",
     "id": "23",
     "type": "Journal",
-    "openVersion": "https://arxiv.org/abs/1712.04501"
+    "openVersion": "https://arxiv.org/abs/1712.04501",
+    "summary": "Improves a detector that watches received power and signal distortion to spot GPS spoofing, jamming and reflected signals. The new version separates spoofing from jamming more accurately and raises fewer false alarms, at the cost of more computation."
   },
   {
     "title": "Spacecraft Relative Navigation using Only Range-Rate Measurements",
@@ -276,7 +287,15 @@
     "id": "28",
     "type": "Conference",
     "month": 10,
-    "code": "https://github.com/egirgin/leg-odometry-contact-representation"
+    "code": "https://github.com/egirgin/leg-odometry-contact-representation",
+    "summary": "To track its position, a legged robot must know when each foot is firmly on the ground. This method learns that from the robot’s joint and motion sensors alone, with no force sensors and no labeled data. It gave the lowest position error among the methods compared, in simulation and on real terrain. The code and data are public.",
+    "figure": {
+      "src": "assets/news/fig-leg-odometry.webp",
+      "alt": "Diagram of the leg odometry method, from robot sensors on rock, grass and concrete to the estimated path",
+      "caption": "How the method turns leg and motion sensor data into an estimate of the robot’s path. Figure: Girgin and Kilic, CC BY 4.0.",
+      "w": 1600,
+      "h": 514
+    }
   },
   {
     "title": "Geometric Modeling of Multi-Contact Touchdown Dynamics and Stability of Lunar Landers",
@@ -306,7 +325,8 @@
     "link": "https://doi.org/10.3389/frspt.2026.1893179",
     "id": "31",
     "type": "Journal",
-    "month": 10
+    "month": 10,
+    "summary": "Reviews how current models predict the amount and motion of orbital debris smaller than 10 cm, which can end a mission but is hard to measure. The models rest on different assumptions and data. Their estimates differ by a factor of two to three at centimeter size, and by ten or more below 1 mm."
   },
   {
     "title": "HELIO: AI Solar Weather Forecasting for Proactive Small Satellite Constellation Response",
@@ -316,7 +336,8 @@
     "link": "https://digitalcommons.usu.edu/smallsat/2026/all2026/97/",
     "id": "32",
     "type": "Conference",
-    "month": 8
+    "month": 8,
+    "summary": "Solar storms heat and expand the upper atmosphere, which increases drag on small satellites in low orbits. HELIO is an AI tool, still in development, that turns space weather forecasts into a risk level, so operators can act sooner."
   },
   {
     "title": "A Hamiltonian Perturbation Framework for Interpreting the Circular Restricted Three-Body Problem as a Deformation of the Two-Fixed Centers Problem",
@@ -347,7 +368,15 @@
     "link": "https://arxiv.org/abs/2607.16630",
     "id": "35",
     "type": "Preprint",
-    "month": 7
+    "month": 7,
+    "summary": "Presents a controller for a spacecraft that must approach another spacecraft safely while others may interfere. A data-driven supervisor adjusts the controller’s settings instead of commanding the thrusters directly, so its behavior stays understandable. In simulations it was more robust than the same controller with fixed settings.",
+    "figure": {
+      "src": "assets/news/fig-rendezvous.webp",
+      "alt": "Diagram of the AI-assisted spacecraft control system",
+      "caption": "How the AI supervisor adjusts the spacecraft controller. Figure: Sportelli, Barr, Kilic and Wu.",
+      "w": 1600,
+      "h": 455
+    }
   },
   {
     "title": "Affordance-Based Hierarchical Reinforcement Learning for Quadruped Pedipulation",
@@ -357,7 +386,15 @@
     "link": "https://arxiv.org/abs/2606.07506",
     "id": "36",
     "type": "Preprint",
-    "month": 6
+    "month": 6,
+    "summary": "Teaches a four-legged robot to move objects with its foot, without a person planning the motion. The robot learns where to stand and where to touch the object, then walks there and acts. It was trained in simulation and tested on a real robot.",
+    "figure": {
+      "src": "assets/news/fig-pedipulation.webp",
+      "alt": "A four-legged robot walking up to a rock and pushing it with its front foot",
+      "caption": "The robot walks up to a rock, picks a contact point and pushes with its foot. Figure: Girgin et al., CC BY 4.0.",
+      "w": 1525,
+      "h": 1220
+    }
   },
   {
     "title": "OCELOT: Odometry and Contact Estimation for Legged Robots",
@@ -368,7 +405,15 @@
     "id": "37",
     "type": "Preprint",
     "month": 5,
-    "code": "https://github.com/srge-erau/leg_odometry_uncertainty"
+    "code": "https://github.com/srge-erau/leg_odometry_uncertainty",
+    "summary": "OCELOT tracks a legged robot’s position using only its motion sensor, joint sensors and foot force sensors. It checks each foot in two ways to tell firm contact from slipping. It was tested on 29 recorded runs, 2.4 km in total, over concrete, grass, pebbles and rock. The code and a ROS 2 package are public.",
+    "figure": {
+      "src": "assets/news/fig-ocelot.webp",
+      "alt": "A four-legged robot walking over concrete, tile, grass, pebbles and rock",
+      "caption": "OCELOT was tested on five kinds of ground. Figure: Girgin and Kilic, CC BY 4.0.",
+      "w": 1460,
+      "h": 514
+    }
   },
   {
     "title": "Eliminating Range Constraints for Optical Tracking of Sub-10 cm Orbital Debris",
