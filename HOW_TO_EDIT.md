@@ -37,7 +37,9 @@ Keep the newest item first. Pictures go in `assets/news/`.
 1. Upload the picture to `assets/gallery/` (JPG, about 1400 px on the long side).
 2. Add `{ "file": "assets/gallery/your-photo.jpg", "title": "Short description" }` to `data/gallery.json`.
 
-The first three entries are also shown on the home page. To remove a photo, delete its entry.
+The home page shows three photos at a time from a selected set: the `HOME_PHOTOS` list in `index.html`.
+To add one of your photos to it, add `photo-` plus the file name without its ending (for example `photo-your-photo`).
+Landscape pictures work best there. To remove a photo from the gallery, delete its entry.
 Photos straight from a phone can carry the location where they were taken; remove it before uploading.
 
 ## Research emblems and publications
