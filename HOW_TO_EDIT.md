@@ -71,3 +71,6 @@ Every page has its own address, for example `/team/akash-joseph/`. Each time `ma
 
 ## The Space Robotics guide
 The text of `/space-robotics/` is near `GUIDE_DATE` in `index.html`: `ROBOT_TYPES`, `ROBOT_HISTORY`, `ROBOT_CHALLENGES` and `GUIDE_QUESTIONS` are plain lists. Give every new fact a source link, and change `GUIDE_DATE` when the content changes. The "What is next" section names planned launch dates, so check it every few months.
+
+## More than one photo in a news story
+Add `"more_images": [{"src": "assets/news/photo.jpg", "alt": "...", "caption": "...", "w": 1400, "h": 900}]` to the story in `data/news.json`. These photos show under the text. `"image"` stays the main photo, and `"thumb"` is an optional smaller crop for the news list.

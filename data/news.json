@@ -156,6 +156,21 @@
     "people": [
       "Samantha Rogers",
       "Chloe Arnold"
+    ],
+    "image": "assets/news/spaceu-talk.jpg",
+    "thumb": "assets/news/thumb-spaceu-talk.jpg",
+    "image_alt": "A presenter at a podium beside a slide titled “Affordance-Based Grasp Identification for Autonomous Satellite Capture Using Image Segmentation”, while a co-author stands near the door",
+    "image_caption": "The talk at the third SpaceU Symposium, University of Central Florida.",
+    "image_width": 1400,
+    "image_height": 989,
+    "more_images": [
+      {
+        "src": "assets/news/spaceu-poster.jpg",
+        "alt": "Two students beside their research poster talk with three visitors",
+        "caption": "At the poster session, the students discuss the work with visitors.",
+        "w": 1400,
+        "h": 708
+      }
     ]
   },
   {
