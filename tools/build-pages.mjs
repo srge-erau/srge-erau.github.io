@@ -12,7 +12,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, '_site');
 const WEB = 'https://srge-erau.github.io/';
 const SKIP = new Set(['.git', '.github', '.gitignore', 'node_modules', '_site', 'tools', 'package.json', 'package-lock.json', 'HOW_TO_EDIT.md']);
-const REDIRECTS = { 'team.html': 'team', 'news.html': 'news', 'publications.html': 'publications', 'research.html': 'research' };
+// Old addresses such as /team.html. A file team.html next to the folder team/ can be served in place of the real page,
+// so these files are not published. The 'page not found' page sends their visitors to the new address.
+const OLD_PAGES = ['team', 'news', 'publications', 'research'];
 const hash = (x) => crypto.createHash('sha256').update(x).digest('hex').slice(0, 10);
 const attr = (x) => String(x).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const write = (file, data) => { const f = path.join(OUT, file); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); };
@@ -101,7 +103,8 @@ for (const route of routes) {
   if (!c.info.hide) listed.push([route, c.info.date]);
 }
 const lost = await capture('404');
-write('404.html', build('404', lost));
+for (const r of OLD_PAGES) fs.rmSync(path.join(OUT, r + '.html'), { force: true });
+write('404.html', build('404', lost).replace('</head>', () => `<script>var m=location.pathname.match(/^\\/(${OLD_PAGES.join('|')})\\.html$/);if(m)location.replace('/'+m[1]+'/')</script></head>`));
 await browser.close();
 server.close();
 if (errors.length) throw new Error('The page reported errors: ' + errors.join('; '));
@@ -110,7 +113,7 @@ if (errors.length) throw new Error('The page reported errors: ' + errors.join(';
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
   + listed.map(([r, d]) => `<url><loc>${attr(encodeURI(WEB + (r ? r + '/' : '')))}</loc>${/^\d{4}-\d\d-\d\d$/.test(d || '') ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${WEB}sitemap.xml\n`);
-for (const [f, r] of Object.entries(REDIRECTS)) write(f, `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>SRGE Lab</title><link rel="canonical" href="${WEB}${r}/"><meta http-equiv="refresh" content="0; url=/${r}/"></head><body><p><a href="/${r}/">This page has moved.</a></p></body></html>\n`);
+for (const r of routes) if (r && !r.includes('/') && fs.existsSync(path.join(OUT, r + '.html'))) throw new Error(`${r}.html would hide the page /${r}/`);
 
 // 4. Check that every link inside the site leads to a page or file that exists.
 const bad = new Set();
