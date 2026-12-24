@@ -35,6 +35,13 @@
     "photo": "assets/robots/max.jpg"
   },
   {
+    "id": "penetrometer-rover",
+    "name": "Penetrometer Rover",
+    "type": "Rover",
+    "description": "Rover that pushes a cone into the ground to measure how firm the soil is.",
+    "photo": "assets/robots/penetrometer-rover.jpg"
+  },
+  {
     "id": "hydroquad-mk1",
     "name": "Hydroquad MK1",
     "type": "Hybrid Drone Quadruped",
