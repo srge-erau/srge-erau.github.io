@@ -36,7 +36,7 @@
   },
   {
     "id": "penetrometer-rover",
-    "name": "Penetrometer Rover",
+    "name": "CPT Rover",
     "type": "Rover",
     "description": "Rover that pushes a cone into the ground to measure how firm the soil is.",
     "photo": "assets/robots/penetrometer-rover.jpg"
