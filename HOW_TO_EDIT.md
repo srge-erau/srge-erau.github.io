@@ -68,3 +68,6 @@ Every page has its own address, for example `/team/akash-joseph/`. Each time `ma
 - Page titles and descriptions for search results are in `PAGE_INFO` and `pageInfo()` in `index.html`.
 - If you rebuild `index.html` from other sources, start from the version on GitHub, or these changes are lost. The build stops, and the website stays as it was, if a page or link is broken.
 - To try it on your computer (needs Node and Google Chrome): `cd tools && npm ci && npm run build`, then `npx serve ../_site`.
+
+## The Space Robotics guide
+The text of `/space-robotics/` is near `GUIDE_DATE` in `index.html`: `ROBOT_TYPES`, `ROBOT_HISTORY`, `ROBOT_CHALLENGES` and `GUIDE_QUESTIONS` are plain lists. Give every new fact a source link, and change `GUIDE_DATE` when the content changes. The "What is next" section names planned launch dates, so check it every few months.

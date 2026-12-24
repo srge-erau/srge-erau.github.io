@@ -60,7 +60,7 @@ const errors = [];
 page.on('pageerror', (e) => errors.push(String(e)));
 await page.route((u) => !u.href.startsWith(base), (r) => r.abort());
 await page.goto(base, { waitUntil: 'networkidle' }); // networkidle: the lists in data/*.json have been read
-const routes = await page.evaluate(() => ['', 'about', 'facilities', 'join', 'search', ...routes.slice(1).map((r) => r.toLowerCase()),
+const routes = await page.evaluate(() => ['', 'space-robotics', 'about', 'facilities', 'join', 'search', ...routes.slice(1).map((r) => r.toLowerCase()),
   ...research.map((x) => 'research/' + x.id), ...projects.map((x) => 'projects/' + x.id), ...papers.map((x) => 'publications/' + x.id),
   ...team.map((x) => 'team/' + x.id), ...news.map((x) => 'news/' + x.id)]);
 
