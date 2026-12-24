@@ -103,8 +103,8 @@ body{font-size:17px;line-height:1.55}h1,h2,h3{font-weight:600;letter-spacing:-.0
 @media(max-width:680px){.hero-stage .hero-scene{--scene-zoom:1;left:0;width:100%;-webkit-mask-image:none;mask-image:none}}
 :root[data-theme=light] .hero-stage .hero-scene{--scene-lite:1}
 .hero-art .hero-media{transition:opacity .9s ease}
-.hero-art[data-slide="1"] .hero-media,.hero-art[data-slide="2"] .hero-media{opacity:0}
-.hero-art[data-slide="1"] .hero-scene[data-i="1"],.hero-art[data-slide="2"] .hero-scene[data-i="2"]{opacity:1}
+.hero-art:is([data-slide="1"],[data-slide="2"],[data-slide="3"]) .hero-media{opacity:0}
+.hero-art[data-slide="1"] .hero-scene[data-i="1"],.hero-art[data-slide="2"] .hero-scene[data-i="2"],.hero-art[data-slide="3"] .hero-scene[data-i="3"]{opacity:1}
 .hero-controls{position:absolute;right:max(6px,1.5%);bottom:0;display:flex;align-items:center;z-index:3;color:var(--ink);pointer-events:auto}
 .hero-controls button{display:flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:0 4px;border:0;border-radius:6px;background:transparent;color:inherit;cursor:pointer}
 .hero-pip i{display:block;width:16px;height:3px;border-radius:2px;background:currentColor;opacity:.3;transition:opacity .6s,width .6s}
@@ -173,6 +173,12 @@ body{font-size:17px;line-height:1.55}h1,h2,h3{font-weight:600;letter-spacing:-.0
 .tag-public:before{content:'';width:6px;height:6px;border-radius:50%;background:#3fbf7f}
 @media(min-width:901px){.project-row{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) 260px}}
 @media(max-width:900px){.project-meta{justify-content:flex-start;grid-column:1/-1}}
+
+.servicing-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:start}
+.servicing-scene{aspect-ratio:1.55}
+.servicing-scene canvas{--scene-zoom:.74}
+.servicing-lead{margin:0 0 10px}
+@media(max-width:800px){.servicing-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
 
 /* Team: photo cards */
 .member-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:30px 22px;margin-top:20px}
@@ -307,7 +313,7 @@ function sectionHead(t,r,l){return `<div class="section-head"><div class="sectio
 function pageHead(title,desc='',crumb=[]){return `<section class="page-banner"><div class="container page-head${crumb.length?' detail-head':''}">${crumb.length?`<div class="breadcrumb">${nav('','Home','')}${crumb.map(([r,l])=>`<span>/</span>${r?nav(r,l,''):`<span>${esc(l)}</span>`}`).join('')}</div>`:''}<p class="kicker">SRGE Lab / ${esc(crumb.length?crumb[0][1]:title)}</p><h1>${esc(title)}</h1>${desc?`<p>${esc(desc)}</p>`:''}</div></section>`}
 function page(title,desc,content,crumb=[]){return pageHead(title,desc,crumb)+`<div class="container page-content">${content}</div>`}
 function listTopics(di,full=false){return full?research.filter(r=>r.di===di).map(r=>entry(r.title,r.description,'research/'+r.id,'Explore topic →')).join(''):`<ul class="topic-list">${research.filter(r=>r.di===di).map(r=>`<li><a href="${path('research/'+r.id)}">${esc(r.title)} <span aria-hidden="true">→</span></a></li>`).join('')}</ul>`}
-function home(){return `<section class="hero" data-art="still"><div class="container"><div class="hero-copy"><p class="eyebrow">Space Robotics &amp; Generative Estimation</p><h1>Engineering <span>Space Autonomy</span></h1><p>Research in autonomous robotics, perception, estimation and control for orbital and planetary environments.</p><div class="actions">${btn('research','Explore research  →')}${btn('projects','View projects  →',true)}</div><div class="hero-index"><span>Embry-Riddle Aeronautical University</span><span>Daytona Beach, FL</span></div></div><figure class="static-figure" aria-label="Creation of Autonomy"><div class="hero-art"><video id="heroVideo" class="hero-media" muted playsinline preload="auto" disablepictureinpicture aria-hidden="true"><source src="media/hero-dark-1920.webm" type='video/webm; codecs="vp9"'><source src="media/hero-dark-1920.mp4" type='video/mp4; codecs="avc1.640028"'></video><img id="heroImg" class="hero-media" src="media/final-dark-1920.webp" alt="Stippled human hand reaching towards an unbranded robotic arm with a two-finger gripper" hidden><canvas class="scene hero-scene" data-i="1" data-scene="quadruped" data-manual role="img" aria-label="Animated dot drawing: a four-legged robot trots in and pushes a rock with its front paw"></canvas><canvas class="scene hero-scene" data-i="2" data-scene="rover" data-manual role="img" aria-label="Animated dot drawing: a four-wheeled rover drives over a rock and pushes a boulder along"></canvas><div class="hero-controls"><button type="button" class="hero-toggle" aria-label="Pause animation"></button><button type="button" class="hero-pip" data-go="0" aria-label="Show robot arm animation"><i></i></button><button type="button" class="hero-pip" data-go="1" aria-label="Show walking robot animation"><i></i></button><button type="button" class="hero-pip" data-go="2" aria-label="Show rover animation"><i></i></button></div></div></figure></div></section><section class="lab-strip" aria-label="Laboratory directory overview"><div class="container"><div class="strip-label"><strong>Research at SRGE</strong><span>Explore the laboratory archive</span></div><a href="#/research"><strong>${research.length}</strong><span>Research topics</span></a><a href="#/publications"><strong>${papers.length}</strong><span>Listed publications</span></a><a href="#/team"><strong>${team.length}</strong><span>Listed team members</span></a></div></section><section class="section"><div class="container">${sectionHead('Research areas','research','All research  →')}<div class="research-grid">${groupNames.map((n,i)=>`<article class="domain"><div class="art-frame"><img src="${domainImages[i]}" alt="${i?'NASA Curiosity rover on the rocky surface of Mars':'Canadarm2 robotic arm on the International Space Station above the Earth'}" width="1600" height="842" loading="lazy"><span class="art-credit">${i?'NASA/JPL-Caltech/MSSS':'NASA'}</span></div><div><h3>${esc(n)}</h3><p>${domainDesc[i]}</p>${listTopics(i)}</div></article>`).join('')}</div></div></section><section class="section"><div class="container home-lower"><div>${sectionHead('Research projects','projects','All projects →')}${["HALOS", "Dual-Arm-Assembly-Stations", "scout2-autonomy"].map(byRepo).map(p=>entry(p.title,p.description,'projects/'+p.id,'View project →')).join('')}</div><div>${sectionHead('Recent publications','publications','All publications →')}${papers.slice(0,3).map(p=>entry(p.title,p.authors+' · '+p.venue,'publications/'+p.id,'Publication details →',p.year)).join('')}</div></div></section>${latestNews()}${galleryHome()}<section class="directory-section"><div class="container">${sectionHead('Explore the laboratory')}<div class="directory-grid">${[['About SRGE','about','Laboratory mission and research direction.'],['Our team','team','Faculty and student researcher profiles.'],['Facilities','facilities','Robotic platforms, sensing and computation.'],['Awards','awards','Academic and research recognition.'],['Grants','grants','Public research funding records.'],['News','news','Announcements and laboratory updates.']].map(([label,r,desc],i)=>`<a href="#/${r}" class="directory-link"><h3>${label}<span>↗</span></h3><p>${desc}</p></a>`).join('')}</div></div></section><section class="collab-band"><div class="container"><div><span class="kicker">Research collaboration</span><h2>Work with SRGE Lab.</h2></div><div class="actions">${btn('contact','Contact the lab →')}${btn('join','Join SRGE →')}</div></div></section>`}
+function home(){return `<section class="hero" data-art="still"><div class="container"><div class="hero-copy"><p class="eyebrow">Space Robotics &amp; Generative Estimation</p><h1>Engineering <span>Space Autonomy</span></h1><p>Research in autonomous robotics, perception, estimation and control for orbital and planetary environments.</p><div class="actions">${btn('research','Explore research  →')}${btn('projects','View projects  →',true)}</div><div class="hero-index"><span>Embry-Riddle Aeronautical University</span><span>Daytona Beach, FL</span></div></div><figure class="static-figure" aria-label="Creation of Autonomy"><div class="hero-art"><video id="heroVideo" class="hero-media" muted playsinline preload="auto" disablepictureinpicture aria-hidden="true"><source src="media/hero-dark-1920.webm" type='video/webm; codecs="vp9"'><source src="media/hero-dark-1920.mp4" type='video/mp4; codecs="avc1.640028"'></video><img id="heroImg" class="hero-media" src="media/final-dark-1920.webp" alt="Stippled human hand reaching towards an unbranded robotic arm with a two-finger gripper" hidden><canvas class="scene hero-scene" data-i="1" data-scene="servicing" data-manual role="img" aria-label="Animated dot drawing: a servicing spacecraft reaches out with a Franka robotic arm and grips a satellite"></canvas><canvas class="scene hero-scene" data-i="2" data-scene="quadruped" data-manual role="img" aria-label="Animated dot drawing: a four-legged robot trots in and pushes a rock with its front paw"></canvas><canvas class="scene hero-scene" data-i="3" data-scene="rover" data-manual role="img" aria-label="Animated dot drawing: a four-wheeled rover drives over a rock and pushes a boulder along"></canvas><div class="hero-controls"><button type="button" class="hero-toggle" aria-label="Pause animation"></button><button type="button" class="hero-pip" data-go="0" aria-label="Show robot arm animation"><i></i></button><button type="button" class="hero-pip" data-go="1" aria-label="Show satellite servicing animation"><i></i></button><button type="button" class="hero-pip" data-go="2" aria-label="Show walking robot animation"><i></i></button><button type="button" class="hero-pip" data-go="3" aria-label="Show rover animation"><i></i></button></div></div></figure></div></section><section class="lab-strip" aria-label="Laboratory directory overview"><div class="container"><div class="strip-label"><strong>Research at SRGE</strong><span>Explore the laboratory archive</span></div><a href="#/research"><strong>${research.length}</strong><span>Research topics</span></a><a href="#/publications"><strong>${papers.length}</strong><span>Listed publications</span></a><a href="#/team"><strong>${team.length}</strong><span>Listed team members</span></a></div></section><section class="section"><div class="container">${sectionHead('Research areas','research','All research  →')}<div class="research-grid">${groupNames.map((n,i)=>`<article class="domain"><div class="art-frame"><img src="${domainImages[i]}" alt="${i?'NASA Curiosity rover on the rocky surface of Mars':'Canadarm2 robotic arm on the International Space Station above the Earth'}" width="1600" height="842" loading="lazy"><span class="art-credit">${i?'NASA/JPL-Caltech/MSSS':'NASA'}</span></div><div><h3>${esc(n)}</h3><p>${domainDesc[i]}</p>${listTopics(i)}</div></article>`).join('')}</div></div></section><section class="section servicing" aria-labelledby="servicing-title"><div class="container"><div class="section-head"><div class="section-title"><h2 id="servicing-title">Satellite servicing</h2></div>${nav('projects','All projects →')}</div><div class="servicing-grid"><div class="servicing-scene"><canvas class="scene" data-scene="servicing" role="img" aria-label="Animated dot drawing: a servicing spacecraft reaches out with a Franka robotic arm and grips a satellite"></canvas></div><div><p class="servicing-lead">We work on robots that find, reach and capture satellites in orbit, tested in simulation.</p>${["HALOS", "SNITCH"].map(byRepo).map(p=>entry(p.title,p.description,'projects/'+p.id,'View project →')).join('')}</div></div></div></section><section class="section"><div class="container home-lower"><div>${sectionHead('Research projects','projects','All projects →')}${["Dual-Arm-Assembly-Stations", "scout2-autonomy", "leg_odometry_uncertainty"].map(byRepo).map(p=>entry(p.title,p.description,'projects/'+p.id,'View project →')).join('')}</div><div>${sectionHead('Recent publications','publications','All publications →')}${papers.slice(0,3).map(p=>entry(p.title,p.authors+' · '+p.venue,'publications/'+p.id,'Publication details →',p.year)).join('')}</div></div></section>${latestNews()}${galleryHome()}<section class="directory-section"><div class="container">${sectionHead('Explore the laboratory')}<div class="directory-grid">${[['About SRGE','about','Laboratory mission and research direction.'],['Our team','team','Faculty and student researcher profiles.'],['Facilities','facilities','Robotic platforms, sensing and computation.'],['Awards','awards','Academic and research recognition.'],['Grants','grants','Public research funding records.'],['News','news','Announcements and laboratory updates.']].map(([label,r,desc],i)=>`<a href="#/${r}" class="directory-link"><h3>${label}<span>↗</span></h3><p>${desc}</p></a>`).join('')}</div></div></section><section class="collab-band"><div class="container"><div><span class="kicker">Research collaboration</span><h2>Work with SRGE Lab.</h2></div><div class="actions">${btn('contact','Contact the lab →')}${btn('join','Join SRGE →')}</div></div></section>`}
 function researchPage(){return page('Research','Research in orbital, planetary and terrestrial autonomous systems.',`<div class="columns">${groupNames.map((n,i)=>`<article class="domain-full"><div class="art-frame"><img src="${domainImages[i]}" alt="${i?'NASA Curiosity rover on the rocky surface of Mars':'Canadarm2 robotic arm on the International Space Station above the Earth'}" width="1600" height="842" loading="lazy"><span class="art-credit">${i?'NASA/JPL-Caltech/MSSS':'NASA'}</span></div>${i?`<span class="emblem em-col"><img class="on-dark" src="assets/emblems/planetary-dark.webp" width="480" height="480" alt=""><img class="on-light" src="assets/emblems/planetary-light.webp" width="480" height="480" alt=""></span>`:`<span class="emblem em-col"><img class="on-dark" src="assets/emblems/orbital-dark.webp" width="480" height="480" alt=""><img class="on-light" src="assets/emblems/orbital-light.webp" width="480" height="480" alt=""></span>`}<h2>${esc(n)}</h2><p class="muted">${domainDesc[i]}</p>${listTopics(i,true)}</article>`).join('')}</div>`)}
 function researchDetail(r){return page(r.title,r.description,`<div class="detail-grid"><div class="editorial"><h2>Research focus</h2><p>${esc(r.description)}</p><h2>Related research areas</h2>${research.filter(q=>q.di===r.di&&q.id!==r.id).map(q=>entry(q.title,q.description,'research/'+q.id,'Explore topic →')).join('')}</div><aside class="aside">${r.di?`<span class="emblem em-side"><img class="on-dark" src="assets/emblems/planetary-dark.webp" width="480" height="480" alt=""><img class="on-light" src="assets/emblems/planetary-light.webp" width="480" height="480" alt=""></span>`:`<span class="emblem em-side"><img class="on-dark" src="assets/emblems/orbital-dark.webp" width="480" height="480" alt=""><img class="on-light" src="assets/emblems/orbital-light.webp" width="480" height="480" alt=""></span>`}<h3>${esc(r.domain)}</h3>${research.filter(q=>q.di===r.di).map(q=>nav('research/'+q.id,q.title,'')).join('')}${nav('research','All research →')}</aside></div>`,[['research','Research'],[null,r.title]])}
 function projectRow(p){const tags=`${p.lang?`<span class="tag">${esc(p.lang)}</span>`:''}${p.pub?'':'<span class="tag tag-private">Private · in development</span>'}`;return `<article class="project-row"><div><h3>${nav('projects/'+p.id,p.title,'')}</h3><div class="repo">${esc(p.repo)}</div></div><p>${esc(p.description)}</p><div class="project-meta">${tags}${p.pub?href(p.url,'GitHub ↗'):''}</div></article>`}
@@ -460,7 +466,8 @@ if(location.protocol.startsWith('http'))fetch('data/news.json',{cache:'no-cache'
 if(location.protocol.startsWith('http'))fetch('data/gallery.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(l=>{if(!l)return;const old=galleryItems.filter(g=>g.added);if(JSON.stringify(l.map(r=>[r.file,r.title]))===JSON.stringify(old.map(g=>[g.src,g.title])))return;galleryItems.splice(0,galleryItems.length,...l.map(r=>({id:'photo-'+r.file.split('/').pop().replace(/\.\w+$/,''),kind:'Lab photos',title:r.title,src:r.file,added:true})),...galleryItems.filter(g=>!g.added));if(/^(gallery)?$/.test(currentPath))render()}).catch(()=>{});
 
 if(location.protocol.startsWith('http'))fetch('data/papers.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(l=>{if(!l)return;const next=publicationRecords(l);if(JSON.stringify(next)===JSON.stringify(papers))return;papers.splice(0,papers.length,...next);if(/^(publications|archive|search|team)?(\/|$)/.test(currentPath))render()}).catch(()=>{});
-/* SRGE hero scenes: a quadruped and a field rover, drawn live as dots from real CAD (robot-points.js).
+/* SRGE hero scenes drawn live as dots: a quadruped and a field rover from real CAD (robot-points.js),
+ * and a satellite servicing spacecraft carrying a Franka Panda arm (also real CAD).
  * Same language as the hero video: dots fly in from the sides, the action plays, then the scene holds
  * (the render loop stops). Ink follows the theme (CSS `color`).
  * API: SRGEScenes.mount(canvas) where canvas[data-scene] names a scene.
@@ -783,6 +790,99 @@ if(location.protocol.startsWith('http'))fetch('data/papers.json',{cache:'no-cach
     };
   };
 
+  /* A servicing spacecraft reaches out with a Franka arm, grips a tumbling satellite and steadies it, above the Earth. */
+  SCENES.servicing = function () {
+    const rnd = rng(53);
+    // arm scale, servicer centre, arm mount (on top of the bus) and the height of the satellite's grab handle
+    const ACT = 7.6, S = 1.3, SX = 0.72, SY = -0.16, BASE = [SX - 0.1, SY + 0.17], GRIP = 0.205;
+    // a solar panel in the local x-y plane: bright cell borders, dim cells
+    const panel = (part, cx, cy, hw, hh, dens) => {
+      for (let i = 0, n = Math.round(4 * hw * hh * dens); i < n; i++) {
+        const x = (rnd() * 2 - 1) * hw, y = (rnd() * 2 - 1) * hh;
+        const line = Math.abs(((x + hw) / (hw / 2)) % 1 - 0.5) > 0.44 || Math.abs(((y + hh) / (hh / 3)) % 1 - 0.5) > 0.42;
+        part.add(cx + x, cy + y, 0, 0, 0, 1, line ? 1 : 0.34);
+      }
+    };
+    const solid = (tone = 1) => new Part({ solid: true, splat: true, tone });
+    // servicer: bus, two wings, dish, engine bell
+    const bus = solid(1.15);
+    rbox(bus, rnd, [0, 0, 0], [0.22, 0.17, 0.17], 0.025, 26000, 0.9);
+    rbox(bus, rnd, [0.04, 0, 0.172], [0.13, 0.1, 0.008], 0.004, 34000);
+    tube(bus, null, rnd, { len: 0.11, r0: 0.05, r1: 0.1, x0: 0.22, dens: 30000, caps: false });
+    disc(bus, rnd, [0.14, -0.29, 0.08], [-0.3, -0.5, 0.8], 0.09, 1200, (a) => (a > 0.88 ? 1.2 : 0.55));
+    tube(bus, null, rnd, { len: 0.12, r0: 0.012, axis: 'y', x0: -0.28, y: 0.14, dens: 60000 });
+    bus.done(1);
+    const wings = new Part({ solid: true, splat: true, twoSided: true, tone: 0.95 });
+    panel(wings, -0.06, -0.45, 0.14, 0.23, 36000);
+    tube(wings, null, rnd, { len: 0.1, r0: 0.012, axis: 'y', x0: -0.26, y: -0.06, dens: 60000 });
+    wings.done(2);
+    // client satellite: cube, grapple ring on the face towards the servicer, one wing above and below
+    const sat = solid(1.05);
+    rbox(sat, rnd, [0, 0, 0], [0.15, 0.15, 0.15], 0.018, 30000, 0.85);
+    tube(sat, null, rnd, { len: 0.055, r0: 0.014, axis: 'y', x0: 0.15, dens: 80000 });
+    tube(sat, null, rnd, { len: 0.1, r0: 0.02, axis: 'z', x0: -0.05, y: 0.205, dens: 90000 });
+    tube(sat, null, rnd, { len: 0.13, r0: 0.008, axis: 'y', x0: -0.28, y: 0.05, dens: 70000 });
+    sat.done(3);
+    const satWings = new Part({ solid: true, splat: true, twoSided: true, tone: 0.9 });
+    for (const s of [1, -1]) {
+      panel(satWings, s * 0.37, 0, 0.18, 0.11, 36000);
+      tube(satWings, null, rnd, { len: 0.06, r0: 0.01, x0: s > 0 ? 0.14 : -0.2, dens: 60000 });
+    }
+    satWings.done(4);
+    const arm = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => mesh('franka' + i, 1.6));
+    const hand = mesh('frankaHand', 1.6), finger = mesh('frankaFinger', 1.7);
+    // URDF z-up, reaching along +x  ->  standing on the bus, reaching towards the satellite (-x)
+    const mount = [-S, 0, 0, BASE[0], 0, 0, S, BASE[1], 0, S, 0, 0.02];
+    /* Planar inverse kinematics with the gripper pointing straight down: joints 2, 4 and 6 move.
+     * (x, z) is the point between the fingertips in the arm's own frame. */
+    const A = Math.hypot(0.0825, 0.316), B = Math.hypot(0.0825, 0.384), BA = Math.atan2(0.0825, 0.316), BB = -Math.atan2(0.0825, 0.384);
+    const solve = (x, z) => {
+      const rx = x - 0.088, rz = z + 0.212 - 0.333, d = clamp(Math.hypot(rx, rz), 0.12, A + B - 0.002);
+      const th1 = Math.atan2(rx, rz) - Math.acos(clamp((A * A + d * d - B * B) / (2 * A * d), -1, 1));
+      const th2 = Math.atan2(rx - A * Math.sin(th1), rz - A * Math.cos(th1));
+      const q2 = th1 - BA, a4 = th2 - BB;
+      return [q2, q2 - a4, a4]; // q2, q4, q6
+    };
+    const chain = (q2, q4, q6) => {
+      const P = Math.PI / 2;
+      const l0 = mount, l1 = M(l0, T(0, 0, 0.333)), l2 = M(l1, RX(-P), RZ(q2)), l3 = M(l2, T(0, -0.316, 0), RX(P));
+      const l4 = M(l3, T(0.0825, 0, 0), RX(P), RZ(q4)), l5 = M(l4, T(-0.0825, 0.384, 0), RX(-P)), l6 = M(l5, RX(P), RZ(q6));
+      const l7 = M(l6, T(0.088, 0, 0), RX(P), RZ((3 * P) / 2)); // wrist turned so the jaws open in view
+      return [l0, l1, l2, l3, l4, l5, l6, l7, M(l7, T(0, 0, 0.107), RZ(-P / 2))];
+    };
+    // the Earth's limb and a few stars
+    const earth = new Part({ solid: false, unlit: true, tone: 0.62 });
+    for (let i = 0; i < 15000; i++) {
+      const x = rnd() * 5.6 - 2.8, rim = i < 2600, v = rim ? rnd() * 0.012 : Math.pow(rnd(), 1.4) * 0.5;
+      const y = -0.66 - 0.055 * x * x - v;
+      earth.add(x, y, -0.7, 0, 0, 0, rim ? 0.95 : Math.max(0, fbm(x * 2.6, y * 7, 3) - 0.34) * 2.2 * (1 - v * 1.6));
+    }
+    earth.done(8);
+    const stars = new Part({ solid: false, unlit: true, tone: 0.55 });
+    for (let i = 0; i < 260; i++) stars.add(rnd() * 6 - 3, rnd() * 1.9 - 0.55, -1.4, 0, 0, 0, 0.25 + 0.75 * Math.pow(rnd(), 3));
+    stars.done(9);
+    const parts = [stars, earth, bus, wings, sat, satWings, ...arm, hand, finger, finger];
+    return {
+      parts, light: norm([-0.45, 0.7, 0.65]), act: ACT, gain: 0.95,
+      camera: { eye: [0.36, 0.42, 3.12], target: [0, 0.07, 0], fov: 33 },
+      pose(t) {
+        const calm = ramp(t, 0.3, 4.8), held = ramp(t, 6.2, 7.5);
+        const cx = lerp(-0.85, -0.36, ramp(t, 0, 4.6)) + 0.08 * held, cy = lerp(-0.02, -0.17, calm) + 0.07 * held, a = 0.75 * (1 - calm);
+        const client = M(T(cx, cy, 0), RZ(a), RY(0.42));
+        const grip = apply(client, [0, GRIP, 0]);
+        // gripper path, in the arm's frame: folded over the bus, out above the handle, straight down onto it
+        const gx = (BASE[0] - grip[0]) / S, gz = (grip[1] - BASE[1]) / S;
+        const out = ramp(t, 1.2, 4.6), down = ramp(t, 4.7, 5.6);
+        const x = lerp(0.3, gx, out), z = lerp(lerp(0.2, gz + 0.16, out), gz, down);
+        const links = chain(...solve(x, z));
+        const gap = lerp(0.04, 0.014, ramp(t, 5.65, 6.1));
+        const servicer = T(SX, SY, 0);
+        return [I(), I(), servicer, servicer, client, client, ...links,
+          M(links[8], T(0, gap, 0.0584)), M(links[8], T(0, -gap, 0.0584), RZ(Math.PI))];
+      },
+    };
+  };
+
   /* =================== renderer =================== */
   const cache = {};
   const played = new Set();
@@ -797,7 +897,18 @@ if(location.protocol.startsWith('http'))fetch('data/papers.json',{cache:'no-cach
   // a hero scene is built only when first shown, so loading the page stays light
   function mount(canvas) {
     if (!SCENES[canvas.dataset.scene]) return null;
-    if (!('manual' in canvas.dataset)) return build(canvas);
+    if (!('manual' in canvas.dataset)) {
+      if (window.SRGE_POINTS) return build(canvas);
+      // fetch the robot geometry only when the scene is about to be seen
+      canvas.dataset.state = 'waiting';
+      const near = new IntersectionObserver((es) => {
+        if (!es.some((e) => e.isIntersecting)) return;
+        near.disconnect();
+        preload().then(() => { if (canvas.isConnected) build(canvas); }, () => {});
+      }, { rootMargin: '200px' });
+      near.observe(canvas);
+      return null;
+    }
     let inner = null, wanted = false;
     canvas.dataset.state = 'waiting';
     const play = () => {

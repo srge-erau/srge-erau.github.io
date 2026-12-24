@@ -1,6 +1,10 @@
-# Changing the team and robot pictures
+# How to edit the SRGE Lab website
 
-Everything can be done on github.com. The site updates a minute or two after you commit.
+Everything below can be done on github.com. The site updates a minute or two after you commit.
+
+**Do not edit `index.html` by hand.** It is generated, and the next rebuild overwrites it.
+
+## Team and robot pictures
 
 ## Replace a picture
 1. Open `assets/team/` (people) or `assets/robots/` (robots).
@@ -40,3 +44,9 @@ Photos straight from a phone can carry the location where they were taken; remov
 
 - Emblems shown on the research pages: `assets/emblems/` (a `-dark` and a `-light` file for each area). Replace a file, keeping its name.
 - Publications: edit `data/papers.json`. The site reads it on every visit. Give each new paper its own `"id"`, one higher than the largest already used, and never change an existing one. `"type"` is `Journal`, `Conference` or `Preprint`, and `"month"` (a number) sets the order within a year. Optional links: `"openVersion"`, `"code"`, `"conferenceRecord"`, `"correction"`.
+
+## Needs a rebuild
+
+These are built into the page, so editing a file on GitHub does not change them: research areas
+(`data/research_areas.json`), the home page sections including Satellite servicing, the projects
+list, and the design. Ask whoever maintains the site's source to rebuild it.
