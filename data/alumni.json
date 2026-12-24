@@ -1,58 +1,89 @@
 [
   {
     "name": "Tilee R. Miller",
-    "currentPosition": "Operations Quality Engineer at Abbott"
+    "currentPosition": "Operations Quality Engineer at Abbott",
+    "photo": ""
   },
   {
     "name": "Benjamin Heckel",
-    "currentPosition": "Master's Student"
+    "currentPosition": "Master's Student",
+    "photo": "assets/team/benjamin.png"
   },
   {
     "name": "Jose Walker Demedeiros",
-    "currentPosition": "Firefly Aerospace"
+    "currentPosition": "Firefly Aerospace",
+    "photo": "assets/team/Demedeiros.png"
   },
   {
     "name": "Garrett Seyler",
-    "currentPosition": "Former Undergraduate Researcher"
+    "currentPosition": "L3Harris",
+    "photo": ""
   },
   {
     "name": "Francisco Bustamente",
-    "currentPosition": "PhD Student at ERAU"
+    "group": "former"
   },
   {
     "name": "Deanna Paladino",
-    "currentPosition": "Former Undergraduate Researcher"
+    "group": "former"
   },
   {
     "name": "Eeman Abid",
-    "currentPosition": "Former Undergraduate Researcher"
+    "currentPosition": "Undergraduate Researcher",
+    "photo": "assets/team/eeman_abid_portrait.jpg"
   },
   {
     "name": "Henry Vu",
-    "currentPosition": "Former Undergraduate Researcher"
+    "group": "former"
   },
   {
     "name": "Karthik Kolipaka",
-    "currentPosition": "Former Undergraduate Researcher"
+    "group": "former"
   },
   {
     "name": "Sean McConoughey",
-    "currentPosition": "Former Undergraduate Researcher"
+    "group": "former"
   },
   {
     "name": "Tanay Agarwal",
-    "currentPosition": "Former Undergraduate Researcher"
+    "group": "former"
   },
   {
     "name": "Ananya Goyal",
-    "currentPosition": "Former Undergraduate Researcher"
+    "group": "former"
   },
   {
     "name": "Maxxim Groulx",
-    "currentPosition": "Former Undergraduate Researcher"
+    "group": "former"
   },
   {
     "name": "Sena Nitta",
-    "currentPosition": "Former Undergraduate Researcher"
+    "group": "former"
+  },
+  {
+    "name": "Haitish Gandhi",
+    "currentPosition": "Undergraduate Researcher",
+    "photo": "assets/team/haitish.jpg"
+  },
+  {
+    "name": "Nicolas Bonasoro",
+    "currentPosition": "Undergraduate Researcher",
+    "photo": "assets/team/nicolas.jpg"
+  },
+  {
+    "name": "Leia Spaniak",
+    "group": "former"
+  },
+  {
+    "name": "Emre Girgin",
+    "group": "former"
+  },
+  {
+    "name": "Tuba Girgin",
+    "group": "former"
+  },
+  {
+    "name": "Jose Castelblanco",
+    "group": "former"
   }
 ]

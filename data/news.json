@@ -37,7 +37,11 @@
     "date": "2026-11-18",
     "date_label": "November 18, 2026",
     "category": "Event",
-    "summary": "The posters covered robot footholds, soil strength, hand gesture recognition, satellite servicing, space weather and travel near the Moon."
+    "summary": "The posters covered robot footholds, soil strength, hand gesture recognition, satellite servicing, space weather and travel near the Moon.",
+    "image": "assets/news/fall-symposium.jpg",
+    "image_alt": "SRGE members beside their posters at the Fall Research Symposium",
+    "image_width": 1400,
+    "image_height": 797
   },
   {
     "id": "five-srge-papers-accepted-for-aiaa-scitech-2027",

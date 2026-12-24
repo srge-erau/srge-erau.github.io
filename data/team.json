@@ -10,16 +10,25 @@
     "googleScholar": "https://scholar.google.com/citations?user=ASOEoQcAAAAJ&hl=en",
     "facultyPage": "https://faculty.erau.edu/Cagri.Kilic",
     "bio": "Assistant Professor and Director of the SRGE Lab specializing in space robotics and computationally efficient state estimation. Research focuses on cooperative localization, multi-sensor fusion, and robot-terrain interactions for planetary exploration. Former NASA JPL Fellow and Fulbright Scholar.",
-    "fullBio": "Assistant Professor and Director of the Space Robotics and Generative Estimation (SRGE) Lab at Embry-Riddle Aeronautical University. Research focuses on cooperative localization, perception, and robot-terrain interactions for multi-robot systems in planetary environments. Develops physics-informed estimation methods integrating multi-sensor fusion for localization in GNSS-denied environments.\n\nFormer NASA JPL JVSRP Fellow, developing navigation solutions for Mars Sample Return Rover. Key member of Team Mountaineers (WVU) in NASA Space Robotics Challenge Phase 2, finishing in the top 6 out of 114 teams for autonomous lunar rover operations.\n\nFulbright Scholar, Statler Fellowship recipient, and Phi Kappa Phi Graduate Research Grant winner. QB50 scholar at the von Karman Institute in Belgium. Ph.D. in Aerospace Engineering from West Virginia University, M.Sc. and B.Sc. from Istanbul Technical University. Team leader of Turkey's first CanSat project. Currently teaches Spacecraft Systems (AE 323)."
+    "fullBio": "Assistant Professor and Director of the Space Robotics and Generative Estimation (SRGE) Lab at Embry-Riddle Aeronautical University. Research focuses on cooperative localization, perception, and robot-terrain interactions for multi-robot systems in planetary environments. Develops physics-informed estimation methods integrating multi-sensor fusion for localization in GNSS-denied environments.\n\nFormer NASA JPL JVSRP Fellow, developing navigation solutions for Mars Sample Return Rover. Key member of Team Mountaineers (WVU) in NASA Space Robotics Challenge Phase 2, finishing in the top 6 out of 114 teams for autonomous lunar rover operations.\n\nFulbright Scholar, Statler Fellowship recipient, and Phi Kappa Phi Graduate Research Grant winner. QB50 scholar at the von Karman Institute in Belgium. Ph.D. in Aerospace Engineering from West Virginia University, M.Sc. and B.Sc. from Istanbul Technical University. Team leader of Turkey's first CanSat project. Currently teaches Spacecraft Systems (AE 323).",
+    "awards": [
+      "Research Faculty Mentor of the Year, 2026",
+      "Mentoring Impact Scholar, 2026–28"
+    ]
   },
   {
     "id": "akash-joseph",
     "name": "Akash Joseph",
     "role": "Graduate Research Assistant - PhD Student",
     "email": "josepha8@my.erau.edu",
-    "photo": "assets/team/akash.jpg",
+    "photo": "assets/team/akash_joseph.jpg",
     "linkedin": "https://www.linkedin.com/in/akash-joseph-60113095/",
-    "bio": "Researches geometric mechanics and cislunar astrodynamics. Studies orbit families (NRHO, DRO, axial orbits) using symplectic methods, manifold geometry, and Poincaré sections for low-energy trajectory design and CubeSat deployment strategies."
+    "bio": "Akash studies astrodynamics and spacecraft trajectory design.",
+    "areas": [
+      "space"
+    ],
+    "focus": "Astrodynamics and spacecraft trajectory design",
+    "fullBio": "Akash uses dynamical systems theory to study how spacecraft move under the gravity of multiple bodies. He applies these methods to design low-energy transfers and station-keeping maneuvers in the Earth–Moon system."
   },
   {
     "id": "jasmine-nakladov",
@@ -27,16 +36,61 @@
     "role": "Graduate Research Assistant - PhD Student",
     "email": "nakladoj@my.erau.edu",
     "photo": "assets/team/jasmine_nakladov.jpg",
-    "bio": "Develops unified control frameworks for spacecraft-manipulator missions. Integrates Differentiable MPC with Reinforcement Learning for disturbance compensation and satellite stability in Earth and cislunar space."
+    "bio": "Jasmine studies spacecraft dynamics, guidance and control.",
+    "areas": [
+      "space",
+      "arms"
+    ],
+    "focus": "Spacecraft dynamics, guidance and control",
+    "awards": [
+      "NSF Graduate Research Fellow"
+    ],
+    "fullBio": "Jasmine develops control strategies for spacecraft and robotic manipulators. She uses model predictive control to study how a servicing spacecraft stabilizes a tumbling satellite after capture."
   },
   {
-    "id": "leia-spaniak",
-    "name": "Leia Spaniak",
+    "id": "sefa-sahin",
+    "name": "Sefa Sahin",
+    "email": "",
+    "photo": "",
+    "role": "Graduate Research Assistant - PhD Student",
+    "bio": "Sefa’s research interests include vehicle dynamics and planetary mobility.",
+    "fullBio": "Sefa is interested in how mechanical design affects the mobility and stability of ground vehicles. He explores how a rover’s suspension distributes weight across its wheels.",
+    "focus": "Vehicle dynamics and planetary mobility",
+    "areas": [
+      "surface"
+    ]
+  },
+  {
+    "id": "justin-turnau",
+    "name": "Justin Turnau",
+    "email": "",
+    "photo": "assets/team/justin_turnau.jpg",
+    "role": "Graduate Research Assistant - PhD Student",
+    "bio": "Justin studies reinforcement learning and multi-robot coordination.",
+    "fullBio": "Justin uses reinforcement learning to study how teams of robots coordinate their actions. He explores how well strategies for planetary exploration transfer from simulation to real robots.",
+    "focus": "Reinforcement learning and multi-robot coordination",
+    "areas": [
+      "surface"
+    ]
+  },
+  {
+    "id": "dheer-chhabria",
+    "name": "Dheer Chhabria",
     "role": "Graduate Research Assistant - Master's Student",
-    "email": "spaniakl@my.erau.edu",
-    "photo": "assets/team/leia.jpg",
-    "linkedin": "https://www.linkedin.com/in/leiaspaniak",
-    "bio": "Researches autonomous space systems with emphasis on perception for lunar applications. Develops uncertainty-aware terrain classification and trafficability assessment for lunar South Pole using semantic segmentation and probabilistic mapping."
+    "additionalInfo": "Aerospace Engineering with a Minor in Computer Science",
+    "email": "chhabrid@my.erau.edu",
+    "photo": "assets/team/dheer_chhabria.jpg",
+    "linkedin": "https://www.linkedin.com/in/dheer-chhabria",
+    "bio": "Dheer works on robotic manipulation and autonomous assembly.",
+    "areas": [
+      "arms",
+      "walking"
+    ],
+    "focus": "Robotic manipulation and autonomous assembly",
+    "fullBio": "Dheer studies how robots coordinate their motions and use physical contact to manipulate objects. His research spans assembly with two robotic arms and manipulation with legged robots.",
+    "awards": [
+      "Ignite Grant"
+    ]
   },
   {
     "id": "james-hudson-kirk",
@@ -46,37 +100,189 @@
     "email": "kirkj15@my.erau.edu",
     "photo": "assets/team/kirk.jpg",
     "linkedin": "https://www.linkedin.com/in/james-kirk",
-    "bio": "Orbital debris researcher focusing on optical detection and tracking of sub-10cm debris. Experienced in sensor design, orbital mechanics, and space situational awareness."
+    "bio": "James studies spacecraft navigation and space situational awareness.",
+    "areas": [
+      "space"
+    ],
+    "focus": "Spacecraft navigation and space situational awareness",
+    "fullBio": "James studies how sensor measurements reveal errors in spacecraft navigation estimates. He also develops optical tracking methods that help detect and monitor small pieces of orbital debris.",
+    "awards": [
+      "AURA Scholar"
+    ]
   },
   {
-    "id": "haitish-gandhi",
-    "name": "Haitish Gandhi",
+    "id": "julia-cortese",
+    "name": "Julia Cortese",
+    "role": "Graduate Student - Accelerated Master’s",
+    "email": "",
+    "photo": "assets/team/julia_cortese.jpg",
+    "bio": "Julia studies terramechanics and computational modeling of soils.",
+    "areas": [
+      "surface"
+    ],
+    "focus": "Terramechanics and computational modeling of soils",
+    "program": "Accelerated Master’s student",
+    "fullBio": "Julia combines laboratory experiments and numerical simulations to study how soil responds to mechanical loads. She applies these methods to rover mobility and the stability of spacecraft during landing.",
+    "awards": [
+      "NASA FSGC"
+    ]
+  },
+  {
+    "id": "chloe-arnold",
+    "name": "Chloe Arnold",
     "role": "Undergraduate Research Assistant",
-    "additionalInfo": "Aerospace Engineering Honors, with minors in CAD/Manufacturing and Applied Mathematics",
-    "email": "gandhih@my.erau.edu",
-    "photo": "assets/team/haitish.jpg",
-    "linkedin": "https://www.linkedin.com/in/haitish-gandhi",
-    "bio": "Researching different locomotive methods in space robotics and working on integrating a quadruped and quadcopter into one hybrid locomotion used for planetary exploration. Project name: HyDroQuad."
+    "email": "",
+    "photo": "assets/team/chloe_arnold.jpg",
+    "bio": "Chloe studies computer vision and robotic perception.",
+    "areas": [
+      "space"
+    ],
+    "focus": "Computer vision and robotic perception",
+    "fullBio": "Chloe develops methods that help robots recognize objects and distinguish their parts in images. She applies image segmentation to identify satellite components during robotic servicing.",
+    "awards": [
+      "SURF 2026"
+    ]
   },
   {
-    "id": "nicolas-bonasoro",
-    "name": "Nicolas Bonasoro",
+    "id": "alex-berry",
+    "name": "Alex Berry",
     "role": "Undergraduate Research Assistant",
-    "additionalInfo": "Aerospace Engineering with an Associate Degree in Applied Science – Business Administration",
-    "email": "bonasorn@my.erau.edu",
-    "photo": "assets/team/nicolas.jpg",
-    "linkedin": "https://www.linkedin.com/in/nicolas-bonasoro",
-    "bio": "Undergraduate Aerospace Engineering student researching lunar terrain operations and autonomous navigation. Work includes lunar habitat design, terramechanics, rover path planning and excavation, and improving safety in space operations."
+    "email": "",
+    "photo": "",
+    "bio": "Alex helps design and build planetary rovers.",
+    "fullBio": "Alex works with the rover team to design and build planetary rovers.",
+    "focus": "Planetary rover design",
+    "areas": [
+      "surface"
+    ]
   },
   {
-    "id": "dheer-chhabria",
-    "name": "Dheer Chhabria",
-    "role": "Graduate Research Assistant - Master's Student",
-    "additionalInfo": "Aerospace Engineering with a Minor in Computer Science",
-    "email": "chhabrid@my.erau.edu",
-    "photo": "assets/team/dheer.jpg",
-    "linkedin": "https://www.linkedin.com/in/dheer-chhabria",
-    "bio": "Space Robotics researcher focusing on quadruped robotics and developing their electronics, as well as the development and implementation of various sensor systems."
+    "id": "justin-campos",
+    "name": "Justin Campos",
+    "role": "Undergraduate Research Assistant",
+    "email": "",
+    "photo": "assets/team/justin_campos.jpg",
+    "bio": "Justin works on planetary foundation models.",
+    "areas": [
+      "surface"
+    ],
+    "focus": "Planetary foundation models",
+    "awards": [
+      "AURA Scholar"
+    ],
+    "fullBio": "Justin works on planetary foundation models. His research also covers terrain mapping and autonomous navigation. He uses orbital observations to map lunar terrain and plan routes for planetary rovers."
+  },
+  {
+    "id": "campbell-chludzinski",
+    "name": "Campbell Chludzinski",
+    "role": "Undergraduate Research Assistant",
+    "email": "",
+    "photo": "",
+    "bio": "Campbell studies computer vision and human–robot interaction.",
+    "areas": [
+      "walking"
+    ],
+    "focus": "Computer vision and human–robot interaction",
+    "awards": [
+      "AURA Scholar"
+    ],
+    "fullBio": "Campbell explores how people can guide robots through gestures. He develops computer vision methods that recognize hand movements and translate them into commands for legged robots."
+  },
+  {
+    "id": "vraj-damarla",
+    "name": "Vraj Damarla",
+    "role": "Undergraduate Research Assistant",
+    "email": "",
+    "photo": "assets/team/vraj_damarla.jpg",
+    "bio": "Vraj studies localization and motion estimation for mobile robots.",
+    "fullBio": "Vraj studies how robots estimate their position and motion without GPS. He compares wheel and LiDAR odometry to understand how navigation errors accumulate as a rover travels.",
+    "focus": "Localization and motion estimation for mobile robots",
+    "areas": [
+      "surface"
+    ]
+  },
+  {
+    "id": "vladimir-garmanov",
+    "name": "Vladimir Garmanov",
+    "role": "Undergraduate Research Assistant",
+    "email": "",
+    "photo": "assets/team/vladimir_garmanov.jpg",
+    "bio": "Vladimir studies legged locomotion and robot state estimation.",
+    "areas": [
+      "walking",
+      "surface"
+    ],
+    "focus": "Legged locomotion and robot state estimation",
+    "awards": [
+      "AURA Scholar"
+    ],
+    "fullBio": "Vladimir studies how legged robots sense and adapt to soft terrain. He explores how a biped can use information from its feet to estimate soil properties and adjust its gait."
+  },
+  {
+    "id": "jonah-graff",
+    "name": "Jonah Graff",
+    "role": "Undergraduate Research Assistant",
+    "email": "",
+    "photo": "assets/team/jonah_graff.jpg",
+    "bio": "Jonah develops robotic hardware for planetary exploration.",
+    "areas": [
+      "surface",
+      "arms"
+    ],
+    "focus": "Robotic hardware for planetary exploration",
+    "fullBio": "Jonah designs and tests mechanisms that let mobile robots interact with terrain. He studies how forces on a robotic arm during soil testing affect the stability of the rover that carries it.",
+    "awards": [
+      "EPIC Scholar",
+      "NASA FSGC"
+    ]
+  },
+  {
+    "id": "aashman-gupta",
+    "name": "Aashman Gupta",
+    "role": "Undergraduate Research Assistant",
+    "email": "",
+    "photo": "assets/team/aashman_gupta.jpg",
+    "bio": "Aashman studies onboard computing and energy management for robotics.",
+    "areas": [
+      "surface"
+    ],
+    "focus": "Onboard computing and energy management for robotics",
+    "awards": [
+      "EPIC Scholar",
+      "Ignite Scholar",
+      "SURF Scholar"
+    ],
+    "fullBio": "Aashman studies how mobile robots balance computing needs with available power. He uses Martian weather data to estimate how much solar energy a rover can devote to onboard AI."
+  },
+  {
+    "id": "mykhailo-kunin",
+    "name": "Mykhailo Kunin",
+    "email": "",
+    "photo": "assets/team/mykhailo_kunin.jpg",
+    "role": "Undergraduate Research Assistant",
+    "bio": "Mykhailo studies robot kinematics and motion planning.",
+    "fullBio": "Mykhailo studies how robotic arms execute precise movements. He uses trajectory planning and inverse kinematics to coordinate the motion of individual joints as a gripper follows a path.",
+    "focus": "Robot kinematics and motion planning",
+    "areas": [
+      "arms"
+    ]
+  },
+  {
+    "id": "payton-miller",
+    "name": "Payton Miller",
+    "role": "Undergraduate Research Assistant",
+    "email": "",
+    "photo": "assets/team/payton.jpg",
+    "bio": "Payton studies orbital mechanics and space mission planning.",
+    "areas": [
+      "space"
+    ],
+    "focus": "Orbital mechanics and space mission planning",
+    "awards": [
+      "Women in Aerospace Scholar",
+      "AURA Scholar"
+    ],
+    "fullBio": "Payton studies how orbital dynamics shape the operation and servicing of satellite constellations. She compares strategies for maintaining orbits and reaching satellites in the Earth–Moon system."
   },
   {
     "id": "kylie-nager",
@@ -86,62 +292,58 @@
     "email": "nagerk1@my.erau.edu",
     "photo": "assets/team/kylie.jpg",
     "linkedin": "https://www.linkedin.com/in/kylie-nager",
-    "bio": "Systems-oriented CubeSat resilience researcher focused on advancing the reliability and robustness of CubeSat design to ensure mission success through architecture, estimator-aware fault management, and V&V, applicable across subsystems."
+    "bio": "Kylie studies spacecraft resilience and satellite operations.",
+    "areas": [
+      "space"
+    ],
+    "focus": "Spacecraft resilience and satellite operations",
+    "awards": [
+      "First place, SmallSat 2026",
+      "AURA Scholar"
+    ],
+    "fullBio": "Kylie studies how satellite operators assess risk and respond to changes in the space environment. She explores how space weather forecasts can guide decisions across a satellite constellation."
   },
   {
-    "id": "payton-miller",
-    "name": "Payton Miller",
-    "role": "Undergraduate Research Assistant",
-    "email": "",
-    "photo": "assets/team/payton.jpg",
-    "bio": "Orbital mechanics researcher specializing in lunar satellite station-keeping strategies. Focuses on spacecraft control techniques in cislunar environments using ANSYS STK."
-  },
-  {
-    "id": "jonah-graff",
-    "name": "Jonah Graff",
+    "id": "sean-pearson",
+    "name": "Sean Pearson",
     "role": "Undergraduate Research Assistant",
     "email": "",
     "photo": "",
-    "bio": ""
+    "bio": "Sean works on sensor integration and robotic navigation.",
+    "fullBio": "Sean connects sensors to the software that mobile robots use for navigation. He integrates inertial sensors with ROS 2 and compares motion estimates from wheel encoders and LiDAR.",
+    "focus": "Sensor integration and robotic navigation",
+    "areas": [
+      "surface"
+    ]
   },
   {
     "id": "samantha-rogers",
     "name": "Samantha Rogers",
     "role": "Undergraduate Research Assistant",
     "email": "",
-    "photo": "",
-    "bio": ""
+    "photo": "assets/team/samantha_rogers.jpg",
+    "bio": "Samantha studies robotic manipulation and autonomous spacecraft servicing.",
+    "areas": [
+      "space",
+      "arms"
+    ],
+    "focus": "Robotic manipulation and autonomous spacecraft servicing",
+    "fullBio": "Samantha explores how robots use visual information to plan grasps. She combines depth measurements with three-dimensional models to identify where a robotic arm can grasp a satellite.",
+    "awards": [
+      "SURF 2026"
+    ]
   },
   {
-    "id": "chloe-arnold",
-    "name": "Chloe Arnold",
+    "id": "alden-rowlyk",
+    "name": "Alden Rowlyk",
     "role": "Undergraduate Research Assistant",
     "email": "",
-    "photo": "",
-    "bio": ""
-  },
-  {
-    "id": "julia-cortese",
-    "name": "Julia Cortese",
-    "role": "Undergraduate Research Assistant",
-    "email": "",
-    "photo": "",
-    "bio": ""
-  },
-  {
-    "id": "aashman-gupta",
-    "name": "Aashman Gupta",
-    "role": "Undergraduate Research Assistant",
-    "email": "",
-    "photo": "",
-    "bio": ""
-  },
-  {
-    "id": "justin-campos",
-    "name": "Justin Campos",
-    "role": "Undergraduate Research Assistant",
-    "email": "",
-    "photo": "",
-    "bio": ""
+    "photo": "assets/team/alden_rowlyk.jpg",
+    "bio": "Alden focuses on mechanical design and prototyping for robotics.",
+    "areas": [
+      "surface"
+    ],
+    "focus": "Mechanical design and prototyping for robotics",
+    "fullBio": "Alden combines computer-aided design and hands-on prototyping to develop mechanical systems for mobile robots. He designs and assembles the structures that connect a planetary rover’s chassis to its suspension."
   }
 ]

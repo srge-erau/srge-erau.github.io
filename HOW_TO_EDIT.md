@@ -12,7 +12,13 @@ Everything can be done on github.com. The site updates a minute or two after you
 3. Set `"photo"` to the path, for example `"assets/team/jane_doe.jpg"`. File names are case-sensitive.
 4. Leave `"photo": ""` to show initials instead.
 
-Alumni are listed in `data/alumni.json`.
+Fields used on the Team page:
+- `"focus"`: the short line on the card. `"fullBio"`: the longer text on the profile page.
+- `"areas"`: which filter buttons include the person. Use any of `walking`, `surface`, `arms`, `space`.
+- `"awards"`: a list of short lines, for example `["NSF Graduate Research Fellow"]`.
+- `"role"`: must start with `Graduate` or `Undergraduate`, so the person lands in the right group.
+
+Alumni are listed in `data/alumni.json`. Each can have a `"currentPosition"` and a `"photo"`. Add `"group": "former"` to list someone under Former members instead. Former members show their name only.
 
 Square pictures of about 800 x 800 work best for people; 1200 px wide is plenty for robots.
 Avoid spaces in file names.
