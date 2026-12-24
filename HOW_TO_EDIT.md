@@ -53,5 +53,5 @@ Photos straight from a phone can carry the location where they were taken; remov
 ## Needs a rebuild
 
 These are built into the page, so editing a file on GitHub does not change them: research areas
-(`data/research_areas.json`), the home page sections including Satellite servicing, the projects
+(`data/research_areas.json`), the home page sections, the projects
 list, and the design. Ask whoever maintains the site's source to rebuild it.

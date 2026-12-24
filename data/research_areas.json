@@ -16,6 +16,11 @@
         "image": "assets/research/orbital/spacecraft-manipulator.jpg"
       },
       {
+        "title": "Satellite Servicing",
+        "description": "Robots that find, reach and capture satellites in orbit, developed and tested in simulation.",
+        "image": "assets/research/orbital/spacecraft-manipulator.jpg"
+      },
+      {
         "title": "Space Situational Awareness",
         "description": "Optical detection and tracking of orbital debris, sensor design for sub-10cm object identification, and collision avoidance systems.",
         "image": "assets/research/orbital/space-situational-awareness.jpg"
