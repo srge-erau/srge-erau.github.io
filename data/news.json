@@ -69,12 +69,7 @@
     "date": "2026-10-30",
     "date_label": "Fall 2026",
     "category": "Grant",
-    "summary": "SRGE students are developing the rover with support from Embry-Riddle.",
-    "image": "assets/gallery/rover-penetrometer.jpg",
-    "image_alt": "One of the lab’s rovers with its soil probe",
-    "image_caption": "One of the lab’s rovers with its soil probe",
-    "image_width": 1400,
-    "image_height": 933
+    "summary": "SRGE students are developing the rover with support from Embry-Riddle."
   },
   {
     "id": "three-students-earn-fall-aura-research-scholarships",
@@ -143,12 +138,7 @@
         "label": "Paper",
         "url": "https://arxiv.org/abs/2606.05501"
       }
-    ],
-    "image": "assets/gallery/quadruped-fleet.jpg",
-    "image_alt": "The lab’s four-legged robots",
-    "image_caption": "The lab’s four-legged robots",
-    "image_width": 1400,
-    "image_height": 1050
+    ]
   },
   {
     "id": "srge-and-xdlab-host-the-astra-space-workshop",
@@ -297,12 +287,7 @@
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2606.07506"
       }
-    ],
-    "image": "assets/news/quadruped-rock.jpg",
-    "image_alt": "A four-legged robot with an arm beside a rock in the lab",
-    "image_caption": "A four-legged robot with an arm beside a rock in the lab",
-    "image_width": 1400,
-    "image_height": 1082
+    ]
   },
   {
     "id": "grace-battaglia-and-cagri-kilic-complete-teaching-partnershi",
@@ -332,12 +317,7 @@
         "label": "Code",
         "url": "https://github.com/srge-erau/leg_odometry_uncertainty"
       }
-    ],
-    "image": "assets/gallery/quadruped-field-test.jpg",
-    "image_alt": "One of the lab’s four-legged robots on sand",
-    "image_caption": "One of the lab’s four-legged robots on sand",
-    "image_width": 1400,
-    "image_height": 1050
+    ]
   },
   {
     "id": "about-200-local-students-try-srge-robots",
@@ -633,12 +613,7 @@
     "date": "2025-08-05",
     "date_label": "August 2025",
     "category": "Grant",
-    "summary": "Cagri Kilic and Ghada Ellithy are studying how a rover can use orbital images and a soil probe to choose where to drive on the Moon.",
-    "image": "assets/gallery/rover-review.jpg",
-    "image_alt": "Lab members reviewing a soil probe test",
-    "image_caption": "Lab members reviewing a soil probe test",
-    "image_width": 1400,
-    "image_height": 788
+    "summary": "Cagri Kilic and Ghada Ellithy are studying how a rover can use orbital images and a soil probe to choose where to drive on the Moon."
   },
   {
     "id": "rock-pushing-research-presented-at-icra",
