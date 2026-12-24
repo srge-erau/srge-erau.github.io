@@ -5,7 +5,10 @@
     "date": "2026-12-17",
     "date_label": "December 17, 2026",
     "category": "Event",
-    "summary": "The talk, on estimating terrain properties from images and surface shape, is set for the 2027 APS Global Physics Summit."
+    "summary": "The talk, on estimating terrain properties from images and surface shape, is set for the 2027 APS Global Physics Summit.",
+    "people": [
+      "Vladimir Garmanov"
+    ]
   },
   {
     "id": "four-srge-papers-accepted-for-2027-aas-conferences",
@@ -13,7 +16,12 @@
     "date": "2026-12-03",
     "date_label": "December 2026",
     "category": "Publication",
-    "summary": "Jasmine Nakladov, James H. Kirk and Akash Joseph lead the papers, on steadying captured spacecraft, tracking errors, Earth–Moon travel and motion near the Moon."
+    "summary": "Jasmine Nakladov, James H. Kirk and Akash Joseph lead the papers, on steadying captured spacecraft, tracking errors, Earth–Moon travel and motion near the Moon.",
+    "people": [
+      "Jasmine Nakladov",
+      "James H. Kirk",
+      "Akash Joseph"
+    ]
   },
   {
     "id": "abstract-on-two-legged-walking-accepted-for-ieee-ion-plans-2",
@@ -21,7 +29,11 @@
     "date": "2026-12-02",
     "date_label": "December 2026",
     "category": "Publication",
-    "summary": "Vladimir Garmanov and Julia Cortese are studying how a robot can adjust its steps as its feet sink into soft soil."
+    "summary": "Vladimir Garmanov and Julia Cortese are studying how a robot can adjust its steps as its feet sink into soft soil.",
+    "people": [
+      "Vladimir Garmanov",
+      "Julia Cortese"
+    ]
   },
   {
     "id": "abstract-on-interactive-space-lessons-accepted-for-asee-2027",
@@ -57,7 +69,12 @@
     "date": "2026-10-30",
     "date_label": "Fall 2026",
     "category": "Grant",
-    "summary": "SRGE students are developing the rover with support from Embry-Riddle."
+    "summary": "SRGE students are developing the rover with support from Embry-Riddle.",
+    "image": "assets/gallery/rover-penetrometer.jpg",
+    "image_alt": "One of the lab’s rovers with its soil probe",
+    "image_caption": "One of the lab’s rovers with its soil probe",
+    "image_width": 1400,
+    "image_height": 933
   },
   {
     "id": "three-students-earn-fall-aura-research-scholarships",
@@ -65,7 +82,12 @@
     "date": "2026-10-29",
     "date_label": "Fall 2026",
     "category": "Award",
-    "summary": "Justin Campos, Vladimir Garmanov and Campbell Chludzinski received Embry-Riddle undergraduate research scholarships."
+    "summary": "Justin Campos, Vladimir Garmanov and Campbell Chludzinski received Embry-Riddle undergraduate research scholarships.",
+    "people": [
+      "Justin Campos",
+      "Vladimir Garmanov",
+      "Campbell Chludzinski"
+    ]
   },
   {
     "id": "satellite-servicing-research-presented-at-ucf",
@@ -79,6 +101,10 @@
         "label": "Symposium",
         "url": "https://www.ucf.edu/spaceweek/symposium/"
       }
+    ],
+    "people": [
+      "Samantha Rogers",
+      "Chloe Arnold"
     ]
   },
   {
@@ -87,7 +113,10 @@
     "date": "2026-10-26",
     "date_label": "October 2026",
     "category": "Event",
-    "summary": "His research looks at how natural orbital motion can help spacecraft travel between Earth and the Moon."
+    "summary": "His research looks at how natural orbital motion can help spacecraft travel between Earth and the Moon.",
+    "people": [
+      "Akash Joseph"
+    ]
   },
   {
     "id": "srge-robots-meet-visitors-at-embry-riddle-open-house",
@@ -114,7 +143,12 @@
         "label": "Paper",
         "url": "https://arxiv.org/abs/2606.05501"
       }
-    ]
+    ],
+    "image": "assets/gallery/quadruped-fleet.jpg",
+    "image_alt": "The lab’s four-legged robots",
+    "image_caption": "The lab’s four-legged robots",
+    "image_width": 1400,
+    "image_height": 1050
   },
   {
     "id": "srge-and-xdlab-host-the-astra-space-workshop",
@@ -142,6 +176,10 @@
         "label": "Paper",
         "url": "https://doi.org/10.3389/frspt.2026.1893179"
       }
+    ],
+    "people": [
+      "James H. Kirk",
+      "Dr. Cagri Kilic"
     ]
   },
   {
@@ -158,7 +196,11 @@
     "date": "2026-09-23",
     "date_label": "September 23, 2026",
     "category": "Event",
-    "summary": "Julia Cortese and Nicolas Bonasoro presented posters on lander footing and soil probe simulations at the University of Wisconsin–Madison."
+    "summary": "Julia Cortese and Nicolas Bonasoro presented posters on lander footing and soil probe simulations at the University of Wisconsin–Madison.",
+    "people": [
+      "Julia Cortese",
+      "Nicolas Bonasoro"
+    ]
   },
   {
     "id": "seven-students-join-srge",
@@ -197,7 +239,10 @@
     "date": "2026-08-01",
     "date_label": "August 2026",
     "category": "Award",
-    "summary": "The scholarship supports her 2026–27 academic year. At SRGE she studies spacecraft operations near the Moon."
+    "summary": "The scholarship supports her 2026–27 academic year. At SRGE she studies spacecraft operations near the Moon.",
+    "people": [
+      "Payton Miller"
+    ]
   },
   {
     "id": "three-srge-projects-at-the-erau-summer-symposium",
@@ -213,7 +258,10 @@
     "date": "2026-07-26",
     "date_label": "July 2026",
     "category": "Publication",
-    "summary": "In Whistler, Canada, Akash Joseph presented on motion in the Earth–Moon system. Tyler Barr presented joint work on making spacecraft AI decisions easier to explain."
+    "summary": "In Whistler, Canada, Akash Joseph presented on motion in the Earth–Moon system. Tyler Barr presented joint work on making spacecraft AI decisions easier to explain.",
+    "people": [
+      "Akash Joseph"
+    ]
   },
   {
     "id": "preprint-explores-safer-spacecraft-rendezvous",
@@ -249,7 +297,12 @@
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2606.07506"
       }
-    ]
+    ],
+    "image": "assets/news/quadruped-rock.jpg",
+    "image_alt": "A four-legged robot with an arm beside a rock in the lab",
+    "image_caption": "A four-legged robot with an arm beside a rock in the lab",
+    "image_width": 1400,
+    "image_height": 1082
   },
   {
     "id": "grace-battaglia-and-cagri-kilic-complete-teaching-partnershi",
@@ -279,7 +332,12 @@
         "label": "Code",
         "url": "https://github.com/srge-erau/leg_odometry_uncertainty"
       }
-    ]
+    ],
+    "image": "assets/gallery/quadruped-field-test.jpg",
+    "image_alt": "One of the lab’s four-legged robots on sand",
+    "image_caption": "One of the lab’s four-legged robots on sand",
+    "image_width": 1400,
+    "image_height": 1050
   },
   {
     "id": "about-200-local-students-try-srge-robots",
@@ -309,6 +367,10 @@
         "label": "CubeSat paper",
         "url": "https://doi.org/10.2514/6.2026-3050"
       }
+    ],
+    "people": [
+      "James H. Kirk",
+      "Akash Joseph"
     ]
   },
   {
@@ -317,7 +379,10 @@
     "date": "2026-05-01",
     "date_label": "May 2026",
     "category": "Award",
-    "summary": "Embry-Riddle selected the SRGE director for its 2026–28 Mentoring Impact Scholars Program."
+    "summary": "Embry-Riddle selected the SRGE director for its 2026–28 Mentoring Impact Scholars Program.",
+    "people": [
+      "Dr. Cagri Kilic"
+    ]
   },
   {
     "id": "three-srge-researchers-graduate",
@@ -325,7 +390,12 @@
     "date": "2026-05-01",
     "date_label": "May 2026",
     "category": "Team",
-    "summary": "James H. Kirk continues at Embry-Riddle as a master’s student, Garrett Seyler joined L3Harris and Jose Walker DeMedeiros joined Firefly Aerospace."
+    "summary": "James H. Kirk continues at Embry-Riddle as a master’s student, Garrett Seyler joined L3Harris and Jose Walker DeMedeiros joined Firefly Aerospace.",
+    "people": [
+      "James H. Kirk",
+      "Garrett Seyler",
+      "Jose Walker DeMedeiros"
+    ]
   },
   {
     "id": "embry-riddle-grant-supports-interactive-engineering-lessons",
@@ -359,6 +429,9 @@
         "label": "ERAU News",
         "url": "https://erau.edu/about/news-and-stories/news/record-number-embry-riddle-students-present-research-campus-forums-national-conference"
       }
+    ],
+    "people": [
+      "Dr. Cagri Kilic"
     ]
   },
   {
@@ -367,7 +440,10 @@
     "date": "2026-04-16",
     "date_label": "April 16, 2026",
     "category": "Award",
-    "summary": "The College of Engineering recognized Nager, who leads the HELIO space weather project."
+    "summary": "The College of Engineering recognized Nager, who leads the HELIO space weather project.",
+    "people": [
+      "Kylie Nager"
+    ]
   },
   {
     "id": "srge-students-present-14-posters-at-discovery-day",
@@ -389,7 +465,10 @@
     "date": "2026-04-13",
     "date_label": "April 2026",
     "category": "Event",
-    "summary": "Gupta shared his work at the National Conference on Undergraduate Research for the second year in a row."
+    "summary": "Gupta shared his work at the National Conference on Undergraduate Research for the second year in a row.",
+    "people": [
+      "Aashman Gupta"
+    ]
   },
   {
     "id": "jasmine-nakladov-earns-nsf-graduate-research-fellowship",
@@ -397,7 +476,15 @@
     "date": "2026-04-02",
     "date_label": "April 2026",
     "category": "Award",
-    "summary": "Her SRGE research includes spacecraft control and robotic systems for servicing satellites."
+    "summary": "Her SRGE research includes spacecraft control and robotic systems for servicing satellites.",
+    "people": [
+      "Jasmine Nakladov"
+    ],
+    "image": "assets/news/nsf-logo.svg",
+    "image_alt": "U.S. National Science Foundation logo",
+    "image_width": 360,
+    "image_height": 160,
+    "logo": true
   },
   {
     "id": "srge-fleet-grows-to-13-four-legged-robots",
@@ -418,7 +505,12 @@
     "date": "2026-03-02",
     "date_label": "March 2026",
     "category": "Award",
-    "summary": "James H. Kirk, Kylie Nager and Payton Miller received Embry-Riddle undergraduate research scholarships."
+    "summary": "James H. Kirk, Kylie Nager and Payton Miller received Embry-Riddle undergraduate research scholarships.",
+    "people": [
+      "James H. Kirk",
+      "Kylie Nager",
+      "Payton Miller"
+    ]
   },
   {
     "id": "three-students-earn-summer-research-fellowships",
@@ -426,7 +518,12 @@
     "date": "2026-03-01",
     "date_label": "March 2026",
     "category": "Award",
-    "summary": "Aashman Gupta, Samantha Rogers and Chloe Arnold were selected for Embry-Riddle’s Summer Undergraduate Research Fellowships."
+    "summary": "Aashman Gupta, Samantha Rogers and Chloe Arnold were selected for Embry-Riddle’s Summer Undergraduate Research Fellowships.",
+    "people": [
+      "Aashman Gupta",
+      "Samantha Rogers",
+      "Chloe Arnold"
+    ]
   },
   {
     "id": "aashman-gupta-selected-for-ignite-scholars",
@@ -434,7 +531,10 @@
     "date": "2026-02-28",
     "date_label": "Spring 2026",
     "category": "Award",
-    "summary": "The program supports his study of how much computing a solar-powered Mars rover can sustain."
+    "summary": "The program supports his study of how much computing a solar-powered Mars rover can sustain.",
+    "people": [
+      "Aashman Gupta"
+    ]
   },
   {
     "id": "aeronews-features-srge-s-lunar-research",
@@ -488,7 +588,10 @@
     "date": "2026-01-01",
     "date_label": "January 2026",
     "category": "Team",
-    "summary": "Cagri Kilic and Francisco Crespo advise his work on how spacecraft move between Earth and the Moon."
+    "summary": "Cagri Kilic and Francisco Crespo advise his work on how spacecraft move between Earth and the Moon.",
+    "people": [
+      "Akash Joseph"
+    ]
   },
   {
     "id": "srge-robotics-on-display-at-career-expo-prep",
@@ -508,7 +611,10 @@
     "date": "2025-09-08",
     "date_label": "September 2025",
     "category": "Event",
-    "summary": "The session covered ways to navigate without satellite positioning or cameras."
+    "summary": "The session covered ways to navigate without satellite positioning or cameras.",
+    "people": [
+      "Dr. Cagri Kilic"
+    ]
   },
   {
     "id": "srge-research-shared-at-erau-kennedy-workshop",
@@ -516,7 +622,10 @@
     "date": "2025-08-25",
     "date_label": "August 25, 2025",
     "category": "Event",
-    "summary": "Cagri Kilic described ways to assess lunar soil, move obstacles and navigate when satellite signals are unreliable."
+    "summary": "Cagri Kilic described ways to assess lunar soil, move obstacles and navigate when satellite signals are unreliable.",
+    "people": [
+      "Dr. Cagri Kilic"
+    ]
   },
   {
     "id": "florida-space-research-program-funds-lunar-mobility-study",
@@ -524,7 +633,12 @@
     "date": "2025-08-05",
     "date_label": "August 2025",
     "category": "Grant",
-    "summary": "Cagri Kilic and Ghada Ellithy are studying how a rover can use orbital images and a soil probe to choose where to drive on the Moon."
+    "summary": "Cagri Kilic and Ghada Ellithy are studying how a rover can use orbital images and a soil probe to choose where to drive on the Moon.",
+    "image": "assets/gallery/rover-review.jpg",
+    "image_alt": "Lab members reviewing a soil probe test",
+    "image_caption": "Lab members reviewing a soil probe test",
+    "image_width": 1400,
+    "image_height": 788
   },
   {
     "id": "rock-pushing-research-presented-at-icra",
@@ -576,7 +690,10 @@
     "date": "2025-04-07",
     "date_label": "April 2025",
     "category": "Event",
-    "summary": "Gupta shared his work at the National Conference on Undergraduate Research in Pittsburgh."
+    "summary": "Gupta shared his work at the National Conference on Undergraduate Research in Pittsburgh.",
+    "people": [
+      "Aashman Gupta"
+    ]
   },
   {
     "id": "haitish-gandhi-presents-hybrid-robot-research-at-aiaa-confer",

@@ -31,6 +31,8 @@ Avoid spaces in file names.
 
 Edit `data/news.json` and copy an entry. `"category"` set to `Award` or `Grant` also lists it on that page.
 Keep the newest item first. Pictures go in `assets/news/`.
+Instead of a picture you can list names from the Team page, `"people": ["Akash Joseph", "Chloe Arnold"]`, and their portraits are shown.
+For a logo, add `"logo": true` next to `"image"` so it is not cropped. Check that the organization allows its logo to be used.
 
 ## Lab photos (gallery)
 
