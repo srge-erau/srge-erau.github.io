@@ -257,7 +257,11 @@
     "date": "2026-06-01",
     "date_label": "June 2026",
     "category": "Team",
-    "summary": "They took part in Embry-Riddle’s 2025–26 Students as Partners program, which brings students and faculty together to improve teaching."
+    "summary": "They took part in Embry-Riddle’s 2025–26 Students as Partners program, which brings students and faculty together to improve teaching.",
+    "image": "assets/news/students-as-partners.jpg",
+    "image_alt": "Cagri Kilic and Grace Battaglia at the Students as Partners event",
+    "image_width": 1200,
+    "image_height": 900
   },
   {
     "id": "ocelot-shares-code-and-data-for-tracking-legged-robots",
@@ -332,6 +336,18 @@
     "summary": "Cagri Kilic and Kyah Adams are studying which lesson features help students stay engaged."
   },
   {
+    "id": "srge-at-the-florida-space-research-consortium-launch",
+    "title": "SRGE at the Florida Space Research Consortium launch",
+    "date": "2026-04-21",
+    "date_label": "April 21, 2026",
+    "category": "Event",
+    "summary": "Cagri Kilic visited Kennedy Space Center with Embry-Riddle faculty for the launch event.",
+    "image": "assets/news/ksc-visit.jpg",
+    "image_alt": "Group standing in front of the rockets at Kennedy Space Center",
+    "image_width": 1400,
+    "image_height": 1054
+  },
+  {
     "id": "cagri-kilic-named-research-faculty-mentor-of-the-year",
     "title": "Cagri Kilic named Research Faculty Mentor of the Year",
     "date": "2026-04-16",
@@ -395,14 +411,6 @@
     "image_credit": "Johnny Stipancich / Embry-Riddle Aeronautical University",
     "image_width": 1000,
     "image_height": 667
-  },
-  {
-    "id": "srge-at-the-florida-space-research-consortium-launch",
-    "title": "SRGE at the Florida Space Research Consortium launch",
-    "date": "2026-04-01",
-    "date_label": "April 2026",
-    "category": "Event",
-    "summary": "Cagri Kilic attended the launch event at Kennedy Space Center."
   },
   {
     "id": "three-students-earn-spring-aura-research-scholarships",

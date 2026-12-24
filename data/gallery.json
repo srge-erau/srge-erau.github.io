@@ -1,5 +1,33 @@
 [
   {
+    "file": "assets/gallery/open-house-crossing.jpg",
+    "title": "Robots crossing campus at Open House"
+  },
+  {
+    "file": "assets/gallery/wheeled-quadruped.jpg",
+    "title": "Wheeled quadruped at Open House"
+  },
+  {
+    "file": "assets/gallery/quadruped-wave.jpg",
+    "title": "Quadruped waving to visitors"
+  },
+  {
+    "file": "assets/gallery/open-house-robots.jpg",
+    "title": "Three robots on the move at Open House"
+  },
+  {
+    "file": "assets/gallery/quadruped-fleet.jpg",
+    "title": "Our fleet of four-legged robots"
+  },
+  {
+    "file": "assets/gallery/fall-symposium.jpg",
+    "title": "SRGE at the 2026 Fall Research Symposium"
+  },
+  {
+    "file": "assets/gallery/ksc-visit.jpg",
+    "title": "Embry-Riddle faculty visit to Kennedy Space Center"
+  },
+  {
     "file": "assets/gallery/campus-sign.jpg",
     "title": "Robots at the Embry-Riddle sign"
   },
