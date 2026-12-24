@@ -138,7 +138,14 @@
         "label": "Paper",
         "url": "https://arxiv.org/abs/2606.05501"
       }
-    ]
+    ],
+    "image": "assets/news/fig-leg-odometry.webp",
+    "image_alt": "Diagram of the leg odometry method, from robot sensors on rock, grass and concrete to the estimated path",
+    "image_caption": "How the method turns leg and motion sensor data into an estimate of the robot’s path. Figure: Girgin and Kilic, CC BY 4.0.",
+    "image_width": 1600,
+    "image_height": 514,
+    "figure": true,
+    "thumb": "assets/news/thumb-leg-odometry.webp"
   },
   {
     "id": "srge-and-xdlab-host-the-astra-space-workshop",
@@ -146,12 +153,16 @@
     "date": "2026-10-08",
     "date_label": "October 8–9, 2026",
     "category": "Event",
-    "summary": "Researchers, industry speakers, policymakers and students met in Daytona Beach for two days on AI, robotics and space operations.",
+    "summary": "The two-day event had six panels and 38 speakers and panelists from industry, government and universities. James H. Kirk moderated the panel on space robotics and autonomy.",
     "links": [
       {
-        "label": "Workshop site",
-        "url": "https://sites.google.com/view/astra-workshop-2026/home"
+        "label": "Program and recordings",
+        "url": "https://astraworkshop.org/past-workshops/2026/"
       }
+    ],
+    "people": [
+      "Dr. Cagri Kilic",
+      "James H. Kirk"
     ]
   },
   {
@@ -265,7 +276,13 @@
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2607.16630"
       }
-    ]
+    ],
+    "image": "assets/news/fig-rendezvous.webp",
+    "image_alt": "Diagram of the AI-assisted spacecraft control system",
+    "image_caption": "How the AI supervisor adjusts the spacecraft controller. Figure: Sportelli, Barr, Kilic and Wu.",
+    "image_width": 1600,
+    "image_height": 455,
+    "figure": true
   },
   {
     "id": "srge-to-contribute-to-spacewerx-phase-i-project",
@@ -287,7 +304,12 @@
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2606.07506"
       }
-    ]
+    ],
+    "image": "assets/news/fig-pedipulation.webp",
+    "image_alt": "A four-legged robot walking up to a rock and pushing it with its front foot",
+    "image_caption": "The robot walks up to a rock, picks a contact point and pushes with its foot. Figure: Girgin et al., CC BY 4.0.",
+    "image_width": 1525,
+    "image_height": 1220
   },
   {
     "id": "grace-battaglia-and-cagri-kilic-complete-teaching-partnershi",
@@ -317,7 +339,14 @@
         "label": "Code",
         "url": "https://github.com/srge-erau/leg_odometry_uncertainty"
       }
-    ]
+    ],
+    "image": "assets/news/fig-ocelot.webp",
+    "image_alt": "A four-legged robot walking over concrete, tile, grass, pebbles and rock",
+    "image_caption": "OCELOT was tested on five kinds of ground. Figure: Girgin and Kilic, CC BY 4.0.",
+    "image_width": 1460,
+    "image_height": 514,
+    "figure": true,
+    "thumb": "assets/news/thumb-ocelot.webp"
   },
   {
     "id": "about-200-local-students-try-srge-robots",
