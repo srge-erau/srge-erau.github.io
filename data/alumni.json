@@ -1,26 +1,29 @@
 [
   {
     "name": "Tilee R. Miller",
-    "currentPosition": "Operations Quality Engineer at Abbott",
-    "photo": ""
+    "currentPosition": "Operations Quality Engineer, Abbott",
+    "photo": "assets/team/tilee_miller.jpg"
   },
   {
     "name": "Benjamin Heckel",
-    "currentPosition": "Master's Student",
-    "photo": "assets/team/benjamin.png"
+    "currentPosition": "Lunar Lander Manufacturing Engineer, Blue Origin",
+    "photo": "assets/team/benjamin.png",
+    "linkedin": "https://www.linkedin.com/in/benjamin-heckel/"
   },
   {
-    "name": "Jose Walker Demedeiros",
-    "currentPosition": "Firefly Aerospace",
-    "photo": "assets/team/Demedeiros.png"
+    "name": "Jose Walker DeMedeiros",
+    "currentPosition": "Mission Operations and Aerospace Software Intern, Firefly Aerospace",
+    "photo": "assets/team/jose_demedeiros.jpg",
+    "linkedin": "https://www.linkedin.com/in/jose-demedeiros/"
   },
   {
     "name": "Garrett Seyler",
-    "currentPosition": "L3Harris",
-    "photo": ""
+    "currentPosition": "Systems & Integration Engineer, L3Harris Technologies",
+    "photo": "assets/team/garrett_seyler.jpg",
+    "linkedin": "https://www.linkedin.com/in/garrett-seyler-372396250/"
   },
   {
-    "name": "Francisco Bustamente",
+    "name": "Francisco Bustamante",
     "group": "former"
   },
   {
@@ -29,8 +32,9 @@
   },
   {
     "name": "Eeman Abid",
-    "currentPosition": "Undergraduate Researcher",
-    "photo": "assets/team/eeman_abid_portrait.jpg"
+    "currentPosition": "Aeromechanics Engineer, GE Aerospace",
+    "photo": "assets/team/eeman_abid_portrait.jpg",
+    "linkedin": "https://www.linkedin.com/in/eeman-abid/"
   },
   {
     "name": "Henry Vu",
@@ -62,8 +66,9 @@
   },
   {
     "name": "Haitish Gandhi",
-    "currentPosition": "Undergraduate Researcher",
-    "photo": "assets/team/haitish.jpg"
+    "currentPosition": "Operation Systems Co-op, Collins Aerospace",
+    "photo": "assets/team/haitish_gandhi.jpg",
+    "linkedin": "https://www.linkedin.com/in/haitishgandhi/"
   },
   {
     "name": "Nicolas Bonasoro",
