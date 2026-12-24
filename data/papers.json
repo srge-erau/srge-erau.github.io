@@ -3,196 +3,402 @@
     "title": "Torque-Level NMPC for Robust End-Effector Control Under Quadruped Base-Induced Disturbances",
     "authors": "J.E. Nakladov, C. Kilic",
     "venue": "AIAA SCITECH 2026 Forum",
-    "year": 2026,
-    "link": "https://doi.org/10.2514/6.2026-2751"
+    "year": "2026",
+    "link": "https://doi.org/10.2514/6.2026-2751",
+    "id": "0",
+    "type": "Conference",
+    "month": 1
   },
   {
     "title": "Autonomous Robotic Assembly for Planetary Missions: A Dual Arm LEGO Based Simulation Study",
     "authors": "D. Chhabria, C. Kilic",
     "venue": "AIAA SCITECH 2026 Forum",
-    "year": 2026,
-    "link": "https://doi.org/10.2514/6.2026-2585"
+    "year": "2026",
+    "link": "https://doi.org/10.2514/6.2026-2585",
+    "id": "1",
+    "type": "Conference",
+    "month": 1
   },
   {
     "title": "Hybrid Hierarchical Swarm Robots for Planetary Exploration",
     "authors": "E. Abid, J. Castelblanco, C. Kilic",
     "venue": "AIAA SCITECH 2026 Forum",
-    "year": 2026,
-    "link": "https://doi.org/10.2514/6.2026-2423"
+    "year": "2026",
+    "link": "https://doi.org/10.2514/6.2026-2423",
+    "id": "2",
+    "type": "Conference",
+    "month": 1
   },
   {
     "title": "Design and Simulation of HyDroQuad: A Drone-Quadruped Hybrid for Lightweight Multi-Modal Locomotion",
     "authors": "H. Gandhi, C. Kilic",
     "venue": "AIAA SCITECH 2026 Forum",
-    "year": 2026,
-    "link": "https://doi.org/10.2514/6.2026-1119"
+    "year": "2026",
+    "link": "https://doi.org/10.2514/6.2026-1119",
+    "id": "3",
+    "type": "Conference",
+    "month": 1,
+    "correction": "https://doi.org/10.2514/6.2026-1119.c1"
   },
   {
     "title": "Advanced Manufacturing and Materials of a Bio-mimetic Hoof for Space Robotics Applications",
     "authors": "B.C. Heckel, S. Nitta, C. Kilic",
     "venue": "AIAA SCITECH 2026 Forum",
-    "year": 2026,
-    "link": "https://doi.org/10.2514/6.2026-2424"
+    "year": "2026",
+    "link": "https://doi.org/10.2514/6.2026-2424",
+    "id": "4",
+    "type": "Conference",
+    "month": 1
   },
   {
     "title": "Non-Prehensile Robotic Pushing Strategies for Sloped Terrain and Planetary Surface Conditions",
     "authors": "T. Girgin, C. Kilic",
     "venue": "AIAA SCITECH 2026 Forum",
-    "year": 2026,
-    "link": "https://doi.org/10.2514/6.2026-2245"
+    "year": "2026",
+    "link": "https://doi.org/10.2514/6.2026-2245",
+    "id": "5",
+    "type": "Conference",
+    "month": 1
   },
   {
     "title": "Learning Rock Pushability on Rough Planetary Terrain",
     "authors": "T. Girgin, E. Girgin, C. Kilic",
-    "venue": "arXiv preprint",
-    "year": 2025,
-    "link": "https://arxiv.org/abs/2505.09833"
+    "venue": "ICRA 2025 Workshop on Field Robotics",
+    "year": "2025",
+    "link": "https://arxiv.org/abs/2505.09833",
+    "id": "6",
+    "type": "Conference",
+    "code": "https://github.com/srge-erau/rock-push-affordance"
   },
   {
-    "title": "Analysis of the Unscented Transform for Cooperative Localization with only Inter-vehicle Ranging Information",
+    "title": "Analysis of the Unscented Transform for Cooperative Localization with only Inter-Vehicle Ranging Information",
     "authors": "U. Olawoye, C. Kilic, J.N. Gross",
-    "venue": "IEEE/ION Position, Location and Navigation Symposium (PLANS)",
-    "year": 2025,
-    "link": null
+    "venue": "IEEE/ION Position, Location and Navigation Symposium (PLANS), pp. 1289–1296",
+    "year": "2025",
+    "link": "https://doi.org/10.1109/PLANS61210.2025.11028384",
+    "id": "7",
+    "type": "Conference"
   },
   {
     "title": "Planetary Locomotion Systems for Enhanced Mobility Through Hybrid and Adaptive Methods",
     "authors": "H. Gandhi, C. Kilic",
-    "venue": "AIAA Regional Student Conferences",
-    "year": 2025,
-    "link": null
+    "venue": "AIAA Regional Student Conferences, AIAA 2025-98207",
+    "year": "2025",
+    "link": "https://doi.org/10.2514/6.2025-98207",
+    "id": "8",
+    "type": "Conference"
   },
   {
     "title": "Space Exploration Challenges: A Novel Investigation and Study of Unmanned Space Vehicles",
     "authors": "R.K. Arram, A. Gupta, C. Kilic",
-    "venue": "AIAA Regional Student Conferences",
-    "year": 2025,
-    "link": null
+    "venue": "AIAA Regional Student Conferences, AIAA 2025-99722",
+    "year": "2025",
+    "link": "https://doi.org/10.2514/6.2025-99722",
+    "id": "9",
+    "type": "Conference"
   },
   {
     "title": "Adaptive Locomotion for Planetary Exploration Robots",
     "authors": "I. Long, C. Kilic",
-    "venue": "AIAA Regional Student Conferences",
-    "year": 2024,
-    "link": null
+    "venue": "AIAA Regional Student Conferences, AIAA 2024-85726",
+    "year": "2024",
+    "link": "https://doi.org/10.2514/6.2024-85726",
+    "id": "10",
+    "type": "Conference"
   },
   {
-    "title": "Evaluation of the Benefits of Zero Velocity Update in Decentralized EKF-Based Cooperative Localization Algorithms for GNSS-Denied Multi-Robot Systems",
+    "title": "Evaluation of the Benefits of Zero Velocity Update in Decentralized Extended Kalman Filter-Based Cooperative Localization Algorithms for GNSS-Denied Multi-Robot Systems",
     "authors": "C. Kilic, E. Gutierrez, J.N. Gross",
-    "venue": "NAVIGATION: Journal of the Institute of Navigation",
-    "year": 2023,
-    "link": "https://navi.ion.org/content/70/4/navi.608"
+    "venue": "NAVIGATION: Journal of the Institute of Navigation, 70(4), navi.608",
+    "year": "2023",
+    "link": "https://doi.org/10.33012/navi.608",
+    "id": "11",
+    "type": "Journal"
   },
   {
     "title": "Multi-Robot Cooperation for Lunar In-Situ Resource Utilization",
     "authors": "B. Martinez Rocamora Jr, C. Kilic, C. Tatsch, G.A.S. Pereira, J.N. Gross",
     "venue": "Frontiers in Robotics and AI",
-    "year": 2023,
-    "link": "https://doi.org/10.3389/frobt.2023.1149080"
+    "year": "2023",
+    "link": "https://doi.org/10.3389/frobt.2023.1149080",
+    "id": "12",
+    "type": "Journal"
   },
   {
     "title": "Pseudo-Measurements in a Decentralized Cooperative Localization",
     "authors": "E. Gutierrez, C. Kilic, J.N. Gross",
-    "venue": "ION International Technical Meeting (ITM)",
-    "year": 2022,
-    "link": null
+    "venue": "ION GNSS+, pp. 2871–2882",
+    "year": "2022",
+    "link": "https://doi.org/10.33012/2022.18555",
+    "id": "13",
+    "type": "Conference"
   },
   {
     "title": "Proprioceptive Slip Detection for Planetary Rovers in Perceptually Degraded Extraterrestrial Environments",
     "authors": "C. Kilic, Y. Gu, J.N. Gross",
     "venue": "Field Robotics",
-    "year": 2022,
-    "link": "https://arxiv.org/abs/2207.13629"
+    "year": "2022",
+    "link": "https://doi.org/10.55417/fr.2022054",
+    "id": "14",
+    "type": "Journal",
+    "openVersion": "https://arxiv.org/abs/2207.13629"
   },
   {
     "title": "NASA Space Robotics Challenge 2 Qualification Round: An Approach to Autonomous Lunar Rover Operations",
-    "authors": "C. Kilic, B. Martinez, C.A. Tatsch, J. Beard, J. Strader, S. Das, D. Ross, Y. Gu, G. Pereira, J.N. Gross",
+    "authors": "C. Kilic, B. Martinez R. Jr., C.A. Tatsch, J.J. Beard, J. Strader, S. Das, D.W. Ross, Y. Gu, G.A.S. Pereira, J.N. Gross",
     "venue": "IEEE Aerospace and Electronic Systems Magazine",
-    "year": 2021,
-    "link": "https://ieeexplore.ieee.org/document/9642033"
+    "year": "2021",
+    "link": "https://ieeexplore.ieee.org/document/9642033",
+    "id": "15",
+    "type": "Journal",
+    "openVersion": "https://arxiv.org/abs/2109.09620"
   },
   {
     "title": "Slip-Based Autonomous ZUPT through Gaussian Process to Improve Planetary Rover Localization",
     "authors": "C. Kilic, N. Ohi, Y. Gu, J.N. Gross",
     "venue": "IEEE Robotics and Automation Letters (RA-L)",
-    "year": 2021,
-    "link": "https://ieeexplore.ieee.org/document/9387093"
+    "year": "2021",
+    "link": "https://ieeexplore.ieee.org/document/9387093",
+    "id": "16",
+    "type": "Journal",
+    "openVersion": "https://arxiv.org/abs/2103.07587"
   },
   {
     "title": "ZUPT Aided GNSS Factor Graph with Inertial Navigation Integration for Wheeled Robots",
     "authors": "C. Kilic, S. Das, E. Gutierrez, R. Watson, J. Gross",
     "venue": "ION GNSS+",
-    "year": 2021,
-    "link": null
+    "year": "2021",
+    "link": "https://doi.org/10.33012/2021.18064",
+    "id": "17",
+    "type": "Conference",
+    "openVersion": "https://arxiv.org/abs/2112.07176"
   },
   {
     "title": "A Comparison of Robust Kalman Filters for Improving Wheel-Inertial Odometry in Planetary Rovers",
     "authors": "S. Das, C. Kilic, R. Watson, J. Gross",
     "venue": "ION GNSS+",
-    "year": 2021,
-    "link": null
+    "year": "2021",
+    "link": "https://doi.org/10.33012/2021.17938",
+    "id": "18",
+    "type": "Conference",
+    "openVersion": "https://arxiv.org/abs/2112.07872"
   },
   {
     "title": "Team Mountaineers Space Robotic Challenge Phase-2 Qualification Round Preparation Report",
     "authors": "C. Kilic, C.A. Tatsch, B. Martinez Rocamora Jr, J.J. Beard, D.W. Ross, J.N. Gross",
     "venue": "arXiv preprint",
-    "year": 2020,
-    "link": "https://arxiv.org/abs/2003.09968"
+    "year": "2020",
+    "link": "https://arxiv.org/abs/2003.09968",
+    "id": "19",
+    "type": "Preprint"
   },
   {
     "title": "Field-Testing of a UAV-UGV Team for GNSS-Denied Navigation in Subterranean Environments",
     "authors": "J. Gross, M. De Petrillo, J. Beard, H. Nichols, T. Swiger, R. Watson, C. Kirk, C. Kilic, J. Hikes, E. Upton, D. Ross, M. Russell, Y. Gu, C. Griffin",
     "venue": "ION GNSS+",
-    "year": 2019,
-    "link": null
+    "year": "2019",
+    "link": "https://doi.org/10.33012/2019.16912",
+    "id": "20",
+    "type": "Conference"
   },
   {
     "title": "Improved Planetary Rover Inertial Navigation and Wheel Odometry Performance through Periodic Use of Zero-Type Constraints",
     "authors": "C. Kilic, J.N. Gross, N. Ohi, R. Watson, J. Strader, T. Swiger, S. Harper, Y. Gu",
     "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-    "year": 2019,
-    "link": "https://ieeexplore.ieee.org/document/8967634"
+    "year": "2019",
+    "link": "https://ieeexplore.ieee.org/document/8967634",
+    "id": "21",
+    "type": "Conference",
+    "openVersion": "https://arxiv.org/abs/1906.08849"
   },
   {
     "title": "Design of an Autonomous Precision Pollination Robot",
-    "authors": "N. Ohi, K. Lassak, R. Watson, J. Strader, Y. Du, C. Yang, G. Hedrick, J. Nguyen, S. Harper, D. Reynolds, C. Kilic, J. Hikes, S. Mills, C. Castle, B. Buzzo, N. Waterland, J. Gross, Y. Park, X. Li, Y. Gu",
+    "authors": "N. Ohi, K. Lassak, R. Watson, J. Strader, Y. Du, C. Yang, G. Hedrick, J. Nguyen, S. Harper, D. Reynolds, C. Kilic, J. Hikes, S. Mills, C. Castle, B. Buzzo, N. Waterland, J. Gross, Y.-L. Park, X. Li, Y. Gu",
     "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-    "year": 2018,
-    "link": "https://ieeexplore.ieee.org/document/8594444"
+    "year": "2018",
+    "link": "https://ieeexplore.ieee.org/document/8594444",
+    "id": "22",
+    "type": "Conference",
+    "openVersion": "https://arxiv.org/abs/1808.10010"
   },
   {
     "title": "Maximum-Likelihood Power-Distortion Monitoring for GNSS-Signal Authentication",
     "authors": "J.N. Gross, C. Kilic, T.E. Humphreys",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems (TAES)",
-    "year": 2018,
-    "link": "https://ieeexplore.ieee.org/document/8387427"
+    "venue": "IEEE Transactions on Aerospace and Electronic Systems, 55(1), pp. 469–475",
+    "year": "2019",
+    "link": "https://ieeexplore.ieee.org/document/8387427",
+    "id": "23",
+    "type": "Journal",
+    "openVersion": "https://arxiv.org/abs/1712.04501"
   },
   {
     "title": "Spacecraft Relative Navigation using Only Range-Rate Measurements",
     "authors": "C. Kilic, J.A. Christian",
     "venue": "AIAA Guidance, Navigation, and Control Conference",
-    "year": 2017,
-    "link": null
+    "year": "2017",
+    "link": "https://doi.org/10.2514/6.2017-1518",
+    "id": "24",
+    "type": "Conference"
   },
   {
     "title": "Mission Analysis of a 2U CubeSat, BeEagleSat",
     "authors": "C. Kilic, A.R. Aslan",
     "venue": "7th International Conference on Recent Advances in Space Technologies (RAST)",
-    "year": 2015,
-    "link": null
+    "year": "2015",
+    "link": "https://doi.org/10.1109/RAST.2015.7208456",
+    "id": "25",
+    "type": "Conference"
   },
   {
     "title": "Comprehensive Study of Small Satellite Moon Missions: Architecture Design, Electric Propulsion System Optimization and Cost Analysis",
     "authors": "O. Kara, C. Kilic",
-    "venue": "International Astronautical Congress (IAC)",
-    "year": 2015,
-    "link": null
+    "venue": "66th International Astronautical Congress, IAC-15,B4,8,7,x28781",
+    "year": "2015",
+    "link": "https://iafastro.directory/iac/paper/id/28781/summary/",
+    "id": "26",
+    "type": "Conference"
   },
   {
     "title": "Deployment Strategy Study of QB50 Network of CubeSats",
     "authors": "C. Kilic, T. Scholz, C.O. Asma",
     "venue": "6th International Conference on Recent Advances in Space Technologies (RAST)",
-    "year": 2013,
-    "link": null
+    "year": "2013",
+    "link": "https://doi.org/10.1109/RAST.2013.6581349",
+    "id": "27",
+    "type": "Conference"
+  },
+  {
+    "title": "Learning Contact Representation for Leg Odometry",
+    "authors": "E. Girgin, C. Kilic",
+    "venue": "Conference on Robot Learning (CoRL)",
+    "year": "2026",
+    "link": "https://arxiv.org/abs/2606.05501",
+    "id": "28",
+    "type": "Conference",
+    "month": 10,
+    "code": "https://github.com/egirgin/leg-odometry-contact-representation"
+  },
+  {
+    "title": "Geometric Modeling of Multi-Contact Touchdown Dynamics and Stability of Lunar Landers",
+    "authors": "R. Nagarajan, N. Bonasoro, C. Kilic, D. Canales Garcia",
+    "venue": "77th International Astronautical Congress, IAC-26,C2,4,7,x113004",
+    "year": "2026",
+    "link": "https://iafastro.directory/iac/paper/id/113004/summary/",
+    "id": "29",
+    "type": "Conference",
+    "month": 10
+  },
+  {
+    "title": "AI-Enabled Physics-Based Framework for Tip-Over Risk Prediction in Lunar Lander Touchdown",
+    "authors": "R. Nagarajan, N. Bonasoro, J. Cortese, C. Kilic, D. Canales Garcia",
+    "venue": "77th International Astronautical Congress, IAC-26,D1,2,6,x113008",
+    "year": "2026",
+    "link": "https://iafastro.directory/iac/paper/id/113008/summary/",
+    "id": "30",
+    "type": "Conference",
+    "month": 10
+  },
+  {
+    "title": "A review of modeling assumptions, uncertainty, and validation limits in the evolution of sub-10 cm orbital debris populations",
+    "authors": "J.H. Kirk, C. Kilic",
+    "venue": "Frontiers in Space Technologies, 7, 1893179",
+    "year": "2026",
+    "link": "https://doi.org/10.3389/frspt.2026.1893179",
+    "id": "31",
+    "type": "Journal",
+    "month": 10
+  },
+  {
+    "title": "HELIO: AI Solar Weather Forecasting for Proactive Small Satellite Constellation Response",
+    "authors": "K. Nager, J. Kirk, C. Kilic",
+    "venue": "Small Satellite Conference (SmallSat), SSC26-P2-26",
+    "year": "2026",
+    "link": "https://doi.org/10.26077/yn8v-p151",
+    "id": "32",
+    "type": "Conference",
+    "month": 8,
+    "conferenceRecord": "https://digitalcommons.usu.edu/smallsat/2026/all2026/97/"
+  },
+  {
+    "title": "A Hamiltonian Perturbation Framework for Interpreting the Circular Restricted Three-Body Problem as a Deformation of the Two-Fixed Centers Problem",
+    "authors": "A. Joseph, F. Crespo, C. Kilic",
+    "venue": "AAS/AIAA Astrodynamics Specialist Conference, AAS 26-624",
+    "year": "2026",
+    "link": "https://www.space-flight.org/docs/2026_summer/Program.pdf#page=21",
+    "id": "33",
+    "type": "Conference",
+    "month": 7,
+    "openVersion": "https://www.researchgate.net/publication/414206369_A_Hamiltonian_Perturbation_Framework_for_Interpreting_the_Circular_Restricted_Three-Body_Problem_as_a_Deformation_of_the_Two-Fixed_Centers_Problem"
+  },
+  {
+    "title": "Design Principles for Explainable and Adaptive AI in Space Differential Games",
+    "authors": "T. Barr, A. Carrasco, L. Sportelli, M. Storey-Matsutani, G. Lavezzi, V. Rodriguez-Fernandez, R. Linares, C. Kilic, D. Wu",
+    "venue": "AAS/AIAA Astrodynamics Specialist Conference, AAS 26-896",
+    "year": "2026",
+    "link": "https://www.space-flight.org/docs/2026_summer/Program.pdf#page=19",
+    "id": "34",
+    "type": "Conference",
+    "month": 7
+  },
+  {
+    "title": "AI-Augmented Model Predictive Control for Safe and Adaptive Rendezvous and Proximity Operations",
+    "authors": "L. Sportelli, T. Barr, C. Kilic, D. Wu",
+    "venue": "arXiv preprint, 2607.16630",
+    "year": "2026",
+    "link": "https://arxiv.org/abs/2607.16630",
+    "id": "35",
+    "type": "Preprint",
+    "month": 7
+  },
+  {
+    "title": "Affordance-Based Hierarchical Reinforcement Learning for Quadruped Pedipulation",
+    "authors": "T. Girgin, J. Castelblanco, G. Rodriguez, E. Girgin, C. Kilic",
+    "venue": "arXiv preprint, 2606.07506",
+    "year": "2026",
+    "link": "https://arxiv.org/abs/2606.07506",
+    "id": "36",
+    "type": "Preprint",
+    "month": 6
+  },
+  {
+    "title": "OCELOT: Odometry and Contact Estimation for Legged Robots",
+    "authors": "E. Girgin, C. Kilic",
+    "venue": "arXiv preprint, 2605.21863",
+    "year": "2026",
+    "link": "https://arxiv.org/abs/2605.21863",
+    "id": "37",
+    "type": "Preprint",
+    "month": 5,
+    "code": "https://github.com/srge-erau/leg_odometry_uncertainty"
+  },
+  {
+    "title": "Eliminating Range Constraints for Optical Tracking of Sub-10 cm Orbital Debris",
+    "authors": "J.H. Kirk, C. Kilic",
+    "venue": "AIAA ASCEND, AIAA 2026-3095",
+    "year": "2026",
+    "link": "https://doi.org/10.2514/6.2026-3095",
+    "id": "38",
+    "type": "Conference",
+    "month": 5
+  },
+  {
+    "title": "Poincaré Section Analysis of CubeSat Deployment Dynamics from NRHO in the Earth-Moon CR3BP",
+    "authors": "A. Joseph, C. Kilic, F. Crespo Cutillas",
+    "venue": "AIAA ASCEND, AIAA 2026-3050",
+    "year": "2026",
+    "link": "https://doi.org/10.2514/6.2026-3050",
+    "id": "39",
+    "type": "Conference",
+    "month": 5
+  },
+  {
+    "title": "Emerging Small Satellite Operations in Turkey: Interplanetary Mission Infrastructure and Benefits in the Space Sector",
+    "authors": "O. Kara, C. Kilic",
+    "venue": "66th International Astronautical Congress, IAC-15,B4,8,6,x29398",
+    "year": "2015",
+    "link": "https://iafastro.directory/iac/paper/id/29398/summary/",
+    "id": "40",
+    "type": "Conference",
+    "month": 10
   }
 ]

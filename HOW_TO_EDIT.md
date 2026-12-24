@@ -39,4 +39,4 @@ Photos straight from a phone can carry the location where they were taken; remov
 ## Research emblems and publications
 
 - Emblems shown on the research pages: `assets/emblems/` (a `-dark` and a `-light` file for each area). Replace a file, keeping its name.
-- Publications: edit `data/papers.json`. The site reads it on every visit.
+- Publications: edit `data/papers.json`. The site reads it on every visit. Give each new paper its own `"id"`, one higher than the largest already used, and never change an existing one. `"type"` is `Journal`, `Conference` or `Preprint`, and `"month"` (a number) sets the order within a year. Optional links: `"openVersion"`, `"code"`, `"conferenceRecord"`, `"correction"`.
