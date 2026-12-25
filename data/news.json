@@ -220,6 +220,21 @@
         "label": "NASA: 2026 von Braun Space Exploration Symposium",
         "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-2026-von-braun-space-exploration-symposium/"
       }
+    ],
+    "image": "assets/news/von-braun-poster.jpg",
+    "thumb": "assets/news/thumb-von-braun-poster.jpg",
+    "image_alt": "A student stands beside a research poster titled “Fields of Luna: A Dynamical Systems Approach to Natural Transport in Cislunar Space”",
+    "image_caption": "Akash Joseph with his poster at the 2026 von Braun Space Exploration Symposium.",
+    "image_width": 1234,
+    "image_height": 900,
+    "more_images": [
+      {
+        "src": "assets/news/von-braun-visitors.jpg",
+        "alt": "A student explains his poster to two visitors while other people talk in the background",
+        "caption": "Akash Joseph explains the work to visitors at the poster session.",
+        "w": 798,
+        "h": 1162
+      }
     ]
   },
   {
@@ -340,7 +355,13 @@
         "label": "MaGIC 2026 program",
         "url": "https://sbel.wisc.edu/outreach/magic/magic-2026/"
       }
-    ]
+    ],
+    "image": "assets/news/magic-posters.jpg",
+    "thumb": "assets/news/thumb-magic-posters.jpg",
+    "image_alt": "Two students stand beside their research posters on lunar lander touchdown and lunar cone penetration testing",
+    "image_caption": "Julia Cortese and Nicolas Bonasoro with their posters at MaGIC 2026, University of Wisconsin–Madison.",
+    "image_width": 1290,
+    "image_height": 860
   },
   {
     "id": "seven-students-join-srge",
