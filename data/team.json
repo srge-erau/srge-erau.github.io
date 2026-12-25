@@ -289,7 +289,7 @@
     "focus": "Robotic hardware for planetary exploration",
     "fullBio": "Jonah designs and tests mechanisms that let mobile robots interact with terrain. He studies how forces on a robotic arm during soil testing affect the stability of the rover that carries it.",
     "awards": [
-      "EPIC Scholar",
+      "EPIC Grant",
       "NASA FSGC"
     ]
   },
@@ -305,8 +305,8 @@
     ],
     "focus": "Onboard computing and energy management for robotics",
     "awards": [
-      "EPIC Scholar",
-      "Ignite Scholar",
+      "EPIC Grant",
+      "Ignite Grant",
       "SURF Scholar"
     ],
     "fullBio": "Aashman studies how mobile robots balance computing needs with available power. He uses Martian weather data to estimate how much solar energy a rover can devote to onboard AI."
