@@ -7,7 +7,8 @@
     "link": "https://doi.org/10.2514/6.2026-2751",
     "id": "0",
     "type": "Conference",
-    "month": 1
+    "month": 1,
+    "summary": "How precisely can a robot arm hold its position while the four-legged robot beneath it moves? A controller predicted how the arm would respond and adjusted the torque at each joint. In simulation, the arm tip’s mean position error was 1.3 cm with a stationary base and 1.7–3.6 cm with a moving base."
   },
   {
     "title": "Autonomous Robotic Assembly for Planetary Missions: A Dual Arm LEGO Based Simulation Study",
@@ -17,7 +18,8 @@
     "link": "https://doi.org/10.2514/6.2026-2585",
     "id": "1",
     "type": "Conference",
-    "month": 1
+    "month": 1,
+    "summary": "We simulated two robot arms assembling modular parts under lunar and Martian gravity. The arms used color and depth images to locate LEGO blocks and align them for assembly. The tests showed that the arms could repeat these steps in a shared workspace."
   },
   {
     "title": "Hybrid Hierarchical Swarm Robots for Planetary Exploration",
@@ -27,7 +29,8 @@
     "link": "https://doi.org/10.2514/6.2026-2423",
     "id": "2",
     "type": "Conference",
-    "month": 1
+    "month": 1,
+    "summary": "One lead robot planned routes for a team of smaller rovers in a simulated lunar environment. The rovers could follow their paths through communication interruptions. With ideal position corrections, their average tracking error fell to 23–26 cm. Wheel measurements alone produced errors of 3–22 m."
   },
   {
     "title": "Design and Simulation of HyDroQuad: A Drone-Quadruped Hybrid for Lightweight Multi-Modal Locomotion",
@@ -38,7 +41,8 @@
     "id": "3",
     "type": "Conference",
     "month": 1,
-    "correction": "https://doi.org/10.2514/6.2026-1119.c1"
+    "correction": "https://doi.org/10.2514/6.2026-1119.c1",
+    "summary": "HyDroQuad combines a four-legged robot with a drone. We estimated the thrust, payload and flight time available to a robot that could walk across uneven ground and fly over obstacles. We also modeled how the frame, payload placement and airflow around the propellers affect the design."
   },
   {
     "title": "Advanced Manufacturing and Materials of a Bio-mimetic Hoof for Space Robotics Applications",
@@ -48,7 +52,8 @@
     "link": "https://doi.org/10.2514/6.2026-2424",
     "id": "4",
     "type": "Conference",
-    "month": 1
+    "month": 1,
+    "summary": "Mountain goats keep their footing on steep rock. We used the shape and structure of their hooves to guide the design of a robot foot. The study examines which materials and contact surfaces could reduce slipping on rough terrain while keeping the foot durable and practical to manufacture."
   },
   {
     "title": "Non-Prehensile Robotic Pushing Strategies for Sloped Terrain and Planetary Surface Conditions",
@@ -58,7 +63,8 @@
     "link": "https://doi.org/10.2514/6.2026-2245",
     "id": "5",
     "type": "Conference",
-    "month": 1
+    "month": 1,
+    "summary": "A robot can push a rock that is too large to grasp, but the slope changes how much force it needs. We combined a model of pushing forces with a system that estimates slopes from depth images. We tested the approach in simulation and with a robotic arm."
   },
   {
     "title": "Learning Rock Pushability on Rough Planetary Terrain",
@@ -78,7 +84,8 @@
     "year": "2025",
     "link": "https://doi.org/10.1109/PLANS61210.2025.11028384",
     "id": "7",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "Two robots can measure how far apart they are without knowing which direction to look. Combining that distance with their position estimates can cause them to count the same information twice. In two-dimensional simulations, errors in the position estimates mattered more than noise in the distance measurements."
   },
   {
     "title": "Planetary Locomotion Systems for Enhanced Mobility Through Hybrid and Adaptive Methods",
@@ -87,7 +94,8 @@
     "year": "2025",
     "link": "https://doi.org/10.2514/6.2025-98207",
     "id": "8",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "Wheels travel efficiently on firm ground, legs step over rocks, and tethers can help robots descend steep slopes. This review compares how these and other designs perform on different terrain. It identifies situations where combining two ways of moving could improve a robot’s reach."
   },
   {
     "title": "Space Exploration Challenges: A Novel Investigation and Study of Unmanned Space Vehicles",
@@ -96,7 +104,8 @@
     "year": "2025",
     "link": "https://doi.org/10.2514/6.2025-99722",
     "id": "9",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "Dust on solar panels and unexpected obstacles can limit a rover’s mission. We reviewed problems faced by past rovers and proposed two responses. Small vibrating devices could dislodge dust, and onboard image processing could help a rover spot hazards earlier."
   },
   {
     "title": "Adaptive Locomotion for Planetary Exploration Robots",
@@ -105,7 +114,8 @@
     "year": "2024",
     "link": "https://doi.org/10.2514/6.2024-85726",
     "id": "10",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "We built a wheel that can flatten part of its rim to spread a robot’s weight over a larger area. In tests on sand and a material that mimics lunar highland soil, the flattened rim sank less than either a round wheel or a conventional robot foot."
   },
   {
     "title": "Evaluation of the Benefits of Zero Velocity Update in Decentralized Extended Kalman Filter-Based Cooperative Localization Algorithms for GNSS-Denied Multi-Robot Systems",
@@ -114,7 +124,8 @@
     "year": "2023",
     "link": "https://doi.org/10.33012/navi.608",
     "id": "11",
-    "type": "Journal"
+    "type": "Journal",
+    "summary": "One robot stopping can help others estimate their positions. We used the stopped robot’s known speed of zero along with motion sensors, wheel measurements and radio ranging. Tests with ground robots and simulations showed better three-dimensional position estimates without satellite navigation."
   },
   {
     "title": "Multi-Robot Cooperation for Lunar In-Situ Resource Utilization",
@@ -133,7 +144,8 @@
     "year": "2022",
     "link": "https://doi.org/10.33012/2022.18555",
     "id": "13",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "A robot that has stopped moving or turning can use that information to correct errors in its motion sensors. We compared rules for deciding when a team of robots should apply these corrections while sharing radio distance measurements in areas with unreliable satellite navigation."
   },
   {
     "title": "Proprioceptive Slip Detection for Planetary Rovers in Perceptually Degraded Extraterrestrial Environments",
@@ -207,7 +219,9 @@
     "year": "2019",
     "link": "https://doi.org/10.33012/2019.16912",
     "id": "20",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "A ground robot used a camera, laser scanner and radio to track a drone in a tunnel without satellite navigation. The ground robot took on most of the mapping and tracking to keep the drone light. Across three flights, median position errors ranged from 0.61 to 0.91 m, with larger errors when tracking was interrupted.",
+    "openVersion": "https://navigationlab.wvu.edu/files/d/17b3646c-9bb3-4781-ae60-6d47a31b7f24/ion_gnss_2019-1.pdf"
   },
   {
     "title": "Improved Planetary Rover Inertial Navigation and Wheel Odometry Performance through Periodic Use of Zero-Type Constraints",
@@ -249,7 +263,8 @@
     "year": "2017",
     "link": "https://doi.org/10.2514/6.2017-1518",
     "id": "24",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "Can small satellites flying together work out their relative orbits using the radios already on board? We examined when the rate at which their separation changes provides enough information to estimate their motion. We also compared this approach with using distance measurements alone."
   },
   {
     "title": "Mission Analysis of a 2U CubeSat, BeEagleSat",
@@ -258,7 +273,8 @@
     "year": "2015",
     "link": "https://doi.org/10.1109/RAST.2015.7208456",
     "id": "25",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "We simulated how long BeEagleSat could operate, communicate with the ground and receive sunlight as its orbit descended from 380 to 200 km. Under the proposed launch conditions, the two-unit CubeSat was expected to meet the QB50 mission requirements."
   },
   {
     "title": "Comprehensive Study of Small Satellite Moon Missions: Architecture Design, Electric Propulsion System Optimization and Cost Analysis",
@@ -267,7 +283,8 @@
     "year": "2015",
     "link": "https://iafastro.directory/iac/paper/id/28781/summary/",
     "id": "26",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "We studied how a small spacecraft could reach the Moon using electric propulsion. The analysis compared starting orbits and examined how spacecraft mass, available power, thrust and time in Earth’s shadow affect the trip. It also used earlier lunar and planetary missions to estimate costs."
   },
   {
     "title": "Deployment Strategy Study of QB50 Network of CubeSats",
@@ -276,7 +293,8 @@
     "year": "2013",
     "link": "https://doi.org/10.1109/RAST.2013.6581349",
     "id": "27",
-    "type": "Conference"
+    "type": "Conference",
+    "summary": "How could one rocket release 50 small satellites into the same orbit without putting them on a collision course? We studied how release direction, order and timing could spread the satellites around Earth and reduce the chance of hitting the rocket’s upper stage."
   },
   {
     "title": "Learning Contact Representation for Leg Odometry",
@@ -305,7 +323,8 @@
     "link": "https://iafastro.directory/iac/paper/id/113004/summary/",
     "id": "29",
     "type": "Conference",
-    "month": 10
+    "month": 10,
+    "summary": "A lander’s feet may touch the ground one at a time. We tracked how the area supporting the vehicle changed as each foot landed or slid. On some slopes, widening the stance or lowering the center of mass kept the simulated lander upright."
   },
   {
     "title": "AI-Enabled Physics-Based Framework for Tip-Over Risk Prediction in Lunar Lander Touchdown",
@@ -315,7 +334,8 @@
     "link": "https://iafastro.directory/iac/paper/id/113008/summary/",
     "id": "30",
     "type": "Conference",
-    "month": 10
+    "month": 10,
+    "summary": "Can a lander stay upright when one foot sinks or slips? We simulated landings on sloping lunar soil and trained a faster model to estimate the risk of tipping. Tests on simulated landings showed that it could identify the boundary between stable and unstable configurations."
   },
   {
     "title": "A review of modeling assumptions, uncertainty, and validation limits in the evolution of sub-10 cm orbital debris populations",
@@ -348,7 +368,8 @@
     "id": "33",
     "type": "Conference",
     "month": 7,
-    "openVersion": "https://www.researchgate.net/publication/414206369_A_Hamiltonian_Perturbation_Framework_for_Interpreting_the_Circular_Restricted_Three-Body_Problem_as_a_Deformation_of_the_Two-Fixed_Centers_Problem"
+    "openVersion": "https://www.researchgate.net/publication/414206369_A_Hamiltonian_Perturbation_Framework_for_Interpreting_the_Circular_Restricted_Three-Body_Problem_as_a_Deformation_of_the_Two-Fixed_Centers_Problem",
+    "summary": "A spacecraft can follow many repeating paths around Earth and the Moon. We started with a simpler model in which both bodies stay fixed, then accounted for rotation. Six starting conditions from one path led to six periodic orbits, including tight loops around the Moon and longer paths with multiple loops."
   },
   {
     "title": "Design Principles for Explainable and Adaptive AI in Space Differential Games",
@@ -358,7 +379,8 @@
     "link": "https://www.space-flight.org/docs/2026_summer/Program.pdf#page=19",
     "id": "34",
     "type": "Conference",
-    "month": 7
+    "month": 7,
+    "summary": "Where should AI influence a spacecraft’s decisions? One approach adjusts settings in a controller that calculates each maneuver. Another revises a set of decision rules after reviewing past attempts. The study shows how engineers can trace the influence of AI in each approach. The two systems were tested under different conditions."
   },
   {
     "title": "AI-Augmented Model Predictive Control for Safe and Adaptive Rendezvous and Proximity Operations",
@@ -423,7 +445,8 @@
     "link": "https://doi.org/10.2514/6.2026-3095",
     "id": "38",
     "type": "Conference",
-    "month": 5
+    "month": 5,
+    "summary": "Small pieces of orbital debris can damage satellites but are difficult to see from the ground. We modeled a spacecraft looking upward from below a band of debris. In simulated camera images, software identified the streaks left by debris smaller than 10 cm."
   },
   {
     "title": "Poincaré Section Analysis of CubeSat Deployment Dynamics from NRHO in the Earth-Moon CR3BP",
@@ -433,7 +456,8 @@
     "link": "https://doi.org/10.2514/6.2026-3050",
     "id": "39",
     "type": "Conference",
-    "month": 5
+    "month": 5,
+    "summary": "A small change in the direction of release can send a CubeSat onto a different path near the Moon. We simulated releases from the same lunar orbit. The satellites stayed close to the original path at first, then spread apart as the effects of release direction accumulated."
   },
   {
     "title": "Emerging Small Satellite Operations in Turkey: Interplanetary Mission Infrastructure and Benefits in the Space Sector",
@@ -443,6 +467,7 @@
     "link": "https://iafastro.directory/iac/paper/id/29398/summary/",
     "id": "40",
     "type": "Conference",
-    "month": 10
+    "month": 10,
+    "summary": "A proposed small lunar spacecraft served as a case study for Turkiye’s first steps toward interplanetary missions. We examined the spacecraft design, propulsion, travel time and cost, along with how universities, industry and government could share development and training."
   }
 ]
