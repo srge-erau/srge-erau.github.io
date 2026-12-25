@@ -74,3 +74,6 @@ The text of `/space-robotics/` is near `GUIDE_DATE` in `index.html`: `ROBOT_TYPE
 
 ## More than one photo in a news story
 Add `"more_images": [{"src": "assets/news/photo.jpg", "alt": "...", "caption": "...", "w": 1400, "h": 900}]` to the story in `data/news.json`. These photos show under the text. `"image"` stays the main photo, and `"thumb"` is an optional smaller crop for the news list.
+
+## A longer text in a news story
+Add `"text": "..."` to the story in `data/news.json`. The story's own page then shows this text in place of the short `"summary"`. Lists and search engines still use the summary. Put `\n\n` between paragraphs.

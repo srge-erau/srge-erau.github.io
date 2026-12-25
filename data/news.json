@@ -17,6 +17,28 @@
     ]
   },
   {
+    "id": "nicolas-bonasoro-graduates",
+    "title": "Nicolas Bonasoro graduates",
+    "date": "2026-12-10",
+    "date_label": "December 2026",
+    "category": "Team",
+    "summary": "One of the lab’s first students, he became a leader of the planetary and terrestrial robotics group in his final semester.",
+    "text": "Nicolas Bonasoro graduated from Embry-Riddle in December 2026. He joined SRGE when the lab opened in early 2025 and studied how landers and rovers interact with lunar soil. He is the first author of a paper on lunar soil models accepted for AIAA SciTech 2027 and a co-author of three more conference papers, and in September he presented the lab’s work at the University of Wisconsin–Madison. In his final semester he became a leader of the planetary and terrestrial robotics group, helped its new students get started and helped redesign the payload structure of the CPT Rover for its second version. Thank you, Nicolas, for everything you gave the lab. We wish you good luck and every success.",
+    "people": [
+      "Nicolas Bonasoro"
+    ],
+    "links": [
+      {
+        "label": "Five SRGE papers accepted for AIAA SciTech 2027",
+        "url": "#/news/five-srge-papers-accepted-for-aiaa-scitech-2027"
+      },
+      {
+        "label": "Lunar soil and landing research at MaGIC",
+        "url": "#/news/lunar-soil-and-landing-research-at-magic"
+      }
+    ]
+  },
+  {
     "id": "four-srge-papers-accepted-for-2027-aas-conferences",
     "title": "Four SRGE papers accepted for 2027 AAS conferences",
     "date": "2026-12-03",
