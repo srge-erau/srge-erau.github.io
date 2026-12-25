@@ -77,3 +77,6 @@ Add `"more_images": [{"src": "assets/news/photo.jpg", "alt": "...", "caption": "
 
 ## A longer text in a news story
 Add `"text": "..."` to the story in `data/news.json`. The story's own page then shows this text in place of the short `"summary"`. Lists and search engines still use the summary. Put `\n\n` between paragraphs.
+
+## LinkedIn posts on the News page
+Open `data/linkedin.json` and add the link of the post in quotes, with a comma between links. To get the link on LinkedIn: the three dots on the post, then "Copy link to post". The order in the file does not matter: the newest post shows first, and the page shows the nine newest. Only public posts show. To take a post off the site, delete its line.
