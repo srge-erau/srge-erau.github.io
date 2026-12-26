@@ -14,6 +14,9 @@
         "label": "APS Global Physics Summit 2027",
         "url": "https://www.aps.org/events/2027/summit"
       }
+    ],
+    "topics": [
+      "terrain-classification-trafficability"
     ]
   },
   {
@@ -147,6 +150,9 @@
         "label": "Embry-Riddle Office of Undergraduate Research",
         "url": "https://commons.erau.edu/db-office-undergraduate-research/"
       }
+    ],
+    "topics": [
+      "terrain-classification-trafficability"
     ]
   },
   {
@@ -203,6 +209,9 @@
         "w": 1400,
         "h": 708
       }
+    ],
+    "topics": [
+      "satellite-servicing"
     ]
   },
   {
@@ -235,6 +244,9 @@
         "w": 798,
         "h": 1162
       }
+    ],
+    "topics": [
+      "cislunar-trajectory-design"
     ]
   },
   {
@@ -361,7 +373,10 @@
     "image_alt": "Two students stand beside their research posters on lunar lander touchdown and lunar cone penetration testing",
     "image_caption": "Julia Cortese and Nicolas Bonasoro with their posters at MaGIC 2026, University of Wisconsin–Madison.",
     "image_width": 1290,
-    "image_height": 860
+    "image_height": 860,
+    "topics": [
+      "terrain-classification-trafficability"
+    ]
   },
   {
     "id": "seven-students-join-srge",
@@ -956,6 +971,9 @@
         "label": "Florida Space Research Program",
         "url": "https://floridaspacegrant.org/?p=6391"
       }
+    ],
+    "topics": [
+      "terrain-classification-trafficability"
     ]
   },
   {

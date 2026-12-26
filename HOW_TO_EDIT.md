@@ -80,3 +80,12 @@ Add `"text": "..."` to the story in `data/news.json`. The story's own page then 
 
 ## LinkedIn posts on the News page
 Open `data/linkedin.json` and add the link of the post in quotes, with a comma between links. To get the link on LinkedIn: the three dots on the post, then "Copy link to post". The order in the file does not matter: the newest post shows first, and visitors reach older posts with the arrows. Only public posts show. To take a post off the site, delete its line.
+
+## Links between pages
+The site links papers, people, news stories, projects and research topics to each other by itself. Nothing is typed by hand. It works from what is already in the data:
+
+- A paper links to its authors when the author is in `knownAuthors` in `index.html` (for example `'Julia Cortese':'J. Cortese'`). Add a line there for a new student author.
+- A paper, a person or a project belongs to a research topic when it is listed for that topic in `RESEARCH_INFO` in `index.html`.
+- A news story links to a paper or project when one of its links points to that paper or repository. It links to a team member who is in its `"people"` list or whose full name is in its text.
+- The lab director is not listed as an author or related person when he would be the only one shown.
+- To put a news story on a research topic page when it has no paper yet, add `"topics": ["topic-id"]` to the story. The topic id is the last part of the topic page address, for example `satellite-servicing`.
