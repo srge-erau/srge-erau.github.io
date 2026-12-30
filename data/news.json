@@ -274,7 +274,7 @@
     "date": "2026-10-10",
     "date_label": "October 2026",
     "category": "Publication",
-    "summary": "Emre Girgin and Cagri Kilic show how a legged robot can learn when a foot is firmly planted, without foot force sensors, to better track its own motion.",
+    "summary": "The paper shows how a legged robot can learn when a foot is firmly planted, without foot force sensors, to better track its own motion.",
     "links": [
       {
         "label": "Paper: Learning Contact Representation for Leg Odometry",
@@ -499,7 +499,7 @@
     "date": "2026-06-05",
     "date_label": "June 5, 2026",
     "category": "Publication",
-    "summary": "A preprint led by Tuba Girgin, with Embry-Riddle and Carnegie Mellon researchers, shows how a robot can learn where to place its foot to push an object.",
+    "summary": "A preprint by Embry-Riddle and Carnegie Mellon researchers shows how a robot can learn where to place its foot to push an object.",
     "links": [
       {
         "label": "Paper: Affordance-Based Hierarchical Reinforcement Learning for Quadruped Pedipulation",
@@ -536,7 +536,7 @@
     "date": "2026-05-21",
     "date_label": "May 21, 2026",
     "category": "Publication",
-    "summary": "Emre Girgin and Cagri Kilic released a preprint, open-source software and a dataset covering 29 runs and 2.4 kilometers.",
+    "summary": "The lab released a preprint, open-source software and a dataset covering 29 runs and 2.4 kilometers.",
     "links": [
       {
         "label": "Paper: OCELOT: Odometry and Contact Estimation for Legged Robots",
@@ -982,7 +982,7 @@
     "date": "2025-05-19",
     "date_label": "May 19, 2025",
     "category": "Publication",
-    "summary": "Tuba Girgin, Emre Girgin and Cagri Kilic studied how a robot can decide whether it can push a rock out of its path.",
+    "summary": "The study looks at how a robot can decide whether it can push a rock out of its path.",
     "links": [
       {
         "label": "Paper: Learning Rock Pushability on Rough Planetary Terrain",
