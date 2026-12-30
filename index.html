@@ -711,7 +711,7 @@ const rvMotion=!matchMedia('(prefers-reduced-motion: reduce)').matches&&'Interse
 const RV_SEL='.section-head,.gallery-intro,.domain,.domain-full,.entry,.project-row,.paper-row,.gallery-item,.directory-link,.collab-band .container>*,.lab-strip .container>*,.award-row,.director-card,.member,.news-row,.team-group>h2,.toolbar,.gallery-toolbar,.search-row,.tablewrap,.detail-grid>*,.notice,.editorial>*';
 let routeT=0,uiFrame=0;
 const rvIO=rvMotion?new IntersectionObserver(es=>{let k=0;for(const e of es){if(!e.isIntersecting)continue;const el=e.target;el.style.setProperty('--d',Math.min(k++,6)*75+'ms');el.classList.add('in');rvIO.unobserve(el);
-const done=ev=>{if(ev&&ev.target!==el)return;el.classList.remove('rv','in');el.style.removeProperty('--d');el.removeEventListener('transitionend',done)};el.addEventListener('transitionend',done);setTimeout(done,1800)}},{rootMargin:'0px 0px -6% 0px',threshold:.06}):null;
+const done=ev=>{if(ev&&ev.target!==el)return;el.classList.remove('rv','in');el.style.removeProperty('--d');el.removeEventListener('transitionend',done)};el.addEventListener('transitionend',done);setTimeout(done,1800)}},{rootMargin:'0px 0px -6% 0px',threshold:0}):null;
 function uiScan(){const m=$('#main');if(!m)return;const fresh=performance.now()-routeT<900,pend=[];
 for(const el of m.querySelectorAll(RV_SEL)){if(el.dataset.rv||el.closest('.hero'))continue;el.dataset.rv='1';if(!rvMotion||el.parentElement.closest('[data-rv]'))continue;
 const r=el.getBoundingClientRect();if(!fresh&&r.top<innerHeight&&r.bottom>0)continue;el.classList.add('rv');pend.push(el)}
