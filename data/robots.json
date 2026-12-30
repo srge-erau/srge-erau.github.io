@@ -187,7 +187,39 @@
     "name": "Max",
     "type": "Rover",
     "description": "Heavy-duty rover for rugged terrain operations.",
-    "photo": "assets/robots/max.jpg"
+    "photo": "assets/robots/max.jpg",
+    "specs": [
+      [
+        "Size",
+        "95 × 60 cm, length by width"
+      ],
+      [
+        "Weight",
+        "About 45 kg (100 lb)"
+      ],
+      [
+        "Payload",
+        "About 90 kg (200 lb)"
+      ],
+      [
+        "Ground clearance",
+        "17.5 cm with 15-inch wheels"
+      ],
+      [
+        "Running time",
+        "Over 4 hours"
+      ],
+      [
+        "Protection",
+        "IP54"
+      ]
+    ],
+    "specsFrom": [
+      [
+        "Rover Robotics MAX",
+        "https://roverrobotics.com/pages/unmanned-ground-vehicles"
+      ]
+    ]
   },
   {
     "id": "penetrometer-rover",
