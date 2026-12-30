@@ -92,3 +92,6 @@ The site links papers, people, news stories, projects and research topics to eac
 
 ## The abstract of a paper
 Add `"abstract": "..."` to the paper in `data/papers.json`, with the abstract as published. The paper page shows it under the summary. The page also carries the hidden tags that Google Scholar and reference managers read, and a "Copy BibTeX" button; both are made from the paper's title, authors, venue, year and link, so nothing else needs typing.
+
+## Robot specifications
+In `data/robots.json` a robot can have `"specs"`, a list of rows shown on the Facilities page. Each row is a label followed by one or more lines, for example `["Top speed", "3.7 m/s", "Go2-W: 2.5 m/s"]`. `"specsFrom"` lists where the numbers come from, as `["name", "link"]` pairs. Use the maker's published figures and keep the link, so a visitor can check them.

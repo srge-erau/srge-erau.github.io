@@ -4,28 +4,183 @@
     "name": "Go2",
     "type": "Quadruped",
     "description": "Agile four-legged robot platform for terrain navigation and locomotion research.",
-    "photo": "assets/robots/go2.jpg"
+    "photo": "assets/robots/go2.jpg",
+    "specs": [
+      [
+        "Size standing",
+        "70 × 31 × 40 cm",
+        "Go2-W: 70 × 43 × 50 cm"
+      ],
+      [
+        "Weight",
+        "About 15 kg with battery",
+        "Go2-W: about 18 kg"
+      ],
+      [
+        "Payload",
+        "About 8 kg, at most about 12 kg"
+      ],
+      [
+        "Top speed",
+        "3.7 m/s",
+        "Go2-W: 2.5 m/s"
+      ],
+      [
+        "Slope",
+        "Up to 40°",
+        "Go2-W: up to 35°"
+      ],
+      [
+        "Joint motors",
+        "12, up to about 45 N·m",
+        "Go2-W: 16"
+      ],
+      [
+        "Battery life",
+        "About 2 to 4 hours",
+        "Go2-W: 1.5 to 3 hours"
+      ]
+    ],
+    "specsFrom": [
+      [
+        "Unitree Go2",
+        "https://www.unitree.com/go2"
+      ],
+      [
+        "Unitree Go2-W",
+        "https://www.unitree.com/go2-w"
+      ]
+    ]
   },
   {
     "id": "scout2",
     "name": "Scout2",
     "type": "Rover",
     "description": "Ground exploration rover for planetary surface studies.",
-    "photo": "assets/robots/scout2.jpg"
+    "photo": "assets/robots/scout2.jpg",
+    "specs": [
+      [
+        "Size",
+        "930 × 699 × 337 mm"
+      ],
+      [
+        "Weight",
+        "67 kg"
+      ],
+      [
+        "Payload",
+        "50 kg"
+      ],
+      [
+        "Top speed",
+        "1.67 m/s"
+      ],
+      [
+        "Slope",
+        "Up to 30°"
+      ],
+      [
+        "Obstacles",
+        "Up to 110 mm"
+      ],
+      [
+        "Running time",
+        "2.5 hours fully loaded, up to 15 km"
+      ]
+    ],
+    "specsFrom": [
+      [
+        "AgileX SCOUT 2.0",
+        "https://global.agilex.ai/products/scout-2-0"
+      ]
+    ]
   },
   {
     "id": "tron1",
     "name": "Tron1",
     "type": "Multi Modal Biped",
     "description": "Bipedal robot exploring multi-modal locomotion.",
-    "photo": "assets/robots/tron.jpg"
+    "photo": "assets/robots/tron.jpg",
+    "specs": [
+      [
+        "Size",
+        "Up to 392 × 420 × 845 mm"
+      ],
+      [
+        "Weight",
+        "Up to 20 kg"
+      ],
+      [
+        "Payload",
+        "10 kg"
+      ],
+      [
+        "Top speed",
+        "1 m/s on point feet or soles",
+        "3 m/s on wheels"
+      ],
+      [
+        "Slope",
+        "Up to 30° on wheels"
+      ],
+      [
+        "Obstacles",
+        "Up to 20 cm on wheels"
+      ],
+      [
+        "Joint torque",
+        "30 N·m rated, 60 N·m peak"
+      ],
+      [
+        "Battery life",
+        "2 hours"
+      ]
+    ],
+    "specsFrom": [
+      [
+        "LimX Dynamics TRON 1",
+        "https://limxdynamics.com/en/products/tron1/spec"
+      ]
+    ]
   },
   {
     "id": "miti",
     "name": "Miti",
     "type": "Rover",
     "description": "Compact rover platform for mobility research.",
-    "photo": "assets/robots/miti.jpg"
+    "photo": "assets/robots/miti.jpg",
+    "specs": [
+      [
+        "Size",
+        "62 × 39 cm, length by width"
+      ],
+      [
+        "Weight",
+        "About 18 kg (40 lb)"
+      ],
+      [
+        "Payload",
+        "About 68 kg (150 lb)"
+      ],
+      [
+        "Top speed",
+        "About 3.6 m/s (8 mph)"
+      ],
+      [
+        "Ground clearance",
+        "10 cm"
+      ],
+      [
+        "Running time",
+        "3 to 4 hours of driving"
+      ]
+    ],
+    "specsFrom": [
+      [
+        "Rover Robotics MITI datasheet",
+        "https://cdn.shopify.com/s/files/1/0055/0433/5925/files/Rover_Robotics_-_MITI_Datasheet_1.pdf"
+      ]
+    ]
   },
   {
     "id": "max",
