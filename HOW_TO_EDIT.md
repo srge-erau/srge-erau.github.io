@@ -89,3 +89,6 @@ The site links papers, people, news stories, projects and research topics to eac
 - A news story links to a paper or project when one of its links points to that paper or repository. It links to a team member who is in its `"people"` list or whose full name is in its text.
 - The lab director is not listed as an author or related person when he would be the only one shown.
 - To put a news story on a research topic page when it has no paper yet, add `"topics": ["topic-id"]` to the story. The topic id is the last part of the topic page address, for example `satellite-servicing`.
+
+## The abstract of a paper
+Add `"abstract": "..."` to the paper in `data/papers.json`, with the abstract as published. The paper page shows it under the summary. The page also carries the hidden tags that Google Scholar and reference managers read, and a "Copy BibTeX" button; both are made from the paper's title, authors, venue, year and link, so nothing else needs typing.

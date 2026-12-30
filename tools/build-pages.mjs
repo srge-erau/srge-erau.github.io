@@ -87,6 +87,7 @@ const build = (route, c) => {
   const head = `<title>${attr(i.title)}</title><meta name="description" content="${attr(i.description)}">`
     + (i.hide ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${attr(url)}">`)
     + `<meta property="og:site_name" content="SRGE Lab"><meta property="og:type" content="${i.type || 'website'}"><meta property="og:url" content="${attr(url)}"><meta property="og:title" content="${attr(i.title.replace(/ \| SRGE Lab$/, ''))}"><meta property="og:description" content="${attr(i.description)}"><meta property="og:image" content="${attr(img)}"><meta name="twitter:card" content="${i.type === 'profile' ? 'summary' : 'summary_large_image'}">`
+    + (i.meta || []).map(([n, c]) => `<meta name="${attr(n)}" content="${attr(c)}">`).join('') // tags that Google Scholar reads on paper pages
     + data.map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`).join('');
   const own = route === '404' || route === 'search' ? '' : ` data-page="${attr(route || 'home')}"`; // tells app.js that the page is already drawn
   return frame.replace('<!--INFO-->', () => head)
