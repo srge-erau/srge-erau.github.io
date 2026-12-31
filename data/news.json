@@ -20,6 +20,34 @@
     ]
   },
   {
+    "id": "payton-miller-receives-women-in-aerospace-foundation-scholar",
+    "title": "Payton Miller receives Women in Aerospace Foundation scholarship",
+    "date": "2026-12-10",
+    "date_label": "December 2026",
+    "category": "Award",
+    "summary": "She accepted the award at the 41st Annual WIA Awards Ceremony in Washington, D.C. At SRGE she studies spacecraft operations near the Moon.",
+    "text": "Payton Miller received the 2026–2027 Women in Aerospace Foundation Amr ElSawy Scholarship Award. She accepted it in December at the 41st Annual WIA Awards Ceremony in Washington, D.C.\n\nPayton is an undergraduate research assistant at SRGE. She studies how to keep spacecraft in orbit and service satellites between Earth and the Moon. Her mentor in the lab, PhD student Akash Joseph, encouraged her to apply.",
+    "people": [
+      "Payton Miller",
+      "Akash Joseph"
+    ],
+    "links": [
+      {
+        "label": "SRGE post on LinkedIn",
+        "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544192489381965824"
+      }
+    ],
+    "topics": [
+      "cislunar-trajectory-design"
+    ],
+    "image": "assets/news/wia-award.jpg",
+    "thumb": "assets/news/thumb-wia-award.jpg",
+    "image_alt": "Payton Miller holds her Women in Aerospace Foundation scholarship plaque",
+    "image_caption": "Payton Miller with her scholarship plaque.",
+    "image_width": 1192,
+    "image_height": 1425
+  },
+  {
     "id": "nicolas-bonasoro-graduates",
     "title": "Nicolas Bonasoro graduates",
     "date": "2026-12-10",
@@ -418,17 +446,6 @@
     "image_alt": "Kylie Nager holds her award at the Small Satellite Conference",
     "image_width": 1000,
     "image_height": 670
-  },
-  {
-    "id": "payton-miller-receives-women-in-aerospace-foundation-scholar",
-    "title": "Payton Miller receives Women in Aerospace Foundation scholarship",
-    "date": "2026-08-01",
-    "date_label": "August 2026",
-    "category": "Award",
-    "summary": "The scholarship supports her 2026–27 academic year. At SRGE she studies spacecraft operations near the Moon.",
-    "people": [
-      "Payton Miller"
-    ]
   },
   {
     "id": "three-srge-projects-at-the-erau-summer-symposium",
